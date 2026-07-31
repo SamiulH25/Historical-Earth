@@ -1,0 +1,46 @@
+import type { LeaderTerm } from '../leader-term.js';
+
+/** ISO 3166-1 alpha-2 → leadership terms (Brazil). */
+export const BRAZIL_LEADER_TERMS: Record<string, LeaderTerm[]> = {
+	BR: [
+		{ leaderName: 'Maria I', leaderTitle: 'Queen', fromYear: 1816, toYear: 1816 },
+		{ leaderName: 'John VI', leaderTitle: 'King', fromYear: 1816, toYear: 1822 },
+		{ leaderName: 'Pedro I', leaderTitle: 'Emperor', fromYear: 1822, toYear: 1831 },
+		{ leaderName: 'Pedro II', leaderTitle: 'Emperor', fromYear: 1831, toYear: 1889 },
+		{ leaderName: 'Deodoro da Fonseca', leaderTitle: 'President', fromYear: 1889, toYear: 1891 },
+		{ leaderName: 'Floriano Peixoto', leaderTitle: 'President', fromYear: 1891, toYear: 1894 },
+		{ leaderName: 'Prudente de Morais', leaderTitle: 'President', fromYear: 1894, toYear: 1898 },
+		{ leaderName: 'Campos Sales', leaderTitle: 'President', fromYear: 1898, toYear: 1902 },
+		{ leaderName: 'Rodrigues Alves', leaderTitle: 'President', fromYear: 1902, toYear: 1906 },
+		{ leaderName: 'Afonso Pena', leaderTitle: 'President', fromYear: 1906, toYear: 1909 },
+		{ leaderName: 'Nilo Peçanha', leaderTitle: 'President', fromYear: 1909, toYear: 1910 },
+		{ leaderName: 'Hermes da Fonseca', leaderTitle: 'President', fromYear: 1910, toYear: 1914 },
+		{ leaderName: 'Venceslau Brás', leaderTitle: 'President', fromYear: 1914, toYear: 1918 },
+		{ leaderName: 'Delfim Moreira', leaderTitle: 'President', fromYear: 1918, toYear: 1919 },
+		{ leaderName: 'Epitácio Pessoa', leaderTitle: 'President', fromYear: 1919, toYear: 1922 },
+		{ leaderName: 'Artur Bernardes', leaderTitle: 'President', fromYear: 1922, toYear: 1926 },
+		{ leaderName: 'Washington Luís', leaderTitle: 'President', fromYear: 1926, toYear: 1930 },
+		{ leaderName: 'Getúlio Vargas', leaderTitle: 'President', fromYear: 1930, toYear: 1945 },
+		{ leaderName: 'José Linhares', leaderTitle: 'President', fromYear: 1945, toYear: 1946 },
+		{ leaderName: 'Eurico Gaspar Dutra', leaderTitle: 'President', fromYear: 1946, toYear: 1951 },
+		{ leaderName: 'Getúlio Vargas', leaderTitle: 'President', fromYear: 1951, toYear: 1954 },
+		{ leaderName: 'Café Filho', leaderTitle: 'President', fromYear: 1954, toYear: 1956 },
+		{ leaderName: 'Juscelino Kubitschek', leaderTitle: 'President', fromYear: 1956, toYear: 1961 },
+		{ leaderName: 'Jânio Quadros', leaderTitle: 'President', fromYear: 1961, toYear: 1961 },
+		{ leaderName: 'João Goulart', leaderTitle: 'President', fromYear: 1961, toYear: 1964 },
+		{ leaderName: 'Humberto Castelo Branco', leaderTitle: 'President', fromYear: 1964, toYear: 1967 },
+		{ leaderName: 'Artur da Costa e Silva', leaderTitle: 'President', fromYear: 1967, toYear: 1969 },
+		{ leaderName: 'Emílio Garrastazu Médici', leaderTitle: 'President', fromYear: 1969, toYear: 1974 },
+		{ leaderName: 'Ernesto Geisel', leaderTitle: 'President', fromYear: 1974, toYear: 1979 },
+		{ leaderName: 'João Figueiredo', leaderTitle: 'President', fromYear: 1979, toYear: 1985 },
+		{ leaderName: 'José Sarney', leaderTitle: 'President', fromYear: 1985, toYear: 1990 },
+		{ leaderName: 'Fernando Collor', leaderTitle: 'President', fromYear: 1990, toYear: 1992 },
+		{ leaderName: 'Itamar Franco', leaderTitle: 'President', fromYear: 1992, toYear: 1995 },
+		{ leaderName: 'Fernando Henrique Cardoso', leaderTitle: 'President', fromYear: 1995, toYear: 2003 },
+		{ leaderName: 'Luiz Inácio Lula da Silva', leaderTitle: 'President', fromYear: 2003, toYear: 2011 },
+		{ leaderName: 'Dilma Rousseff', leaderTitle: 'President', fromYear: 2011, toYear: 2016 },
+		{ leaderName: 'Michel Temer', leaderTitle: 'President', fromYear: 2016, toYear: 2019 },
+		{ leaderName: 'Jair Bolsonaro', leaderTitle: 'President', fromYear: 2019, toYear: 2022 },
+		{ leaderName: 'Luiz Inácio Lula da Silva', leaderTitle: 'President', fromYear: 2023 }
+	]
+};

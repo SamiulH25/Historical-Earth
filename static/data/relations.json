@@ -1,0 +1,139 @@
+{
+  "tradeRoutes": [
+    {
+      "id": "route-nafta-corridor",
+      "name": "NAFTA / USMCA trade corridor",
+      "coordinates": [
+        [
+          -99.13,
+          19.43
+        ],
+        [
+          -100.32,
+          25.69
+        ],
+        [
+          -106.49,
+          31.76
+        ],
+        [
+          -97.74,
+          30.27
+        ],
+        [
+          -95.37,
+          29.76
+        ],
+        [
+          -87.63,
+          41.88
+        ],
+        [
+          -79.38,
+          43.65
+        ],
+        [
+          -92.5,
+          50.5
+        ],
+        [
+          -110,
+          53.5
+        ],
+        [
+          -123.12,
+          49.28
+        ]
+      ],
+      "validFrom": "1994-01-01",
+      "validTo": null,
+      "card": {
+        "title": "NAFTA → USMCA trade corridor",
+        "summary": "North American free-trade integration linked Mexico City, Monterrey, Texas logistics hubs, Chicago rail yards, and Canadian ports. USMCA (2020) updated rules of origin and labor clauses while preserving the continental supply chain spine. Wikidata: Q199578 (NAFTA).",
+        "dateLabel": "1994–2024",
+        "wikidataUrl": "https://www.wikidata.org/wiki/Q199578",
+        "relatedEntityIds": [
+          "city-mexico-city",
+          "city-monterrey",
+          "city-houston",
+          "city-chicago",
+          "city-toronto",
+          "city-tijuana"
+        ]
+      }
+    }
+  ],
+  "conflictZones": [
+    {
+      "id": "conflict-cartel-violence-north",
+      "name": "Cartel violence — northern Mexico",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -109,
+              26.8
+            ],
+            [
+              -107.2,
+              24.8
+            ],
+            [
+              -104.5,
+              23.2
+            ],
+            [
+              -100.8,
+              22
+            ],
+            [
+              -98.2,
+              23.8
+            ],
+            [
+              -97.4,
+              26.2
+            ],
+            [
+              -99.2,
+              27.8
+            ],
+            [
+              -100.8,
+              29.6
+            ],
+            [
+              -103.5,
+              30.8
+            ],
+            [
+              -106.8,
+              31.2
+            ],
+            [
+              -108.8,
+              29.2
+            ],
+            [
+              -109,
+              26.8
+            ]
+          ]
+        ]
+      },
+      "validFrom": "2006-12-11",
+      "validTo": null,
+      "card": {
+        "title": "Drug-cartel conflict — northern Mexico",
+        "summary": "Mexican federal operations against cartels escalated violence in border states, affecting trade corridors and cross-border communities. Monterrey and Tijuana experienced spikes that shaped security and investment narratives. Wikidata: Q475085 (Mexican Drug War).",
+        "dateLabel": "2006–present (curated window)",
+        "wikidataUrl": "https://www.wikidata.org/wiki/Q475085",
+        "relatedEntityIds": [
+          "city-monterrey",
+          "city-tijuana"
+        ]
+      }
+    }
+  ]
+}

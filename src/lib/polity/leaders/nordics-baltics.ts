@@ -1,0 +1,118 @@
+import type { LeaderTerm } from '../leader-term.js';
+
+/** ISO 3166-1 alpha-2 → leadership terms (Nordics & Baltics). */
+export const NORDICS_BALTICS_LEADER_TERMS: Record<string, LeaderTerm[]> = {
+	NO: [
+		{ leaderName: 'Christian IV', leaderTitle: 'King', fromYear: 1588, toYear: 1648 },
+		{ leaderName: 'Frederick III', leaderTitle: 'King', fromYear: 1648, toYear: 1670 },
+		{ leaderName: 'Christian V', leaderTitle: 'King', fromYear: 1670, toYear: 1699 },
+		{ leaderName: 'Frederick IV', leaderTitle: 'King', fromYear: 1699, toYear: 1730 },
+		{ leaderName: 'Christian VI', leaderTitle: 'King', fromYear: 1730, toYear: 1746 },
+		{ leaderName: 'Frederick V', leaderTitle: 'King', fromYear: 1746, toYear: 1766 },
+		{ leaderName: 'Christian VII', leaderTitle: 'King', fromYear: 1766, toYear: 1808 },
+		{ leaderName: 'Frederick VI', leaderTitle: 'King', fromYear: 1808, toYear: 1814 },
+		{ leaderName: 'Charles XIII', leaderTitle: 'King', fromYear: 1814, toYear: 1818 },
+		{ leaderName: 'Charles XIV John', leaderTitle: 'King', fromYear: 1818, toYear: 1844 },
+		{ leaderName: 'Oscar I', leaderTitle: 'King', fromYear: 1844, toYear: 1859 },
+		{ leaderName: 'Charles XV', leaderTitle: 'King', fromYear: 1859, toYear: 1872 },
+		{ leaderName: 'Oscar II', leaderTitle: 'King', fromYear: 1872, toYear: 1905 },
+		{ leaderName: 'Haakon VII', leaderTitle: 'King', fromYear: 1905, toYear: 1957 },
+		{ leaderName: 'Olav V', leaderTitle: 'King', fromYear: 1957, toYear: 1991 },
+		{ leaderName: 'Harald V', leaderTitle: 'King', fromYear: 1991 }
+	],
+	SE: [
+		{ leaderName: 'Gustav II Adolf', leaderTitle: 'King', fromYear: 1611, toYear: 1632 },
+		{ leaderName: 'Christina', leaderTitle: 'Queen', fromYear: 1632, toYear: 1654 },
+		{ leaderName: 'Charles X Gustav', leaderTitle: 'King', fromYear: 1654, toYear: 1660 },
+		{ leaderName: 'Charles XI', leaderTitle: 'King', fromYear: 1660, toYear: 1697 },
+		{ leaderName: 'Charles XII', leaderTitle: 'King', fromYear: 1697, toYear: 1718 },
+		{ leaderName: 'Ulrika Eleonora', leaderTitle: 'Queen', fromYear: 1718, toYear: 1720 },
+		{ leaderName: 'Frederick I', leaderTitle: 'King', fromYear: 1720, toYear: 1751 },
+		{ leaderName: 'Adolf Frederick', leaderTitle: 'King', fromYear: 1751, toYear: 1771 },
+		{ leaderName: 'Gustav III', leaderTitle: 'King', fromYear: 1771, toYear: 1792 },
+		{ leaderName: 'Gustav IV Adolf', leaderTitle: 'King', fromYear: 1792, toYear: 1809 },
+		{ leaderName: 'Charles XIII', leaderTitle: 'King', fromYear: 1809, toYear: 1818 },
+		{ leaderName: 'Charles XIV John', leaderTitle: 'King', fromYear: 1818, toYear: 1844 },
+		{ leaderName: 'Oscar I', leaderTitle: 'King', fromYear: 1844, toYear: 1859 },
+		{ leaderName: 'Charles XV', leaderTitle: 'King', fromYear: 1859, toYear: 1872 },
+		{ leaderName: 'Oscar II', leaderTitle: 'King', fromYear: 1872, toYear: 1907 },
+		{ leaderName: 'Gustaf V', leaderTitle: 'King', fromYear: 1907, toYear: 1950 },
+		{ leaderName: 'Gustaf VI Adolf', leaderTitle: 'King', fromYear: 1950, toYear: 1973 },
+		{ leaderName: 'Carl XVI Gustaf', leaderTitle: 'King', fromYear: 1973 }
+	],
+	FI: [
+		{ leaderName: 'Alexander I', leaderTitle: 'Grand Duke', fromYear: 1809, toYear: 1825 },
+		{ leaderName: 'Nicholas I', leaderTitle: 'Grand Duke', fromYear: 1825, toYear: 1855 },
+		{ leaderName: 'Alexander II', leaderTitle: 'Grand Duke', fromYear: 1855, toYear: 1881 },
+		{ leaderName: 'Alexander III', leaderTitle: 'Grand Duke', fromYear: 1881, toYear: 1894 },
+		{ leaderName: 'Nicholas II', leaderTitle: 'Grand Duke', fromYear: 1894, toYear: 1917 },
+		{ leaderName: 'Kaarlo Juho Ståhlberg', leaderTitle: 'President', fromYear: 1919, toYear: 1925 },
+		{ leaderName: 'Lauri Kristian Relander', leaderTitle: 'President', fromYear: 1925, toYear: 1931 },
+		{ leaderName: 'Pehr Evind Svinhufvud', leaderTitle: 'President', fromYear: 1931, toYear: 1937 },
+		{ leaderName: 'Kyösti Kallio', leaderTitle: 'President', fromYear: 1937, toYear: 1940 },
+		{ leaderName: 'Risto Ryti', leaderTitle: 'President', fromYear: 1940, toYear: 1944 },
+		{ leaderName: 'Carl Gustaf Emil Mannerheim', leaderTitle: 'President', fromYear: 1944, toYear: 1946 },
+		{ leaderName: 'Juho Kusti Paasikivi', leaderTitle: 'President', fromYear: 1946, toYear: 1956 },
+		{ leaderName: 'Urho Kekkonen', leaderTitle: 'President', fromYear: 1956, toYear: 1982 },
+		{ leaderName: 'Mauno Koivisto', leaderTitle: 'President', fromYear: 1982, toYear: 1994 },
+		{ leaderName: 'Martti Ahtisaari', leaderTitle: 'President', fromYear: 1994, toYear: 2000 },
+		{ leaderName: 'Tarja Halonen', leaderTitle: 'President', fromYear: 2000, toYear: 2012 },
+		{ leaderName: 'Sauli Niinistö', leaderTitle: 'President', fromYear: 2012, toYear: 2024 },
+		{ leaderName: 'Alexander Stubb', leaderTitle: 'President', fromYear: 2024 }
+	],
+	DK: [
+		{ leaderName: 'Christian IV', leaderTitle: 'King', fromYear: 1588, toYear: 1648 },
+		{ leaderName: 'Frederick III', leaderTitle: 'King', fromYear: 1648, toYear: 1670 },
+		{ leaderName: 'Christian V', leaderTitle: 'King', fromYear: 1670, toYear: 1699 },
+		{ leaderName: 'Frederick IV', leaderTitle: 'King', fromYear: 1699, toYear: 1730 },
+		{ leaderName: 'Christian VI', leaderTitle: 'King', fromYear: 1730, toYear: 1746 },
+		{ leaderName: 'Frederick V', leaderTitle: 'King', fromYear: 1746, toYear: 1766 },
+		{ leaderName: 'Christian VII', leaderTitle: 'King', fromYear: 1766, toYear: 1808 },
+		{ leaderName: 'Frederick VI', leaderTitle: 'King', fromYear: 1808, toYear: 1839 },
+		{ leaderName: 'Christian VIII', leaderTitle: 'King', fromYear: 1839, toYear: 1848 },
+		{ leaderName: 'Frederick VII', leaderTitle: 'King', fromYear: 1848, toYear: 1863 },
+		{ leaderName: 'Christian IX', leaderTitle: 'King', fromYear: 1863, toYear: 1906 },
+		{ leaderName: 'Frederick VIII', leaderTitle: 'King', fromYear: 1906, toYear: 1912 },
+		{ leaderName: 'Christian X', leaderTitle: 'King', fromYear: 1912, toYear: 1947 },
+		{ leaderName: 'Frederik IX', leaderTitle: 'King', fromYear: 1947, toYear: 1972 },
+		{ leaderName: 'Margrethe II', leaderTitle: 'Queen', fromYear: 1972, toYear: 2024 },
+		{ leaderName: 'Frederik X', leaderTitle: 'King', fromYear: 2024 }
+	],
+	IS: [
+		{ leaderName: 'Christian X', leaderTitle: 'King', fromYear: 1918, toYear: 1944 },
+		{ leaderName: 'Sveinn Björnsson', leaderTitle: 'President', fromYear: 1944, toYear: 1952 },
+		{ leaderName: 'Ásgeir Ásgeirsson', leaderTitle: 'President', fromYear: 1952, toYear: 1968 },
+		{ leaderName: 'Kristján Eldjárn', leaderTitle: 'President', fromYear: 1968, toYear: 1980 },
+		{ leaderName: 'Vigdís Finnbogadóttir', leaderTitle: 'President', fromYear: 1980, toYear: 1996 },
+		{ leaderName: 'Ólafur Ragnar Grímsson', leaderTitle: 'President', fromYear: 1996, toYear: 2016 },
+		{ leaderName: 'Guðni Th. Jóhannesson', leaderTitle: 'President', fromYear: 2016, toYear: 2024 },
+		{ leaderName: 'Halla Tómasdóttir', leaderTitle: 'President', fromYear: 2024 }
+	],
+	EE: [
+		{ leaderName: 'Konstantin Päts', leaderTitle: 'President', fromYear: 1938, toYear: 1940 },
+		{ leaderName: 'Lennart Meri', leaderTitle: 'President', fromYear: 1992, toYear: 2001 },
+		{ leaderName: 'Arnold Rüütel', leaderTitle: 'President', fromYear: 2001, toYear: 2006 },
+		{ leaderName: 'Toomas Hendrik Ilves', leaderTitle: 'President', fromYear: 2006, toYear: 2016 },
+		{ leaderName: 'Kersti Kaljulaid', leaderTitle: 'President', fromYear: 2016, toYear: 2021 },
+		{ leaderName: 'Alar Karis', leaderTitle: 'President', fromYear: 2021 }
+	],
+	LV: [
+		{ leaderName: 'Kārlis Ulmanis', leaderTitle: 'President', fromYear: 1936, toYear: 1940 },
+		{ leaderName: 'Guntis Ulmanis', leaderTitle: 'President', fromYear: 1993, toYear: 1999 },
+		{ leaderName: 'Vaira Vīķe-Freiberga', leaderTitle: 'President', fromYear: 1999, toYear: 2007 },
+		{ leaderName: 'Valdis Zatlers', leaderTitle: 'President', fromYear: 2007, toYear: 2011 },
+		{ leaderName: 'Andris Bērziņš', leaderTitle: 'President', fromYear: 2011, toYear: 2015 },
+		{ leaderName: 'Raimonds Vējonis', leaderTitle: 'President', fromYear: 2015, toYear: 2019 },
+		{ leaderName: 'Egils Levits', leaderTitle: 'President', fromYear: 2019, toYear: 2023 },
+		{ leaderName: 'Edgars Rinkēvičs', leaderTitle: 'President', fromYear: 2023 }
+	],
+	LT: [
+		{ leaderName: 'Antanas Smetona', leaderTitle: 'President', fromYear: 1926, toYear: 1940 },
+		{ leaderName: 'Algirdas Brazauskas', leaderTitle: 'President', fromYear: 1993, toYear: 1998 },
+		{ leaderName: 'Valdas Adamkus', leaderTitle: 'President', fromYear: 1998, toYear: 2003 },
+		{ leaderName: 'Rolandas Paksas', leaderTitle: 'President', fromYear: 2003, toYear: 2004 },
+		{ leaderName: 'Valdas Adamkus', leaderTitle: 'President', fromYear: 2004, toYear: 2009 },
+		{ leaderName: 'Dalia Grybauskaitė', leaderTitle: 'President', fromYear: 2009, toYear: 2019 },
+		{ leaderName: 'Gitanas Nausėda', leaderTitle: 'President', fromYear: 2019 }
+	]
+};

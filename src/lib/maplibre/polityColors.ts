@@ -1,0 +1,192 @@
+/** Fixed palette for major North America polities — stable colors across snapshots. */
+export const COUNTRY_COLORS: Record<string, string> = {
+	US: '#3d6b8e',
+	CA: '#c45c3e',
+	MX: '#4a7c59',
+	CU: '#c0392b',
+	GL: '#6b8cae',
+	CO: '#2e6b4a',
+	VE: '#d4a843',
+	GY: '#5a8f6e',
+	GT: '#7a4a8b',
+	BZ: '#b8860b',
+	HN: '#4a6b8b',
+	SV: '#6b5a8b',
+	NI: '#3d7a6b',
+	CR: '#2e5a8b',
+	PA: '#8b6b5a',
+	HT: '#2e8b8b',
+	DO: '#9b59b6',
+	JM: '#e67e22',
+	BB: '#c45c6e',
+	AG: '#5a7a4a',
+	GD: '#7a5a8b',
+	BS: '#4a8b8b',
+	TT: '#b85a4a',
+	LC: '#6b8b5a',
+	VC: '#8b5a6b',
+	KN: '#5a6b8b',
+	DM: '#6b6b4a',
+	PR: '#5d8aa8',
+	VI: '#5d8aa8',
+	GB: '#4a6b8b',
+	FR: '#3d5a8b',
+	DE: '#6b5a4a',
+	IT: '#4a8b6b',
+	ES: '#c45c4a',
+	PT: '#2e6b4a',
+	NL: '#d4a843',
+	BE: '#8b4a4a',
+	CH: '#c45c6e',
+	PL: '#9b4d6a',
+	RU: '#5a4a6b',
+	CN: '#c0392b',
+	JP: '#9b59b6',
+	IN: '#e67e22',
+	BR: '#27ae60',
+	AU: '#3498db',
+	ZA: '#1abc9c',
+	NG: '#2ecc71',
+	EG: '#f39c12',
+	TR: '#e74c3c',
+	SA: '#16a085',
+	IR: '#8e44ad',
+	KR: '#2980b9',
+	ID: '#d35400',
+	AR: '#7f8c8d',
+	CL: '#34495e',
+	SE: '#5dade2',
+	NO: '#566573',
+	AT: '#cb4335',
+	GR: '#2874a6',
+	IL: '#1f618d',
+	PK: '#196f3d',
+	UA: '#f4d03f',
+	CSA: '#6b4a3a',
+	TX: '#8b7355',
+	KY: '#4a6a7a',
+	VG: '#4a6a7a',
+	MS: '#6a5a7a',
+	AI: '#5a7a6a',
+	BM: '#6a7a8b',
+	TC: '#5a8a7a',
+	AW: '#8b6a5a',
+	CW: '#6a8b7a',
+	SX: '#7a6a8b',
+	BL: '#8b7a6a',
+	MF: '#7a8b6a',
+	PM: '#6a7a9b'
+};
+
+export const FALLBACK_PALETTE = [
+	'#c45c3e',
+	'#4a7c59',
+	'#3d6b8e',
+	'#8b6b4a',
+	'#7a4a8b',
+	'#b8860b',
+	'#2e8b8b',
+	'#9b4d6a'
+] as const;
+
+/** Higher values paint above smaller polities at shared borders. */
+export const COUNTRY_SORT_KEY: Record<string, number> = {
+	US: 100,
+	CA: 95,
+	MX: 90,
+	CSA: 88,
+	TX: 85,
+	GL: 82,
+	CO: 78,
+	VE: 76,
+	CU: 72,
+	GT: 58,
+	HN: 56,
+	NI: 55,
+	CR: 54,
+	PA: 53,
+	SV: 52,
+	GY: 50,
+	BZ: 48,
+	HT: 46,
+	DO: 45,
+	JM: 44,
+	BS: 42,
+	TT: 41,
+	BB: 40,
+	AG: 39,
+	GD: 38,
+	LC: 37,
+	VC: 36,
+	KN: 35,
+	DM: 34,
+	PR: 33,
+	VI: 33,
+	KY: 32,
+	VG: 32,
+	MS: 31,
+	AI: 30,
+	BM: 30,
+	TC: 30,
+	AW: 28,
+	CW: 28,
+	SX: 28,
+	BL: 27,
+	MF: 27,
+	PM: 27
+};
+
+/** Continental-scale polities — always eligible at continent zoom. */
+export const MAJOR_LABEL_CODES = new Set([
+	'US',
+	'CA',
+	'MX',
+	'CU',
+	'GL',
+	'CSA',
+	'TX',
+	'CO',
+	'VE',
+	'BR',
+	'GB',
+	'FR',
+	'DE',
+	'IT',
+	'ES',
+	'RU',
+	'CN',
+	'JP',
+	'IN',
+	'AU',
+	'ZA',
+	'NG',
+	'EG',
+	'TR',
+	'SA',
+	'IR',
+	'KR',
+	'ID',
+	'AR',
+	'PL',
+	'PK',
+	'UA'
+]);
+
+export function polityFillColor(name: string, countryCode?: string): string {
+	if (countryCode && COUNTRY_COLORS[countryCode]) {
+		return COUNTRY_COLORS[countryCode];
+	}
+
+	let hash = 0;
+	for (let i = 0; i < name.length; i++) {
+		hash = (hash * 31 + name.charCodeAt(i)) | 0;
+	}
+	return FALLBACK_PALETTE[Math.abs(hash) % FALLBACK_PALETTE.length];
+}
+
+export function politySortKey(countryCode?: string): number {
+	if (countryCode && COUNTRY_SORT_KEY[countryCode] !== undefined) {
+		return COUNTRY_SORT_KEY[countryCode];
+	}
+	return 30;
+}

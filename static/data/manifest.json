@@ -1,0 +1,232 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-07-31T19:15:16.912Z",
+  "region": "world",
+  "dateRange": {
+    "from": "1600-01-01",
+    "to": "2026-07-31"
+  },
+  "sources": [
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "wikipedia-en",
+      "name": "English Wikipedia (article title resolution)",
+      "url": "https://en.wikipedia.org/",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "curated-v1",
+      "name": "Historical Earth curated sample v1",
+      "license": "Project sample data"
+    },
+    {
+      "id": "natural-earth-50m",
+      "name": "Natural Earth — 50m Admin 0 Countries (supplement)",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain"
+    },
+    {
+      "id": "historical-basemaps",
+      "name": "historical-basemaps — georeferenced world cultural boundaries",
+      "url": "https://github.com/aourednik/historical-basemaps",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "files": {
+    "entities": "entities.json",
+    "granularity": "granularity.json",
+    "borders": [
+      {
+        "date": "1600-01-01",
+        "path": "borders/1600.json"
+      },
+      {
+        "date": "1648-01-01",
+        "path": "borders/1648.json"
+      },
+      {
+        "date": "1700-01-01",
+        "path": "borders/1700.json"
+      },
+      {
+        "date": "1715-01-01",
+        "path": "borders/1715.json"
+      },
+      {
+        "date": "1757-01-01",
+        "path": "borders/1757.json"
+      },
+      {
+        "date": "1776-01-01",
+        "path": "borders/1776.json"
+      },
+      {
+        "date": "1783-01-01",
+        "path": "borders/1783.json"
+      },
+      {
+        "date": "1789-01-01",
+        "path": "borders/1789.json"
+      },
+      {
+        "date": "1801-01-01",
+        "path": "borders/1801.json"
+      },
+      {
+        "date": "1803-01-01",
+        "path": "borders/1803.json"
+      },
+      {
+        "date": "1808-01-01",
+        "path": "borders/1808.json"
+      },
+      {
+        "date": "1815-01-01",
+        "path": "borders/1815.json"
+      },
+      {
+        "date": "1821-01-01",
+        "path": "borders/1821.json"
+      },
+      {
+        "date": "1836-01-01",
+        "path": "borders/1836.json"
+      },
+      {
+        "date": "1845-01-01",
+        "path": "borders/1845.json"
+      },
+      {
+        "date": "1846-01-01",
+        "path": "borders/1846.json"
+      },
+      {
+        "date": "1848-01-01",
+        "path": "borders/1848.json"
+      },
+      {
+        "date": "1860-01-01",
+        "path": "borders/1860.json"
+      },
+      {
+        "date": "1861-01-01",
+        "path": "borders/1861.json"
+      },
+      {
+        "date": "1866-01-01",
+        "path": "borders/1866.json"
+      },
+      {
+        "date": "1871-01-01",
+        "path": "borders/1871.json"
+      },
+      {
+        "date": "1896-01-01",
+        "path": "borders/1896.json"
+      },
+      {
+        "date": "1898-01-01",
+        "path": "borders/1898.json"
+      },
+      {
+        "date": "1910-01-01",
+        "path": "borders/1910.json"
+      },
+      {
+        "date": "1914-01-01",
+        "path": "borders/1914.json"
+      },
+      {
+        "date": "1918-01-01",
+        "path": "borders/1918.json"
+      },
+      {
+        "date": "1930-01-01",
+        "path": "borders/1930.json"
+      },
+      {
+        "date": "1935-01-01",
+        "path": "borders/1935.json"
+      },
+      {
+        "date": "1939-01-01",
+        "path": "borders/1939.json"
+      },
+      {
+        "date": "1942-01-01",
+        "path": "borders/1942.json"
+      },
+      {
+        "date": "1945-01-01",
+        "path": "borders/1945.json"
+      },
+      {
+        "date": "1947-01-01",
+        "path": "borders/1947.json"
+      },
+      {
+        "date": "1949-01-01",
+        "path": "borders/1949.json"
+      },
+      {
+        "date": "1950-01-01",
+        "path": "borders/1950.json"
+      },
+      {
+        "date": "1953-01-01",
+        "path": "borders/1953.json"
+      },
+      {
+        "date": "1960-01-01",
+        "path": "borders/1960.json"
+      },
+      {
+        "date": "1962-01-01",
+        "path": "borders/1962.json"
+      },
+      {
+        "date": "1970-01-01",
+        "path": "borders/1970.json"
+      },
+      {
+        "date": "1979-01-01",
+        "path": "borders/1979.json"
+      },
+      {
+        "date": "1989-01-01",
+        "path": "borders/1989.json"
+      },
+      {
+        "date": "1991-01-01",
+        "path": "borders/1991.json"
+      },
+      {
+        "date": "2000-01-01",
+        "path": "borders/2000.json"
+      },
+      {
+        "date": "2010-01-01",
+        "path": "borders/2010.json"
+      },
+      {
+        "date": "2020-01-01",
+        "path": "borders/2020.json"
+      },
+      {
+        "date": "2024-01-01",
+        "path": "borders/2024.json"
+      }
+    ]
+  },
+  "entityCounts": {
+    "city": 16,
+    "event": 48,
+    "conflict": 3,
+    "route": 1
+  }
+}
