@@ -14,7 +14,8 @@
 		"test": "npm run test:unit -- --run",
 		"data:build": "tsx scripts/build-data.ts",
 		"data:build:fast": "SKIP_WIKIDATA=1 tsx scripts/build-data.ts",
-		"data:validate": "tsx scripts/validate-data.ts"
+		"data:validate": "tsx scripts/validate-data.ts",
+		"screenshots": "node scripts/capture-screenshots.mjs"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^3.0.10",
