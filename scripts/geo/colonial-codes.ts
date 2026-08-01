@@ -5,6 +5,9 @@
 
 const TERRITORY_CODE_BY_FRAGMENT: [RegExp, string][] = [
 	[/martinique/i, 'MQ'],
+	[/cuba \(spain\)/i, 'ES'],
+	[/hispaniola \(spain\)/i, 'ES'],
+	[/florida \(spain\)/i, 'ES'],
 	[/guadeloupe/i, 'GP'],
 	[/réunion|reunion/i, 'RE'],
 	[/french guiana|guiana \(france\)/i, 'GF'],

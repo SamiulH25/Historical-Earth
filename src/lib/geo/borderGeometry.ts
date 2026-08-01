@@ -1,4 +1,5 @@
 import type { Feature, MultiPolygon, Polygon, Position } from 'geojson';
+import { area } from '@turf/turf';
 
 const MIN_RING_POINTS = 4;
 
@@ -67,6 +68,54 @@ export function sanitizeBorderFeatures(features: Feature[]): Feature[] {
 	return sanitized;
 }
 
+/** Combine disjoint territories with the same country code and polity label. */
+export function mergeTerritoriesByCountryCode(features: Feature[]): Feature[] {
+	const byKey = new Map<string, Feature[]>();
+	const unkeyed: Feature[] = [];
+
+	for (const feature of features) {
+		const key = borderFeatureIdentityKey(feature);
+		if (!key) {
+			unkeyed.push(feature);
+			continue;
+		}
+		const group = byKey.get(key) ?? [];
+		group.push(feature);
+		byKey.set(key, group);
+	}
+
+	const merged: Feature[] = [];
+	for (const group of byKey.values()) {
+		if (group.length === 1) {
+			merged.push(group[0]);
+			continue;
+		}
+
+		const coordinates: Position[][][] = [];
+		for (const feature of group) {
+			const geometry = feature.geometry;
+			if (!geometry) continue;
+			if (geometry.type === 'Polygon') {
+				coordinates.push(geometry.coordinates);
+			} else if (geometry.type === 'MultiPolygon') {
+				coordinates.push(...geometry.coordinates);
+			}
+		}
+
+		if (coordinates.length === 0) continue;
+
+		merged.push({
+			...group[0],
+			geometry:
+				coordinates.length === 1
+					? { type: 'Polygon', coordinates: coordinates[0] }
+					: { type: 'MultiPolygon', coordinates }
+		});
+	}
+
+	return [...merged, ...unkeyed];
+}
+
 const SOURCE_PRIORITY: Record<string, number> = {
 	'natural-earth/ne_50m_admin_0_countries': 100,
 	'historical-earth/civil-war-states': 95,
@@ -85,12 +134,26 @@ function sourcePriority(source: unknown): number {
 }
 
 function normalizePolityName(name: string): string {
-	return name
+	const normalized = name
 		.trim()
 		.toLowerCase()
 		.replace(/\./g, '')
 		.replace(/\s+/g, ' ');
+
+	return POLITY_NAME_ALIASES[normalized] ?? normalized;
 }
+
+const POLITY_NAME_ALIASES: Record<string, string> = {
+	'kingdom of scotland': 'scotland',
+	'kingdom of england': 'england',
+	'ayutthaya kingdom': 'ayutthaya',
+	'sultanate of malacca': 'malacca',
+	'republic of the seven zenden': 'swiss confederation',
+	'ethiopian empire': 'ethiopia'
+};
+
+/** ISO codes that may show multiple non-overlapping contemporaneous polities. */
+const CODES_WITH_DISTINCT_POLITIES = new Set(['CN', 'DE', 'GB', 'IN', 'IT']);
 
 const NAME_TO_CODE: Record<string, string> = {
 	colombia: 'CO',
@@ -124,20 +187,60 @@ const NAME_TO_CODE: Record<string, string> = {
 	'united states of america': 'US'
 };
 
-function featureKey(feature: Feature): string | null {
+function borderFeatureIdentityKey(feature: Feature): string | null {
 	const props = feature.properties ?? {};
 	const countryCode =
 		typeof props.countryCode === 'string' ? props.countryCode.toUpperCase() : undefined;
-	if (countryCode) return `code:${countryCode}`;
+	const rawName = String(props.polity ?? props.name ?? '').trim();
+	const polity = normalizePolityName(rawName);
+	const code = countryCode ?? (polity ? NAME_TO_CODE[polity] : undefined);
 
-	const rawName = String(props.name ?? props.polity ?? '').trim();
-	const normalized = normalizePolityName(rawName);
-	const inferredCode = NAME_TO_CODE[normalized];
-	if (inferredCode) return `code:${inferredCode}`;
-
-	if (normalized) return `name:${normalized}`;
+	if (code && CODES_WITH_DISTINCT_POLITIES.has(code) && polity) {
+		return `code:${code}:${polity}`;
+	}
+	if (code) return `code:${code}`;
+	if (polity) return `name:${polity}`;
 
 	return null;
+}
+
+function featureKey(feature: Feature): string | null {
+	return borderFeatureIdentityKey(feature);
+}
+
+function featureArea(feature: Feature): number {
+	try {
+		return area(feature);
+	} catch {
+		return 0;
+	}
+}
+
+function polityRank(name: string): number {
+	const lower = name.toLowerCase();
+	if (lower.includes('empire') || lower.includes('ottoman') || lower.includes('mughal')) return 3;
+	if (lower.includes('kingdom') || lower.includes('tsardom') || lower.includes('confederation')) {
+		return 2;
+	}
+	return 1;
+}
+
+function preferIncomingFeature(existing: Feature, incoming: Feature): boolean {
+	const existingPriority = sourcePriority(existing.properties?.source);
+	const incomingPriority = sourcePriority(incoming.properties?.source);
+	if (incomingPriority !== existingPriority) {
+		return incomingPriority > existingPriority;
+	}
+
+	const existingName = String(existing.properties?.polity ?? existing.properties?.name ?? '');
+	const incomingName = String(incoming.properties?.polity ?? incoming.properties?.name ?? '');
+	const existingRank = polityRank(existingName);
+	const incomingRank = polityRank(incomingName);
+	if (incomingRank !== existingRank) {
+		return incomingRank > existingRank;
+	}
+
+	return featureArea(incoming) > featureArea(existing);
 }
 
 /** Prefer Natural Earth / scenario geometry over coarse historical-basemap duplicates. */
@@ -154,9 +257,7 @@ export function dedupeBorderFeatures(features: Feature[]): Feature[] {
 			continue;
 		}
 
-		const existingPriority = sourcePriority(existing.properties?.source);
-		const incomingPriority = sourcePriority(feature.properties?.source);
-		if (incomingPriority > existingPriority) {
+		if (preferIncomingFeature(existing, feature)) {
 			byKey.set(key, feature);
 		}
 	}

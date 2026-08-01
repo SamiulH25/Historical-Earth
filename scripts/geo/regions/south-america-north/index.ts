@@ -39,7 +39,6 @@ const bundle: RegionalCurationBundle = {
 			'Dutch Guiana': 'GY',
 			'Dutch Guyana': 'GY',
 			'Guyana (Netherlands)': 'GY',
-			'Essequibo': 'GY',
 			'Demerara': 'GY',
 			'Berbice': 'GY',
 

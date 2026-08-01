@@ -109,7 +109,6 @@ const NAME_COUNTRY_CODE: Record<string, string> = {
 	'Republic of Haiti': 'HT',
 	'Empire of Haiti': 'HT',
 	'Barbados': 'BB',
-	'Belize': 'BZ',
 	'Republic of Colombia': 'CO',
 	'Guyana': 'GY',
 	'Dominican Republic': 'DO',

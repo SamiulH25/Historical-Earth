@@ -36,6 +36,39 @@ const GOVERNMENT_ERA_RULES: Record<string, GovernmentEra[]> = {
 		{ governmentType: 'monarchy', polityType: 'empire', fromYear: 1868, toYear: 1946 },
 		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 660, toYear: 1867 }
 	],
+	KR: [
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1948 },
+		{ governmentType: 'monarchy', polityType: 'empire', fromYear: 1897, toYear: 1910 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1392, toYear: 1896 }
+	],
+	TH: [
+		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1932 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1238, toYear: 1931 }
+	],
+	MM: [
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1948 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1044, toYear: 1885 }
+	],
+	LA: [
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1975 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1353, toYear: 1974 }
+	],
+	KH: [
+		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1993 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 802, toYear: 1970 }
+	],
+	MY: [
+		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1957 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1400, toYear: 1956 }
+	],
+	MG: [
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1958 },
+		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1540, toYear: 1897 }
+	],
+	LK: [
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1972 },
+		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1505, toYear: 1947 }
+	],
 	IN: [
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1950 },
 		{ governmentType: 'constitutional_monarchy', polityType: 'empire', fromYear: 1858, toYear: 1947 },
@@ -185,7 +218,8 @@ const GOVERNMENT_ERA_RULES: Record<string, GovernmentEra[]> = {
 	],
 	PE: [
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1824 },
-		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1532, toYear: 1823 }
+		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1532, toYear: 1823 },
+		{ governmentType: 'monarchy', polityType: 'empire', fromYear: 1438, toYear: 1532 }
 	],
 	AR: [
 		{ governmentType: 'federal_republic', polityType: 'nation', fromYear: 1862 },
@@ -211,6 +245,10 @@ const GOVERNMENT_ERA_RULES: Record<string, GovernmentEra[]> = {
 	GY: [
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1970 },
 		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1814, toYear: 1966 }
+	],
+	BZ: [
+		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1981 },
+		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1600, toYear: 1980 }
 	]
 };
 

@@ -35,7 +35,9 @@ export const CLIOPATRIA_GLOBAL_EXCLUSIONS = [
 	'(Portuguese Empire)',
 	'(French Second Republic)',
 	'Bourbon Kingdom of France',
-	'French Second Republic'
+	'French Second Republic',
+	'Patagonian shellfish and marine mammal hunters',
+	'Hispaniola (Spain)'
 ] as const;
 
 /**

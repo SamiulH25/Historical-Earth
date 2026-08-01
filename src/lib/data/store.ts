@@ -181,12 +181,31 @@ trimCache(borderSnapshotDateByActiveDate);
 	return snapshotDate;
 }
 
-export function queryBorderSnapshotForDate(activeDate: string): BorderSnapshot | null {
+async function fetchBorderSnapshotFromPath(
+	date: string,
+	source: string,
+	jsonPath: string
+): Promise<BorderSnapshot> {
+	const response = await fetch(`/data/${jsonPath}`);
+	if (!response.ok) {
+		throw new Error(`Failed to load border snapshot ${jsonPath}: ${response.status}`);
+	}
+	const data = (await response.json()) as BorderSnapshot;
+	return {
+		date: data.date ?? date,
+		source: data.source ?? source,
+		geojson: data.geojson ?? { type: 'FeatureCollection', features: [] }
+	};
+}
+
+export async function queryBorderSnapshotForDate(
+	activeDate: string
+): Promise<BorderSnapshot | null> {
 	const cachedActive = borderSnapshotByDate.get(activeDate);
 	if (cachedActive) return cachedActive;
 
 	const { columns, values } = queryRows(
-		`SELECT date, source, geojson_json
+		`SELECT date, source, json_path
      FROM border_snapshots
      WHERE date <= ?
      ORDER BY date DESC
@@ -201,15 +220,16 @@ export function queryBorderSnapshotForDate(activeDate: string): BorderSnapshot |
 		row[columns[i]] = values[0][i];
 	}
 
-	const snapshot: BorderSnapshot = {
-		date: cellString(row.date) ?? activeDate,
-		source: cellString(row.source) ?? '',
-		geojson: parseJson(row.geojson_json) ?? { type: 'FeatureCollection', features: [] }
-	};
+	const date = cellString(row.date) ?? activeDate;
+	const source = cellString(row.source) ?? '';
+	const jsonPath = cellString(row.json_path);
+	if (!jsonPath) return null;
+
+	const snapshot = await fetchBorderSnapshotFromPath(date, source, jsonPath);
 
 	borderSnapshotByDate.set(activeDate, snapshot);
 	borderSnapshotByDate.set(snapshot.date, snapshot);
-trimCache(borderSnapshotByDate);
+	trimCache(borderSnapshotByDate);
 
 	return snapshot;
 }

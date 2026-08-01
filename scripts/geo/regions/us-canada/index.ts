@@ -45,8 +45,8 @@ const bundle: RegionalCurationBundle = {
 			'(British Empire)': 'GB',
 
 			// Other colonial territories
-			Florida: 'US',
-			'Florida (Spain)': 'US',
+			Florida: 'ES',
+			'Florida (Spain)': 'ES',
 			Virginia: 'US',
 			'Vermont Republic': 'US',
 

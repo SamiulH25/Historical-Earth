@@ -96,12 +96,7 @@ const bundle: RegionalCurationBundle = {
 			'Mamluk Sultanate': 'EG',
 			'Eyalet of Egypt': 'EG',
 			'Ottoman Egypt': 'EG',
-			'Harer (Egypt)': 'ET',
-			Darfur: 'SD',
-			Funj: 'SD',
-			'Wadai Empire': 'CF',
-			Wadai: 'CF',
-			Bagirmi: 'CF'
+			'Harer (Egypt)': 'ET'
 		},
 		labelAnchors: {
 			MA: [-7.1, 31.8],

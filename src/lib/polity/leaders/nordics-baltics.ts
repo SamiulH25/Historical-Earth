@@ -22,6 +22,13 @@ export const NORDICS_BALTICS_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	],
 	SE: [
 		{ leaderName: 'Gustav II Adolf', leaderTitle: 'King', fromYear: 1611, toYear: 1632 },
+		{ leaderName: 'Charles IX', leaderTitle: 'King', fromYear: 1604, toYear: 1611 },
+		{
+			leaderName: 'Charles, Duke of Södermanland',
+			leaderTitle: 'Regent',
+			fromYear: 1599,
+			toYear: 1604
+		},
 		{ leaderName: 'Christina', leaderTitle: 'Queen', fromYear: 1632, toYear: 1654 },
 		{ leaderName: 'Charles X Gustav', leaderTitle: 'King', fromYear: 1654, toYear: 1660 },
 		{ leaderName: 'Charles XI', leaderTitle: 'King', fromYear: 1660, toYear: 1697 },

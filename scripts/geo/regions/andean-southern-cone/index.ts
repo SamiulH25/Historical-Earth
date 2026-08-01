@@ -39,8 +39,6 @@ const bundle: RegionalCurationBundle = {
 			'Vice Royalty of Peru': 'PE',
 			'Viceroyalty of Peru': 'PE',
 			'Captaincy General of Lima': 'PE',
-			'Inca Empire': 'PE',
-			Tawantinsuyu: 'PE',
 			'Peru-Bolivian Confederation': 'PE',
 
 			// Bolivia
@@ -87,16 +85,7 @@ const bundle: RegionalCurationBundle = {
 			Malvinas: 'FK',
 			FK: 'FK',
 
-			// Regional / indigenous labels
-			Patagonia: 'AR',
-			'Patagonian shellfish and marine mammal hunters': 'AR',
-			Mapuche: 'CL',
-			'Mapuche territory': 'CL',
-			Araucanía: 'CL',
-			Guarani: 'PY',
-			'Guaraní': 'PY',
-			'Chaco tribes': 'PY',
-			'Amazon tribes (Andes)': 'PE'
+			// Indigenous / non-state labels: no modern ISO — see historical-polity-denylist.ts
 		},
 		labelAnchors: {
 			AR: [-64, -34],

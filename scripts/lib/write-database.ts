@@ -95,10 +95,11 @@ export function writeHistoricalEarthDatabase(dbPath: string, input: DatabaseWrit
 	}
 
 	const insertBorder = db.prepare(
-		`INSERT INTO border_snapshots (date, source, geojson_json) VALUES (?, ?, ?)`
+		`INSERT INTO border_snapshots (date, source, json_path) VALUES (?, ?, ?)`
 	);
 	for (const snapshot of input.borderSnapshots) {
-		insertBorder.run(snapshot.date, snapshot.source, JSON.stringify(snapshot.geojson));
+		const year = snapshot.date.slice(0, 4);
+		insertBorder.run(snapshot.date, snapshot.source, `borders/${year}.json`);
 	}
 
 	const insertGranularity = db.prepare(

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { LineString, Polygon } from 'geojson';
@@ -10,6 +10,7 @@ import {
 	buildAllBorderSnapshots,
 	resolveBorderSnapshotYears
 } from './geo/world-borders.js';
+import { BORDER_SNAPSHOT_MIN_YEAR } from './geo/border-era.js';
 import { loadMergedRegionalData } from './geo/regions/merge.js';
 import { buildAllGranularityRules } from '../src/lib/data/granularityGlobal.js';
 import { fetchNorthAmericanCities } from './wikidata/fetch-cities.js';
@@ -187,7 +188,7 @@ async function main(): Promise<void> {
 	writeJson(join(DATA_DIR, 'entities.json'), validatedEntities);
 	console.log(`Wrote entities.json (${validatedEntities.length} entities).`);
 
-	console.log('Building world border snapshots (historical-basemaps + Natural Earth)…');
+	console.log('Building world border snapshots (era-stratified: Cliopatria / CShapes / Natural Earth)…');
 	const borderSnapshotYears = await resolveBorderSnapshotYears();
 	console.log(`Border snapshot years: ${borderSnapshotYears.length} (${borderSnapshotYears[0]}–${borderSnapshotYears.at(-1)})`);
 	const borderSnapshots = await buildAllBorderSnapshots(borderSnapshotYears);
@@ -200,6 +201,14 @@ async function main(): Promise<void> {
 		borderRefs.push({ date: validated.date, path: relativePath });
 	}
 	console.log(`Wrote ${borderRefs.length} border snapshots.`);
+
+	const bordersDir = join(DATA_DIR, 'borders');
+	const activeBorderFiles = new Set(borderRefs.map((ref) => ref.path.split('/').pop()));
+	for (const file of readdirSync(bordersDir)) {
+		if (!file.endsWith('.json') || activeBorderFiles.has(file)) continue;
+		unlinkSync(join(bordersDir, file));
+		console.log(`Removed stale border snapshot: ${file}`);
+	}
 
 	const regionalData = await loadMergedRegionalData();
 	const granularity = granularityRulesSchema.parse(
@@ -219,7 +228,10 @@ async function main(): Promise<void> {
 		version: '1.0.0',
 		generatedAt,
 		region: 'world',
-		dateRange: { from: '1600-01-01', to: new Date().toISOString().slice(0, 10) },
+		dateRange: {
+			from: `${BORDER_SNAPSHOT_MIN_YEAR}-01-01`,
+			to: new Date().toISOString().slice(0, 10)
+		},
 		sources: [
 			{
 				id: 'wikidata',
@@ -240,13 +252,25 @@ async function main(): Promise<void> {
 			},
 			{
 				id: 'natural-earth-50m',
-				name: 'Natural Earth — 50m Admin 0 Countries (supplement)',
+				name: 'Natural Earth — 50m Admin 0 Countries',
 				url: 'https://www.naturalearthdata.com/',
 				license: 'Public domain'
 			},
 			{
+				id: 'cshapes-2.1',
+				name: 'CShapes 2.1 — global state borders 1886–2019',
+				url: 'https://icr.ethz.ch/data/cshapes/beta.html',
+				license: 'CC BY-NC-SA 4.0'
+			},
+			{
+				id: 'cliopatria-v0.2.0',
+				name: 'Cliopatria — Seshat global polity boundaries',
+				url: 'https://github.com/Seshat-Global-History-Databank/cliopatria',
+				license: 'CC BY-SA 4.0'
+			},
+			{
 				id: 'historical-basemaps',
-				name: 'historical-basemaps — georeferenced world cultural boundaries',
+				name: 'historical-basemaps — georeferenced world cultural boundaries (legacy supplement)',
 				url: 'https://github.com/aourednik/historical-basemaps',
 				license: 'CC BY 4.0'
 			},

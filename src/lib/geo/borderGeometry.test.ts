@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Feature } from 'geojson';
 import {
 	dedupeBorderFeatures,
+	mergeTerritoriesByCountryCode,
 	prepareBorderFeatures,
 	sanitizeFeatureGeometry
 } from '$lib/geo/borderGeometry';
@@ -149,5 +150,130 @@ describe('borderGeometry', () => {
 
 		const result = prepareBorderFeatures([russia, us]);
 		expect(result.map((f) => f.properties?.countryCode).sort()).toEqual(['RU', 'US']);
+	});
+
+	it('keeps distinct GB polities separate during territory merge', () => {
+		const scotland = polygonFeature(
+			'scotland',
+			[
+				[-5, 55],
+				[-1, 55],
+				[-1, 58],
+				[-5, 58],
+				[-5, 55]
+			],
+			{ polity: 'Scotland', countryCode: 'GB', leaderName: 'James VI' }
+		);
+		const england = polygonFeature(
+			'england',
+			[
+				[-3, 50],
+				[1, 50],
+				[1, 53],
+				[-3, 53],
+				[-3, 50]
+			],
+			{ polity: 'England and Ireland', countryCode: 'GB', leaderName: 'Elizabeth I' }
+		);
+
+		const merged = mergeTerritoriesByCountryCode([scotland, england]);
+		expect(merged).toHaveLength(2);
+		expect(merged.map((f) => f.properties?.polity).sort()).toEqual([
+			'England and Ireland',
+			'Scotland'
+		]);
+	});
+
+	it('dedupes coded polities by country code while keeping GB crowns separate', () => {
+		const basemapScotland = polygonFeature(
+			'scotland-basemap',
+			[
+				[-5, 55],
+				[-1, 55],
+				[-1, 58],
+				[-5, 58],
+				[-5, 55]
+			],
+			{
+				polity: 'Scotland',
+				countryCode: 'GB',
+				source: 'aourednik/historical-basemaps'
+			}
+		);
+		const cliopatriaScotland = polygonFeature(
+			'scotland-clio',
+			[
+				[-5, 55],
+				[-1, 55],
+				[-1, 58],
+				[-5, 58],
+				[-5, 55]
+			],
+			{
+				polity: 'Kingdom of Scotland',
+				countryCode: 'GB',
+				source: 'seshat/cliopatria-v0.2.0'
+			}
+		);
+		const england = polygonFeature(
+			'england',
+			[
+				[-3, 50],
+				[1, 50],
+				[1, 53],
+				[-3, 53],
+				[-3, 50]
+			],
+			{
+				polity: 'England and Ireland',
+				countryCode: 'GB',
+				leaderName: 'Elizabeth I',
+				source: 'aourednik/historical-basemaps'
+			}
+		);
+
+		const result = dedupeBorderFeatures([basemapScotland, cliopatriaScotland, england]);
+		expect(result).toHaveLength(2);
+		expect(result.map((f) => f.properties?.polity).sort()).toEqual([
+			'England and Ireland',
+			'Scotland'
+		]);
+	});
+
+	it('dedupes same-code basemap and Cliopatria duplicates by country code', () => {
+		const basemap = polygonFeature(
+			'th-basemap',
+			[
+				[98, 12],
+				[102, 12],
+				[102, 16],
+				[98, 16],
+				[98, 12]
+			],
+			{
+				polity: 'Ayutthaya',
+				countryCode: 'TH',
+				source: 'aourednik/historical-basemaps'
+			}
+		);
+		const cliopatria = polygonFeature(
+			'th-clio',
+			[
+				[98, 12],
+				[102, 12],
+				[102, 16],
+				[98, 16],
+				[98, 12]
+			],
+			{
+				polity: 'Ayutthaya Kingdom',
+				countryCode: 'TH',
+				source: 'seshat/cliopatria-v0.2.0'
+			}
+		);
+
+		const result = dedupeBorderFeatures([basemap, cliopatria]);
+		expect(result).toHaveLength(1);
+		expect(result[0].properties?.source).toContain('historical-basemaps');
 	});
 });

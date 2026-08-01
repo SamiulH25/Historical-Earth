@@ -21,6 +21,7 @@ import { WEST_AFRICA_LEADER_TERMS } from './leaders/west-africa.js';
 import { SOUTH_AMERICA_NORTH_LEADER_TERMS } from './leaders/south-america-north.js';
 import { SOUTHEAST_ASIA_LEADER_TERMS } from './leaders/southeast-asia.js';
 import { WESTERN_EUROPE_LEADER_TERMS } from './leaders/western-europe.js';
+import { POLITY_LEADER_TERMS } from './leaders/polity-overrides.js';
 import type { LeaderTerm } from './leader-term.js';
 
 export type { LeaderTerm } from './leader-term.js';
@@ -376,4 +377,25 @@ export function getLeaderForYear(countryCode: string, year: number): LeaderInfo 
 	}
 
 	return undefined;
+}
+
+export function getLeaderForPolity(polityName: string, year: number): LeaderInfo | undefined {
+	const terms = POLITY_LEADER_TERMS[polityName.trim()];
+	if (!terms?.length) return undefined;
+
+	for (const term of [...terms].sort((a, b) => b.fromYear - a.fromYear)) {
+		if (year >= term.fromYear && (term.toYear === undefined || year <= term.toYear)) {
+			return { leaderName: term.leaderName, leaderTitle: term.leaderTitle };
+		}
+	}
+
+	return undefined;
+}
+
+export function resolveLeader(
+	polityName: string,
+	countryCode: string | undefined,
+	year: number
+): LeaderInfo | undefined {
+	return getLeaderForPolity(polityName, year) ?? (countryCode ? getLeaderForYear(countryCode, year) : undefined);
 }

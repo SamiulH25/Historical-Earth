@@ -12,10 +12,10 @@ import {
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
 import { AMERICAS_BBOX } from './americas-bbox.js';
-import { inferColonialCountryCode } from './colonial-codes.js';
+import { resolveExplicitCountryCode } from './resolve-country-code.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 import { getPolityMetadata } from './government-types.js';
-import { getLeaderForYear } from './polity-leaders.js';
+import { resolveLeader } from '../../src/lib/polity/leaders.js';
 import {
 	HISTORICAL_BASEMAP_CE_YEARS,
 	HISTORICAL_BASEMAPS_SOURCE_ID,
@@ -45,7 +45,6 @@ const BASE_NAME_COUNTRY_CODE: Record<string, string> = {
 	Greenland: 'GL',
 	Cuba: 'CU',
 	'Cuba (Spain)': 'CU',
-	'Hispaniola (Spain)': 'HT',
 	Spain: 'ES',
 	'Vice-Royalty of New Spain': 'MX',
 	'Vice Royalty of New Spain': 'MX',
@@ -65,7 +64,7 @@ const BASE_NAME_COUNTRY_CODE: Record<string, string> = {
 	Nicaragua: 'NI',
 	'Costa Rica': 'CR',
 	Panama: 'PA',
-	Belize: 'BZ',
+	'British Honduras': 'BZ',
 	Guatemala: 'GT',
 	Honduras: 'HN',
 	'El Salvador': 'SV',
@@ -149,15 +148,6 @@ function readBasemapName(feature: Feature): string {
 	return String(props.NAME ?? props.name ?? props.SUBJECTO ?? props.PARTOF ?? 'Unknown').trim();
 }
 
-function resolveExplicitCountryCode(
-	name: string,
-	nameCountryCode: Record<string, string>
-): string | undefined {
-	if (nameCountryCode[name]) return nameCountryCode[name];
-	return inferColonialCountryCode(name);
-}
-
-/** @deprecated Use resolveExplicitCountryCode — generic name heuristics caused anachronistic ISO codes. */
 function inferCountryCode(name: string, nameCountryCode: Record<string, string>): string | undefined {
 	return resolveExplicitCountryCode(name, nameCountryCode);
 }
@@ -242,7 +232,7 @@ function annotateBasemapFeature(
 	const countryCode = resolveExplicitCountryCode(rawName, lookups.nameCountryCode);
 	const curated = Boolean(countryCode);
 	const metadata = curated ? getPolityMetadata(countryCode!, year) : null;
-	const leader = curated ? getLeaderForYear(countryCode!, year) : undefined;
+	const leader = curated ? resolveLeader(rawName, countryCode, year) : undefined;
 	const pickId = countryCode
 		? `${PICK_ID_PREFIX}${countryCode}`
 		: `${PICK_ID_PREFIX}hb:${slugPolityId(rawName)}`;

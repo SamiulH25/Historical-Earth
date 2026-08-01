@@ -546,34 +546,6 @@
     "reason": "West African democratization wave"
   },
   {
-    "regionId": "east-africa-horn",
-    "from": "1974-09-01",
-    "to": "1991-05-31",
-    "stepDays": 30,
-    "reason": "Ethiopian Civil War"
-  },
-  {
-    "regionId": "east-africa-horn",
-    "from": "1998-05-01",
-    "to": "2000-12-31",
-    "stepDays": 30,
-    "reason": "Eritrean–Ethiopian War"
-  },
-  {
-    "regionId": "east-africa-horn",
-    "from": "1994-04-06",
-    "to": "1994-07-18",
-    "stepDays": 7,
-    "reason": "Rwandan genocide"
-  },
-  {
-    "regionId": "east-africa-horn",
-    "from": "2020-11-01",
-    "to": "2022-11-30",
-    "stepDays": 30,
-    "reason": "Tigray War"
-  },
-  {
     "regionId": "southern-africa",
     "from": "1960-01-01",
     "to": "1960-12-31",

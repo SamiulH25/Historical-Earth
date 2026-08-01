@@ -6,23 +6,38 @@ Historical Earth combines **curated narratives** with **automated ingestion** fr
 
 | Layer | Source today | Snapshots | Notes |
 |-------|----------------|-----------|-------|
-| Borders | [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps) + Natural Earth 50m admin-0 | 34 years (1600–2024) | Basemap polities pre-1900; NE coastlines for modern states; Civil War + Mexican–American War scenarios |
+| Borders | Era-stratified: Cliopatria (<1886), CShapes 2.1 (1886–2019), Natural Earth (≥2020) | 1600–2024 snapshots (medieval from 1000 when enabled) | NA scenarios (Civil War, Mexican–American War) overlay CShapes era |
 | Cities / events | Curated + Wikidata + Wikipedia lists | 68 entities | Americas focus |
 | Conflicts | Curated polygons + points | 1 zone + 3 points | Thin; not tied to academic war datasets yet |
 | Trade routes | Curated | 1 (NAFTA/USMCA) | Line geometry densified for globe rendering |
 | Leaders / government | Curated `leaders.ts` + era rules | Per ISO/year | Flags and government types vary by regime (`flag-eras.ts`, `government-eras.ts`) |
 
-The timeline runs **1600 → today** across the Americas with era-based scrub granularity.
+The app timeline currently runs **1600 → today**. Border snapshots use the same floor (`BORDER_SNAPSHOT_MIN_YEAR` in `scripts/geo/border-era.ts`); lower it to **1000** when enabling medieval UI — anchor years are already defined in `MEDIEVAL_ANCHOR_YEARS`.
 
 ## Border pipeline (implemented)
 
 Build path: `scripts/geo/world-borders.ts` → `static/data/historical-earth.db`.
 
-1. **Historical basemaps** — world cultural/political layers at ~20 CE snapshot years.
-2. **Natural Earth admin-0** — modern country polygons; **full replacement only from 2020+**; earlier years prefer basemap geometry with NE filling gaps.
-3. **Scenario overrides** — US Civil War (admin-1 state union), Mexican–American War (1845–1848).
-4. **Geometry cleanup** — empty polygon rings removed, duplicate polities deduped (NE preferred), Russia slivers excluded in Americas-only builds (`src/lib/geo/borderGeometry.ts`).
-5. **Era-varying flags & government** — `src/lib/polity/flag-eras.ts` and `government-eras.ts` resolve regime-specific flags and polity types by year at build and runtime.
+### Era-stratified sources
+
+| Era | Years | Primary source | Module |
+|-----|-------|----------------|--------|
+| Medieval / early modern | < 1886 | **Cliopatria** (world scope) | `cliopatria-world-borders.ts` |
+| Modern nation-states | 1886–2019 | **CShapes 2.1** | `cshapes-borders.ts` |
+| Contemporary | ≥ 2020 | **Natural Earth** 50m admin-0 | `fetch-natural-earth.ts` |
+
+Era routing is defined in `scripts/geo/border-era.ts` (`getBorderEra`).
+
+### Build steps
+
+1. **Cliopatria** — world polity index with area threshold; explicit ISO codes only when curated (`resolve-country-code.ts`).
+2. **CShapes 2.1** — filter polygons active on January 1 of snapshot year; map `cntry_name`/`gwcode` to ISO.
+3. **Natural Earth** — full admin-0 replacement for contemporary borders.
+4. **Scenario overrides** — US Civil War, Mexican–American War (CShapes era only).
+5. **Geometry cleanup** — `prepareBorderFeatures` (`src/lib/geo/borderGeometry.ts`).
+6. **Era-varying flags & government** — `flag-eras.ts`, `government-eras.ts`.
+
+Medieval anchor years (1000, 1200, 1300, 1400, 1500) are reserved in `MEDIEVAL_ANCHOR_YEARS` for future Cliopatria/OHM expansion.
 
 Attribution: record all sources in `static/data/manifest.json` (`sources[]`).
 
@@ -36,17 +51,18 @@ Prioritized for **historical accuracy** while staying fun and shippable. Mix aut
 
 | Source | Coverage | Format | License | Best for |
 |--------|----------|--------|---------|----------|
-| **[aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps)** | World, ~20 CE snapshots (1600–2010) | GeoJSON | CC BY-SA 4.0 | Colonial empires, pre-modern polities, Americas overview |
+| **[Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria)** (Seshat) | Global polities, deep time | GeoJSON | CC BY-SA 4.0 | Pre-1886 / medieval (primary) |
+| **[CShapes 2.1](https://icr.ethz.ch/data/cshapes/beta.html)** | 1886–2019 global states + colonies | GeoJSON, Shapefile, CSV | **CC BY-NC-SA 4.0** | Research-grade country-year borders; 20th century |
 | **[Natural Earth](https://www.naturalearthdata.com/)** | Modern countries | GeoJSON/Shapefile | Public domain | Accurate modern coastlines and admin-0 |
-| **[CShapes 2.0](https://icr.ethz.ch/data/cshapes/)** | 1886–2019 global states + colonies | GeoJSON, Shapefile, CSV | Academic / open | Research-grade country-year borders; good for 20th century |
+| **[aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps)** | World, ~20 CE snapshots | GeoJSON | CC BY-SA 4.0 | Legacy supplement; optional thin overlay |
 | **[OpenHistoricalMap](https://www.openhistoricalmap.org/)** | Settlement + boundary relations with `start_date` / `end_date` | OSM PBF, Overpass API | ODbL (CC0 where contributed) | City-level detail, infrastructure, granular boundary changes |
-| **[Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria)** (Seshat) | Global polities, deep time | GeoJSON | CC BY-SA | Deep antiquity; needs heavy Americas clipping (partially integrated) |
 
-**Integration plan**
+**Integration status**
 
-- Keep historical-basemaps + NE as the fast path (already live).
-- Add **CShapes** for 1886+ as a validation layer and to fill gaps between basemap snapshot years.
-- Add **OHM Overpass** builder for key dates (1776, 1861, 1914, 1945) when we need city-scale accuracy.
+- **Cliopatria** — live for < 1886 (world scope).
+- **CShapes 2.1** — live for 1886–2019.
+- **Natural Earth** — live for ≥ 2020.
+- **OHM Overpass** — planned for key dates when city-scale accuracy is needed.
 
 ### Tier 2 — Dynamic war progression (front lines & control)
 
@@ -81,11 +97,22 @@ No single global “front line” dataset exists. Use a **hybrid model**:
 
 ## Licensing & attribution checklist
 
-- **historical-basemaps** — CC BY-SA 4.0; link GitHub repo in manifest.
+- **Cliopatria** — CC BY-SA 4.0; link Zenodo/GitHub in manifest.
+- **CShapes 2.1** — **CC BY-NC-SA 4.0** (non-commercial share-alike). Cite Schvitz et al. 2022. **Note:** NC license may restrict commercial deployment — review before production use.
 - **Natural Earth** — public domain; credit in manifest.
-- **CShapes** — cite Weidmann et al. 2020 / CShapes 2.0 paper if used.
+- **historical-basemaps** — CC BY-SA 4.0; link GitHub repo in manifest.
 - **OpenHistoricalMap** — ODbL; share-alike considerations if we redistribute edited tiles.
 - **Wikipedia/Wikidata** — CC BY-SA 3.0 / CC0; retain Q-id links on cards.
+
+### CShapes manual setup
+
+If automatic download fails, set:
+
+```bash
+export CSHAPES_GEOJSON_PATH=/path/to/CShapes-2.1.geojson
+```
+
+Download from [CShapes beta page](https://icr.ethz.ch/data/cshapes/beta.html) (`CShapes-2.1.geojson`).
 
 ---
 
@@ -94,6 +121,7 @@ No single global “front line” dataset exists. Use a **hybrid model**:
 | Env | Effect |
 |-----|--------|
 | `SKIP_WIKIDATA=1` | Curated entities only; no Wikidata city coords or Wikipedia event import |
+| `CSHAPES_GEOJSON_PATH` | Use local CShapes GeoJSON instead of downloading |
 | `npm run data:build` | Full pipeline including Wikipedia events |
 | `npm run data:build:fast` | Same with `SKIP_WIKIDATA=1` |
 

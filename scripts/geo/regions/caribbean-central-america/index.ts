@@ -31,7 +31,6 @@ const bundle: RegionalCurationBundle = {
 			'Cuban Communists': 'CU',
 			'Cuban Nationalists': 'CU',
 			CU: 'CU',
-			'Hispaniola (Spain)': 'HT',
 
 			// Haiti & Dominican Republic
 			Haiti: 'HT',
@@ -50,7 +49,6 @@ const bundle: RegionalCurationBundle = {
 			'Costa Rica': 'CR',
 			'Republic of Costa Rica': 'CR',
 			Panama: 'PA',
-			Belize: 'BZ',
 			'British Honduras': 'BZ',
 			'El Salvador': 'SV',
 			'Republic of El Salvador': 'SV',

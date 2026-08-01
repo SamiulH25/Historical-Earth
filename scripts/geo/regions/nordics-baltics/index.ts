@@ -9,7 +9,7 @@ const bundle: RegionalCurationBundle = {
 			// Norway
 			Norway: 'NO',
 			'Kingdom of Norway': 'NO',
-			'Denmark-Norway': 'NO',
+			'Denmark-Norway': 'DK',
 			'Union between Sweden and Norway': 'NO',
 			'United Kingdoms of Sweden and Norway': 'NO',
 			NO: 'NO',

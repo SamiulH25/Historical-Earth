@@ -56,7 +56,7 @@ CREATE TABLE IF NOT EXISTS conflict_zones (
 CREATE TABLE IF NOT EXISTS border_snapshots (
   date TEXT PRIMARY KEY,
   source TEXT NOT NULL,
-  geojson_json TEXT NOT NULL
+  json_path TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS granularity_rules (

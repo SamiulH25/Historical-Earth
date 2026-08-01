@@ -88,10 +88,7 @@ const bundle: RegionalCurationBundle = {
 			Adal: 'ET',
 			Awsa: 'ET',
 			Oromo: 'ET',
-			'Harer (Egypt)': 'ET',
-			Madagascar: 'MG',
-			Imerina: 'MG',
-			'Expansionist Kingdom of Merina': 'MG',
+			'Harer (Egypt)': 'ET'
 			'British East Africa': 'KE',
 			'British Protectorate': 'KE',
 			'Rift Valley States': 'KE',

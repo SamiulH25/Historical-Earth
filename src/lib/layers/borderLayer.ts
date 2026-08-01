@@ -9,7 +9,7 @@ import {
 } from '$lib/polity/governmentTypes';
 import { getEraPolityMetadata } from '$lib/polity/government-eras';
 import type { GovernmentType, PolityType } from '$lib/polity/governmentTypes';
-import { getLeaderForYear, getLeaderYearFromDate } from '$lib/polity/leaders';
+import { getLeaderForYear, getLeaderYearFromDate, resolveLeader } from '$lib/polity/leaders';
 import { queryBorderSnapshotDateForDate, queryBorderSnapshotForDate } from '$lib/data/store';
 import { requestMapRender } from '$lib/maplibre/map';
 import {
@@ -43,7 +43,7 @@ const geometryCache = new Map<string, FeatureCollection>();
 const labelSourceCache = new Map<string, FeatureCollection>();
 
 /** Bump when label layout logic changes so HMR does not reuse stale caches. */
-const LABEL_CACHE_VERSION = 10;
+const LABEL_CACHE_VERSION = 16;
 
 const LEGACY_LABEL_LAYERS = [
 	'border-labels',
@@ -108,7 +108,7 @@ function buildPolityCard(
 	};
 }
 
-function enrichBorderGeometry(feature: Feature): Feature | null {
+function enrichBorderGeometry(feature: Feature, leaderYear: number): Feature | null {
 	const cleaned = sanitizeFeatureGeometry(feature);
 	if (!cleaned) return null;
 
@@ -116,10 +116,13 @@ function enrichBorderGeometry(feature: Feature): Feature | null {
 	const rawName = String(props.name ?? props.polity ?? props.NAME ?? 'Unknown');
 	const name = formatPolityDisplayName(rawName);
 	const countryCode = typeof props.countryCode === 'string' ? props.countryCode : undefined;
+	const curated = props.curated === true;
 	const flagId =
-		typeof props.flagId === 'string'
-			? props.flagId
-			: flagIdForCountryCode(countryCode);
+		curated && countryCode
+			? flagIdForCountryCode(countryCode, leaderYear)
+			: typeof props.flagId === 'string'
+				? props.flagId
+				: flagIdForCountryCode(countryCode, leaderYear);
 	const pickId =
 		typeof props.historicalEarthId === 'string'
 			? props.historicalEarthId
@@ -151,7 +154,7 @@ function registerBorderPickables(
 
 	for (const feature of geojson.features) {
 		const props = feature.properties ?? {};
-		const rawName = String(props.name ?? props.polity ?? 'Unknown');
+		const rawName = String(props.polity ?? props.name ?? 'Unknown');
 		const name = formatPolityDisplayName(rawName);
 		const countryCode =
 			typeof props.countryCode === 'string' ? props.countryCode : undefined;
@@ -163,7 +166,7 @@ function registerBorderPickables(
 			typeof props[PICK_ID_PROPERTY] === 'string' ? props[PICK_ID_PROPERTY] : undefined;
 		if (!pickId) continue;
 
-		const leader = countryCode ? getLeaderForYear(countryCode, leaderYear) : undefined;
+		const leader = resolveLeader(rawName, countryCode, leaderYear);
 		const metadata = resolvePolityMetadata(
 			countryCode,
 			leaderYear,
@@ -199,7 +202,7 @@ function buildLabelFeatures(geojson: FeatureCollection, activeDate: string): Fea
 		const lat = Number(props.labelCentroidLat);
 		if (!Number.isFinite(lon) || !Number.isFinite(lat)) continue;
 
-		const rawName = String(props.name ?? props.polity ?? 'Unknown');
+		const rawName = String(props.polity ?? props.name ?? 'Unknown');
 		const name = formatPolityDisplayName(rawName);
 		const curated = props.curated === true;
 		const countryCode =
@@ -211,7 +214,7 @@ function buildLabelFeatures(geojson: FeatureCollection, activeDate: string): Fea
 			typeof props.governmentType === 'string' ? props.governmentType : undefined;
 		const polityType =
 			typeof props.polityType === 'string' ? props.polityType : undefined;
-		const leader = countryCode ? getLeaderForYear(countryCode, leaderYear) : undefined;
+		const leader = resolveLeader(rawName, countryCode, leaderYear);
 		const bakedLeaderName =
 			typeof props.leaderName === 'string' ? props.leaderName : undefined;
 		const bakedLeaderTitle =
@@ -220,15 +223,13 @@ function buildLabelFeatures(geojson: FeatureCollection, activeDate: string): Fea
 			? resolvePolityMetadata(countryCode, leaderYear, governmentType, polityType)
 			: null;
 		const flagId = curated
-			? typeof props.flagId === 'string' && props.flagId
-				? props.flagId
-				: flagIdForCountryCode(countryCode, leaderYear)
+			? flagIdForCountryCode(countryCode, leaderYear)
 			: undefined;
 		const subtext = curated
 			? formatPolitySubtext(
 					countryCode === 'GL' && leaderYear < 1953 ? undefined : metadata?.governmentType,
-					leader?.leaderTitle,
-					leader?.leaderName
+					leader?.leaderTitle ?? bakedLeaderTitle,
+					leader?.leaderName ?? bakedLeaderName
 				)
 			: bakedLeaderName
 				? `${bakedLeaderTitle?.trim() || 'Leader'} ${bakedLeaderName}`
@@ -576,8 +577,8 @@ export function createBorderLayer(map: MapLibreMap): LayerHandle {
 		map.getCanvas().style.cursor = '';
 	}
 
-	function applySnapshot(date: string): void {
-		const snapshot = queryBorderSnapshotForDate(date);
+	async function applySnapshot(date: string): Promise<void> {
+		const snapshot = await queryBorderSnapshotForDate(date);
 		if (!snapshot) {
 			console.warn(`No border snapshot for date ${date}`);
 			return;
@@ -595,7 +596,7 @@ export function createBorderLayer(map: MapLibreMap): LayerHandle {
 		let borderData = geometryCache.get(snapshot.date);
 		if (!borderData || snapshotChanged) {
 			const features = snapshot.geojson.features
-				.map((feature) => enrichBorderGeometry(feature as Feature))
+				.map((feature) => enrichBorderGeometry(feature as Feature, leaderYear))
 				.filter((feature): feature is Feature => feature !== null);
 
 			borderData = {

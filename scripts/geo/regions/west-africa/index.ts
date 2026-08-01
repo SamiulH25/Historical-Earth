@@ -6,8 +6,7 @@ import type { RegionalCurationBundle } from '../merge.js';
 const bundle: RegionalCurationBundle = {
 	border: {
 		nameCountryCode: {
-			// Senegal
-			Senegal: 'SN',
+			// Senegal (modern state only — not pre-colonial polity name)
 			'Republic of Senegal': 'SN',
 			'French West Africa (Senegal)': 'SN',
 			'Senegambia': 'SN',
@@ -71,8 +70,7 @@ const bundle: RegionalCurationBundle = {
 			'Togoland': 'TG',
 			TG: 'TG',
 
-			// Benin
-			Benin: 'BJ',
+			// Benin / Dahomey (modern — not Kingdom of Benin in Nigeria)
 			'Republic of Benin': 'BJ',
 			Dahomey: 'BJ',
 			'Kingdom of Dahomey': 'BJ',
@@ -119,65 +117,9 @@ const bundle: RegionalCurationBundle = {
 			'Republic of Cape Verde': 'CV',
 			'Cabo Verde': 'CV',
 			'Portuguese Cape Verde': 'CV',
-			CV: 'CV',
+			CV: 'CV'
 
-			// Pre-colonial empires and kingdoms
-			Songhai: 'ML',
-			'Songhai Empire': 'ML',
-			Mali: 'ML',
-			'Mali Empire': 'ML',
-			Asante: 'GH',
-			'Asante Empire': 'GH',
-			Akan: 'GH',
-			Fante: 'GH',
-			Accra: 'GH',
-			'Gold Coast': 'GH',
-			'Gold Coast (GB)': 'GH',
-			Benin: 'NG',
-			'Kingdom of Benin': 'NG',
-			Oyo: 'NG',
-			'Oyo Empire': 'NG',
-			'Hausa States': 'NG',
-			'Bornu-Kanem': 'NG',
-			'Kanem-Bornu': 'NG',
-			'Sokoto Caliphate': 'NG',
-			'Fulani Empire': 'NG',
-			'Borgu States': 'NG',
-			Lagos: 'NG',
-			Ibadan: 'NG',
-			Calabar: 'NG',
-			Opobo: 'NG',
-			Dahomey: 'BJ',
-			Cotonou: 'BJ',
-			'Futa Jalon': 'GN',
-			'Futa Toro': 'SN',
-			Segu: 'ML',
-			Kaarta: 'ML',
-			'Dendi Kingdom': 'ML',
-			'Mossi States': 'BF',
-			'Wassoulou Empire': 'ML',
-			'First Samori Empire': 'ML',
-			'Second Samori Empire': 'ML',
-			'Rabih az-Zubayr': 'NE',
-			'Sultanate of Damagaram': 'NE',
-			Air: 'NE',
-			Tekrur: 'SN',
-			'Ato trading confederacy': 'SN',
-			Senegal: 'SN',
-			'Senegal (FR)': 'SN',
-			Gambia: 'GM',
-			'Sierra Leone': 'SL',
-			Liberia: 'LR',
-			'Ivory Coast': 'CI',
-			Togoland: 'TG',
-			'Portuguese Guinea': 'GW',
-			Portugal: 'PT',
-
-			// Regional / historical
-			'French West Africa': 'SN',
-			'British West Africa': 'GH',
-			'West African Federation': 'GH',
-			'Portuguese West Africa': 'GW'
+			// Pre-colonial empires: do not map to modern ISO — see historical-polity-denylist.ts
 		},
 		labelAnchors: {
 			SN: [-14.5, 14.5],
