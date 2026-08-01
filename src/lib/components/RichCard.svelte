@@ -1,13 +1,35 @@
 <script lang="ts">
-	import { fly, fade } from 'svelte/transition';
+	import { scale } from 'svelte/transition';
+	import type { Map } from 'maplibre-gl';
 	import { formatGovernmentType } from '$lib/polity/governmentTypes';
+	import { computeCardPlacement, leaderPath } from '$lib/maplibre/cardPlacement';
+	import { mapStore } from '$lib/stores/mapStore';
 	import { selectionStore } from '$lib/stores/selectionStore';
+	import type { GeoAnchor } from '$lib/stores/selectionStore';
 
-	let selection = $state({ entityId: null as string | null, card: null as import('$lib/layers/types').RichCardContent | null });
+	const CARD_WIDTH = 300;
+	const CARD_FALLBACK_HEIGHT = 280;
+
+	let selection = $state({
+		entityId: null as string | null,
+		card: null as import('$lib/layers/types').RichCardContent | null,
+		anchor: null as GeoAnchor | null
+	});
+
+	let map: Map | null = $state(null);
+	let cardEl: HTMLElement | undefined = $state();
+	let placement = $state<ReturnType<typeof computeCardPlacement> | null>(null);
+	let leaderD = $state('');
 
 	$effect(() => {
 		return selectionStore.subscribe((value) => {
 			selection = value;
+		});
+	});
+
+	$effect(() => {
+		return mapStore.subscribe((value) => {
+			map = value;
 		});
 	});
 
@@ -18,214 +40,397 @@
 	function handleKeydown(event: KeyboardEvent) {
 		if (event.key === 'Escape') dismiss();
 	}
+
+	function anchorToScreen(anchor: GeoAnchor): { x: number; y: number } | null {
+		if (!map) return null;
+		const projected = map.project([anchor.lon, anchor.lat]);
+		const rect = map.getContainer().getBoundingClientRect();
+		return {
+			x: rect.left + projected.x,
+			y: rect.top + projected.y
+		};
+	}
+
+	function updatePlacement() {
+		if (!selection.card || !selection.anchor) {
+			placement = null;
+			leaderD = '';
+			return;
+		}
+
+		const anchorScreen = anchorToScreen(selection.anchor);
+		if (!anchorScreen) {
+			placement = null;
+			leaderD = '';
+			return;
+		}
+
+		const cardHeight = cardEl?.offsetHeight ?? CARD_FALLBACK_HEIGHT;
+		const nextPlacement = computeCardPlacement(
+			anchorScreen,
+			CARD_WIDTH,
+			cardHeight,
+			{ width: window.innerWidth, height: window.innerHeight }
+		);
+		placement = nextPlacement;
+		leaderD = leaderPath(nextPlacement.lineStart, nextPlacement.lineEnd);
+	}
+
+	$effect(() => {
+		selection.card;
+		selection.anchor;
+		map;
+		cardEl;
+		updatePlacement();
+	});
+
+	$effect(() => {
+		if (!cardEl) return;
+		const observer = new ResizeObserver(() => updatePlacement());
+		observer.observe(cardEl);
+		return () => observer.disconnect();
+	});
+
+	$effect(() => {
+		const activeMap = map;
+		if (!activeMap) return;
+
+		let raf: number | null = null;
+		const scheduleUpdate = () => {
+			if (raf !== null) cancelAnimationFrame(raf);
+			raf = requestAnimationFrame(() => {
+				raf = null;
+				updatePlacement();
+			});
+		};
+
+		const onMove = () => scheduleUpdate();
+		activeMap.on('move', onMove);
+		activeMap.on('resize', onMove);
+
+		const onWindowResize = () => scheduleUpdate();
+		window.addEventListener('resize', onWindowResize);
+
+		return () => {
+			if (raf !== null) cancelAnimationFrame(raf);
+			activeMap.off('move', onMove);
+			activeMap.off('resize', onMove);
+			window.removeEventListener('resize', onWindowResize);
+		};
+	});
+
+	const metaParts = $derived.by(() => {
+		const card = selection.card;
+		if (!card) return [];
+		const parts: string[] = [];
+		if (card.dateLabel) parts.push(card.dateLabel);
+		if (card.governmentType) parts.push(formatGovernmentType(card.governmentType));
+		return parts;
+	});
 </script>
 
 <svelte:window onkeydown={handleKeydown} />
 
-{#if selection.card}
-	<div class="card-backdrop" transition:fade={{ duration: 200 }} onclick={dismiss} role="presentation"></div>
+{#if selection.card && placement}
+	<div class="rich-card-layer" aria-hidden="false">
+		<svg class="leader-overlay" aria-hidden="true">
+			<path class="leader-glow" d={leaderD} />
+			<path class="leader-line" d={leaderD} />
+			<circle class="leader-dot" cx={placement.lineEnd.x} cy={placement.lineEnd.y} r="3.5" />
+		</svg>
 
-	<aside
-		class="rich-card"
-		transition:fly={{ y: 40, duration: 320, opacity: 0 }}
-		aria-labelledby="rich-card-title"
-		aria-live="polite"
-	>
-		<button class="dismiss" onclick={dismiss} aria-label="Dismiss card">×</button>
+		<aside
+			bind:this={cardEl}
+			class="rich-card"
+			style:left="{placement.cardLeft}px"
+			style:top="{placement.cardTop}px"
+			style:width="{CARD_WIDTH}px"
+			class:below={placement.placeBelow}
+			transition:scale={{ start: 0.96, duration: 220, opacity: 0 }}
+			aria-labelledby="rich-card-title"
+			aria-live="polite"
+		>
+			<div class="accent-bar" aria-hidden="true"></div>
 
-		{#if selection.card.imageUrl}
-			<div class="hero">
-				<img src={selection.card.imageUrl} alt="{selection.card.title} flag" />
+			<header class="card-header">
+				<div class="flag-medallion">
+					{#if selection.card.imageUrl}
+						<img src={selection.card.imageUrl} alt="" />
+					{:else}
+						<span class="flag-placeholder" aria-hidden="true">⌖</span>
+					{/if}
+				</div>
+
+				<div class="title-block">
+					<h2 id="rich-card-title">{selection.card.title}</h2>
+					{#if metaParts.length > 0}
+						<p class="meta-row">
+							{#each metaParts as part, i (part)}
+								{#if i > 0}<span class="meta-sep" aria-hidden="true">·</span>{/if}
+								<span>{part}</span>
+							{/each}
+						</p>
+					{/if}
+				</div>
+
+				<button class="dismiss" onclick={dismiss} aria-label="Dismiss card">
+					<span aria-hidden="true">×</span>
+				</button>
+			</header>
+
+			<div class="card-body">
+				{#if selection.card.leaderName}
+					<div class="leader-panel">
+						<span class="leader-label">Leader</span>
+						<span class="leader-name">
+							{selection.card.leaderTitle ? `${selection.card.leaderTitle} ` : ''}{selection.card.leaderName}
+						</span>
+					</div>
+				{/if}
+
+				<p class="summary">{selection.card.summary}</p>
+
+				{#if selection.card.wikidataUrl}
+					<a
+						class="wikidata-link"
+						href={selection.card.wikidataUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Wikidata
+						<span class="link-arrow" aria-hidden="true">↗</span>
+					</a>
+				{/if}
 			</div>
-		{:else}
-			<div class="hero hero-placeholder" aria-hidden="true">
-				<span class="glyph">⌖</span>
-			</div>
-		{/if}
-
-		<div class="body">
-			<p class="date">{selection.card.dateLabel}</p>
-			{#if selection.card.governmentType}
-				<p class="government-type">
-					<span class="label">Government</span>
-					{formatGovernmentType(selection.card.governmentType)}
-				</p>
-			{/if}
-			{#if selection.card.leaderName}
-				<p class="leader">
-					<span class="label">Leader</span>
-					{selection.card.leaderTitle ? `${selection.card.leaderTitle} ` : ''}{selection.card.leaderName}
-				</p>
-			{/if}
-			<h2 id="rich-card-title">{selection.card.title}</h2>
-			<p class="summary">{selection.card.summary}</p>
-
-			{#if selection.card.wikidataUrl}
-				<a
-					class="wikidata-link"
-					href={selection.card.wikidataUrl}
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					View on Wikidata
-					<span aria-hidden="true">↗</span>
-				</a>
-			{/if}
-		</div>
-	</aside>
+		</aside>
+	</div>
 {/if}
 
 <style>
-	.card-backdrop {
+	.rich-card-layer {
 		position: fixed;
 		inset: 0;
-		background: rgba(6, 10, 18, 0.45);
-		backdrop-filter: blur(2px);
-		z-index: 40;
+		z-index: 50;
+		pointer-events: none;
+	}
+
+	.leader-overlay {
+		position: fixed;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+		pointer-events: none;
+	}
+
+	.leader-glow {
+		fill: none;
+		stroke: rgba(232, 184, 74, 0.18);
+		stroke-width: 4;
+		stroke-linecap: round;
+	}
+
+	.leader-line {
+		fill: none;
+		stroke: rgba(232, 184, 74, 0.65);
+		stroke-width: 1.5;
+		stroke-dasharray: 3 5;
+		stroke-linecap: round;
+	}
+
+	.leader-dot {
+		fill: #e8b84a;
+		stroke: rgba(10, 14, 23, 0.9);
+		stroke-width: 1.5;
 	}
 
 	.rich-card {
 		position: fixed;
-		z-index: 50;
-		left: 50%;
-		bottom: 1.5rem;
-		transform: translateX(-50%);
-		width: min(28rem, calc(100vw - 2rem));
-		max-height: min(70vh, 32rem);
+		pointer-events: auto;
+		max-height: min(58vh, 26rem);
 		overflow: hidden;
 		display: flex;
 		flex-direction: column;
-		border-radius: 1rem;
-		background: linear-gradient(160deg, #1a2235 0%, #121824 100%);
-		border: 1px solid rgba(240, 198, 116, 0.2);
+		border-radius: 0.75rem;
+		background: #141820;
+		border: 1px solid rgba(255, 255, 255, 0.09);
 		box-shadow:
-			0 24px 48px rgba(0, 0, 0, 0.5),
-			0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+			0 1px 0 rgba(255, 255, 255, 0.04) inset,
+			0 12px 40px rgba(0, 0, 0, 0.5),
+			0 4px 12px rgba(0, 0, 0, 0.35);
+		transform-origin: center bottom;
 	}
 
-	.dismiss {
-		position: absolute;
-		top: 0.75rem;
-		right: 0.75rem;
-		z-index: 2;
-		width: 2rem;
-		height: 2rem;
-		border: none;
-		border-radius: 999px;
-		background: rgba(10, 14, 23, 0.65);
-		color: #e8eaed;
-		font-size: 1.25rem;
-		line-height: 1;
-		cursor: pointer;
-		transition: background 0.15s ease;
+	.rich-card.below {
+		transform-origin: center top;
 	}
 
-	.dismiss:hover {
-		background: rgba(240, 198, 116, 0.25);
-	}
-
-	.hero {
-		position: relative;
-		height: 9rem;
+	.accent-bar {
+		height: 2px;
 		flex-shrink: 0;
+		background: linear-gradient(
+			90deg,
+			rgba(232, 184, 74, 0.15) 0%,
+			rgba(232, 184, 74, 0.85) 35%,
+			rgba(232, 184, 74, 0.85) 65%,
+			rgba(232, 184, 74, 0.15) 100%
+		);
+	}
+
+	.card-header {
+		display: grid;
+		grid-template-columns: auto 1fr auto;
+		align-items: start;
+		gap: 0.75rem;
+		padding: 0.9rem 0.85rem 0.75rem;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+	}
+
+	.flag-medallion {
+		width: 3.25rem;
+		height: 3.25rem;
+		flex-shrink: 0;
+		border-radius: 0.5rem;
 		overflow: hidden;
-	}
-
-	.hero img {
-		width: 100%;
-		height: 100%;
-		object-fit: contain;
-		object-position: center;
-		padding: 1.25rem;
-		box-sizing: border-box;
-		background: linear-gradient(180deg, #1e2838 0%, #141c2a 100%);
-	}
-
-	.hero-placeholder {
+		background: #1c2333;
+		border: 1px solid rgba(255, 255, 255, 0.12);
+		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 		display: grid;
 		place-items: center;
-		background: linear-gradient(135deg, #2a3550 0%, #1a2235 100%);
 	}
 
-	.glyph {
-		font-size: 2.5rem;
-		color: rgba(240, 198, 116, 0.5);
-	}
-
-	.body {
-		padding: 1.25rem 1.5rem 1.5rem;
-		overflow-y: auto;
-	}
-
-	.date {
-		margin: 0 0 0.35rem;
-		font-size: 0.75rem;
-		font-weight: 600;
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
-		color: #f0c674;
-	}
-
-	.government-type {
-		margin: 0 0 0.5rem;
-		font-size: 0.8rem;
-		color: #9aa3b2;
-	}
-
-	.leader {
-		margin: 0 0 0.5rem;
-		font-size: 0.8rem;
-		color: #9aa3b2;
-	}
-
-	.government-type .label,
-	.leader .label {
+	.flag-medallion img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
 		display: block;
-		font-size: 0.65rem;
-		font-weight: 600;
-		letter-spacing: 0.06em;
-		text-transform: uppercase;
-		color: #7eb8da;
-		margin-bottom: 0.15rem;
+	}
+
+	.flag-placeholder {
+		font-size: 1.35rem;
+		color: rgba(232, 184, 74, 0.4);
+		line-height: 1;
+	}
+
+	.title-block {
+		min-width: 0;
+		padding-top: 0.05rem;
 	}
 
 	h2 {
-		margin: 0 0 0.75rem;
-		font-size: 1.35rem;
-		font-weight: 700;
-		line-height: 1.25;
-		color: #f4f5f7;
+		margin: 0;
+		font-size: 1.25rem;
+		font-weight: 650;
+		line-height: 1.2;
+		letter-spacing: -0.025em;
+		color: #f2f4f7;
+		text-wrap: balance;
+	}
+
+	.meta-row {
+		margin: 0.3rem 0 0;
+		font-size: 0.72rem;
+		font-weight: 500;
+		line-height: 1.35;
+		color: #8b95a8;
+		letter-spacing: 0.02em;
+	}
+
+	.meta-sep {
+		margin: 0 0.35rem;
+		color: rgba(139, 149, 168, 0.55);
+	}
+
+	.dismiss {
+		flex-shrink: 0;
+		width: 1.65rem;
+		height: 1.65rem;
+		margin-top: -0.1rem;
+		border: none;
+		border-radius: 0.375rem;
+		background: transparent;
+		color: #8b95a8;
+		font-size: 1.2rem;
+		line-height: 1;
+		cursor: pointer;
+		display: grid;
+		place-items: center;
+		transition:
+			background 0.15s ease,
+			color 0.15s ease;
+	}
+
+	.dismiss:hover {
+		background: rgba(255, 255, 255, 0.06);
+		color: #e8eaed;
+	}
+
+	.dismiss:focus-visible {
+		outline: 2px solid rgba(232, 184, 74, 0.7);
+		outline-offset: 2px;
+	}
+
+	.card-body {
+		padding: 0.85rem 0.85rem 1rem;
+		overflow-y: auto;
+	}
+
+	.leader-panel {
+		margin-bottom: 0.85rem;
+		padding: 0.65rem 0.75rem;
+		border-radius: 0.5rem;
+		background: #1a2030;
+		border: 1px solid rgba(255, 255, 255, 0.06);
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+	}
+
+	.leader-label {
+		font-size: 0.62rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: #6eb5d9;
+	}
+
+	.leader-name {
+		font-size: 0.9rem;
+		font-weight: 550;
+		line-height: 1.35;
+		color: #e8eaed;
 	}
 
 	.summary {
-		margin: 0 0 1rem;
-		font-size: 0.95rem;
-		line-height: 1.6;
-		color: #b8c0cc;
+		margin: 0 0 0.85rem;
+		font-size: 0.875rem;
+		line-height: 1.55;
+		color: #a8b0be;
 	}
 
 	.wikidata-link {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.35rem;
-		font-size: 0.875rem;
+		gap: 0.3rem;
+		font-size: 0.78rem;
 		font-weight: 600;
-		color: #7eb8da;
+		color: #6eb5d9;
 		text-decoration: none;
 		transition: color 0.15s ease;
 	}
 
 	.wikidata-link:hover {
-		color: #a8d4ef;
+		color: #9ed4f0;
 	}
 
-	@media (min-width: 768px) {
-		.rich-card {
-			left: auto;
-			right: 1.5rem;
-			bottom: 1.5rem;
-			transform: none;
-			width: 22rem;
-		}
+	.wikidata-link:focus-visible {
+		outline: 2px solid rgba(110, 181, 217, 0.7);
+		outline-offset: 2px;
+		border-radius: 2px;
+	}
+
+	.link-arrow {
+		font-size: 0.85em;
+		opacity: 0.85;
 	}
 </style>

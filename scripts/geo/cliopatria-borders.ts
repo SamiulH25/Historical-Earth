@@ -1,7 +1,6 @@
 import {
 	bboxPolygon,
 	booleanIntersects,
-	pointOnFeature,
 	simplify,
 	type Feature,
 	type FeatureCollection,
@@ -18,6 +17,7 @@ import { getPolityMetadata, type PolityType } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
 import { getCliopatriaCacheMtime, loadCliopatriaPolities } from './fetch-cliopatria.js';
 import { filterCliopatriaFeatures } from './cliopatria-filters.js';
+import { loadLabelAnchors, resolveLabelCentroid } from './label-anchors.js';
 
 const PICK_ID_PREFIX = 'polity:';
 
@@ -246,7 +246,11 @@ async function buildNaIndex(collection: FeatureCollection): Promise<NaIndexEntry
 	return entries;
 }
 
-function annotateCliopatriaFeature(feature: Feature, year: number): Feature {
+function annotateCliopatriaFeature(
+	feature: Feature,
+	year: number,
+	labelAnchors: Record<string, [number, number]>
+): Feature {
 	const props = feature.properties as CliopatriaProperties;
 	const rawName = props.Name;
 	const displayName = formatPolityDisplayName(rawName);
@@ -262,20 +266,12 @@ function annotateCliopatriaFeature(feature: Feature, year: number): Feature {
 			? `${PICK_ID_PREFIX}wd:${wikidataId}`
 			: `${PICK_ID_PREFIX}${slugPolityId(rawName)}`;
 
-	let labelCentroidLon: number | undefined;
-	let labelCentroidLat: number | undefined;
-	const labelAnchor = CLIOPATRIA_LABEL_ANCHORS[rawName];
-	if (labelAnchor) {
-		[labelCentroidLon, labelCentroidLat] = labelAnchor;
-	} else {
-		try {
-			const anchor = pointOnFeature(feature);
-			labelCentroidLon = anchor.geometry.coordinates[0];
-			labelCentroidLat = anchor.geometry.coordinates[1];
-		} catch {
-			// omit label when geometry is invalid
-		}
-	}
+	const mergedAnchors = CLIOPATRIA_LABEL_ANCHORS[rawName]
+		? { ...labelAnchors, [rawName]: CLIOPATRIA_LABEL_ANCHORS[rawName] }
+		: labelAnchors;
+	const labelCentroid = resolveLabelCentroid(feature, countryCode, rawName, mergedAnchors);
+	const labelCentroidLon = labelCentroid?.lon;
+	const labelCentroidLat = labelCentroid?.lat;
 
 	const wikipediaSlug = props.Wikipedia?.trim();
 	const wikidataUrl = wikidataId ? `https://www.wikidata.org/wiki/${wikidataId}` : undefined;
@@ -313,6 +309,7 @@ function annotateCliopatriaFeature(feature: Feature, year: number): Feature {
 }
 
 export async function buildCliopatriaBorderFeatures(year: number): Promise<Feature[]> {
+	const labelAnchors = await loadLabelAnchors();
 	const { collection, naIndex } = await ensureCliopatriaCache();
 	const active = naIndex.filter((entry) => isActiveInYear(entry.fromYear, entry.toYear, year));
 
@@ -321,7 +318,7 @@ export async function buildCliopatriaBorderFeatures(year: number): Promise<Featu
 		const raw = collection.features[entry.featureIndex] as Feature<Polygon | MultiPolygon>;
 		if (!raw?.geometry) continue;
 		const simplified = simplifyFeature(raw);
-		features.push(annotateCliopatriaFeature(simplified, year));
+		features.push(annotateCliopatriaFeature(simplified, year, labelAnchors));
 	}
 
 	return filterCliopatriaFeatures(features, year);

@@ -9,6 +9,7 @@ import {
 	LAYER_EVENTS,
 	LAYER_ROUTES
 } from './layerIds';
+import { extractAnchorFromFeature } from './pickAnchor';
 import { selectionStore } from '$lib/stores/selectionStore';
 
 export interface PickController {
@@ -36,14 +37,18 @@ function pickBox(point: { x: number; y: number }, radiusPx: number): [PointLike,
 	];
 }
 
-function firstPickable(
-	features: GeoJSON.Feature[]
-): { id: string; card: RichCardContent } | null {
+interface PickResult {
+	id: string;
+	card: RichCardContent;
+	feature: GeoJSON.Feature;
+}
+
+function firstPickable(features: GeoJSON.Feature[]): PickResult | null {
 	for (const feature of features) {
 		const id = extractPickId(feature);
 		if (!id) continue;
 		const card = getPickableCard(id);
-		if (card) return { id, card };
+		if (card) return { id, card, feature };
 	}
 	return null;
 }
@@ -51,7 +56,7 @@ function firstPickable(
 function pickAtPoint(
 	map: Map,
 	point: { x: number; y: number }
-): { id: string; card: RichCardContent } | null {
+): PickResult | null {
 	const eventHits = map.queryRenderedFeatures(pickBox(point, EVENT_PICK_RADIUS_PX), {
 		layers: [LAYER_EVENTS]
 	});
@@ -80,7 +85,11 @@ export function attachPickController(map: Map): PickController {
 	const onClick = (event: MapMouseEvent) => {
 		const pick = pickAtPoint(map, event.point);
 		if (pick) {
-			selectionStore.select(pick.id, pick.card);
+			const anchor = extractAnchorFromFeature(pick.feature, {
+				lon: event.lngLat.lng,
+				lat: event.lngLat.lat
+			});
+			selectionStore.select(pick.id, pick.card, anchor);
 			return;
 		}
 

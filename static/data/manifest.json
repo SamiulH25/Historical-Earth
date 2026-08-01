@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-07-31T19:15:16.912Z",
+  "generatedAt": "2026-08-01T01:44:40.291Z",
   "region": "world",
   "dateRange": {
     "from": "1600-01-01",
-    "to": "2026-07-31"
+    "to": "2026-08-01"
   },
   "sources": [
     {

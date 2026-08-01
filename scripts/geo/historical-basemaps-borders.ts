@@ -3,7 +3,6 @@ import {
 	bboxClip,
 	bboxPolygon,
 	booleanIntersects,
-	pointOnFeature,
 	simplify,
 	type Feature,
 	type FeatureCollection,
@@ -13,6 +12,7 @@ import {
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
 import { AMERICAS_BBOX } from './americas-bbox.js';
+import { inferColonialCountryCode, isColonialQualifierName } from './colonial-codes.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 import { getPolityMetadata } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
@@ -22,6 +22,7 @@ import {
 	loadHistoricalBasemapCollection,
 	resolveHistoricalBasemapYear
 } from './fetch-historical-basemaps.js';
+import { BASE_LABEL_ANCHOR_OVERRIDES, resolveLabelCentroid } from './label-anchors.js';
 
 const PICK_ID_PREFIX = 'polity:';
 const SIMPLIFY_TOLERANCE = 0.012;
@@ -35,28 +36,6 @@ export interface BasemapBuildOptions {
 }
 
 type PolyFeature = Feature<Polygon | MultiPolygon>;
-
-const BASE_LABEL_ANCHOR_OVERRIDES: Record<string, [number, number]> = {
-	US: [-98.5, 39.8],
-	Canada: [-98, 60],
-	Mexico: [-102.5, 23.5],
-	Cuba: [-79.5, 21.5],
-	Greenland: [-42, 72],
-	GL: [-42, 72],
-	RU: [95, 62],
-	CN: [104, 35],
-	BR: [-52, -12],
-	AU: [134, -25],
-	IN: [78, 22],
-	DE: [10.5, 51],
-	FR: [2.5, 46.5],
-	GB: [-2, 54],
-	EG: [30, 27],
-	ZA: [25, -29],
-	NG: [8, 10],
-	JP: [138, 36],
-	ID: [118, -2]
-};
 
 const BASE_NAME_COUNTRY_CODE: Record<string, string> = {
 	'United States': 'US',
@@ -172,6 +151,10 @@ function readBasemapName(feature: Feature): string {
 
 function inferCountryCode(name: string, nameCountryCode: Record<string, string>): string | undefined {
 	if (nameCountryCode[name]) return nameCountryCode[name];
+
+	const colonial = inferColonialCountryCode(name);
+	if (colonial) return colonial;
+
 	const normalized = name.toLowerCase();
 	if (normalized.includes('united states')) return 'US';
 	if (normalized === 'canada') return 'CA';
@@ -179,7 +162,6 @@ function inferCountryCode(name: string, nameCountryCode: Record<string, string>)
 	if (normalized.includes('cuba')) return 'CU';
 	if (normalized === 'greenland') return 'GL';
 	if (normalized.includes('britain') || normalized.includes('england')) return 'GB';
-	if (normalized.includes('france')) return 'FR';
 	if (normalized.includes('germany') || normalized.includes('prussia')) return 'DE';
 	if (normalized.includes('ottoman')) return 'TR';
 	if (normalized.includes('russia') || normalized.includes('soviet')) return 'RU';
@@ -187,6 +169,10 @@ function inferCountryCode(name: string, nameCountryCode: Record<string, string>)
 	if (normalized.includes('japan')) return 'JP';
 	if (normalized.includes('india')) return 'IN';
 	if (normalized.includes('brazil')) return 'BR';
+
+	// Metropolitan states only — not "Martinique (France)" etc.
+	if (normalized.includes('france') && !isColonialQualifierName(name)) return 'FR';
+
 	return undefined;
 }
 
@@ -273,21 +259,9 @@ function annotateBasemapFeature(
 		? `${PICK_ID_PREFIX}${countryCode}`
 		: `${PICK_ID_PREFIX}hb:${slugPolityId(rawName)}`;
 
-	let labelCentroidLon: number | undefined;
-	let labelCentroidLat: number | undefined;
-	if (countryCode && lookups.labelAnchors[countryCode]) {
-		[labelCentroidLon, labelCentroidLat] = lookups.labelAnchors[countryCode];
-	} else if (lookups.labelAnchors[rawName]) {
-		[labelCentroidLon, labelCentroidLat] = lookups.labelAnchors[rawName];
-	} else {
-		try {
-			const anchor = pointOnFeature(feature);
-			labelCentroidLon = anchor.geometry.coordinates[0];
-			labelCentroidLat = anchor.geometry.coordinates[1];
-		} catch {
-			// omit label when geometry is invalid
-		}
-	}
+	const labelCentroid = resolveLabelCentroid(feature, countryCode, rawName, lookups.labelAnchors);
+	const labelCentroidLon = labelCentroid?.lon;
+	const labelCentroidLat = labelCentroid?.lat;
 
 	return {
 		...feature,

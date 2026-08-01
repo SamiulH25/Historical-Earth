@@ -111,7 +111,43 @@ describe('borderGeometry', () => {
 			}
 		);
 
-		const result = prepareBorderFeatures([russia, us]);
+		const result = prepareBorderFeatures([russia, us], { excludeAmericasSlivers: true });
 		expect(result.map((f) => f.properties?.countryCode)).toEqual(['US']);
+	});
+
+	it('keeps Russia in world border bundles', () => {
+		const russia = polygonFeature(
+			'ru',
+			[
+				[30, 55],
+				[180, 55],
+				[180, 75],
+				[30, 75],
+				[30, 55]
+			],
+			{
+				name: 'Russia',
+				countryCode: 'RU',
+				source: 'natural-earth/ne_50m_admin_0_countries'
+			}
+		);
+		const us = polygonFeature(
+			'us',
+			[
+				[-125, 32],
+				[-95, 32],
+				[-95, 49],
+				[-125, 49],
+				[-125, 32]
+			],
+			{
+				name: 'United States',
+				countryCode: 'US',
+				source: 'natural-earth/ne_50m_admin_0_countries'
+			}
+		);
+
+		const result = prepareBorderFeatures([russia, us]);
+		expect(result.map((f) => f.properties?.countryCode).sort()).toEqual(['RU', 'US']);
 	});
 });

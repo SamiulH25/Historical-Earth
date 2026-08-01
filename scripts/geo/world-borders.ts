@@ -1,4 +1,4 @@
-import { booleanIntersects, pointOnFeature, simplify } from '@turf/turf';
+import { booleanIntersects, simplify } from '@turf/turf';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,7 +22,9 @@ import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { prepareBorderFeatures } from '../../src/lib/geo/borderGeometry.js';
 import { getPolityMetadata } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
+import { readNaturalEarthIso2 } from './iso-codes.js';
 import { loadMergedRegionalData } from './regions/merge.js';
+import { loadLabelAnchors, resolveLabelCentroid } from './label-anchors.js';
 
 const CIVIL_WAR_STATES_SOURCE_ID = 'historical-earth/civil-war-states';
 const PICK_ID_PREFIX = 'polity:';
@@ -75,9 +77,7 @@ export const WORLD_BORDER_ANCHOR_YEARS = [
 ] as const;
 
 function readIso2(properties: Record<string, unknown> | null): string {
-	if (!properties) return '';
-	const raw = properties.ISO_A2 ?? properties.iso_a2 ?? properties.ISO_A2_EH;
-	return String(raw).trim().toUpperCase();
+	return readNaturalEarthIso2(properties);
 }
 
 function readName(properties: Record<string, unknown> | null): string {
@@ -93,7 +93,11 @@ function simplifyFeature(feature: Feature): Feature {
 	}
 }
 
-function annotateNaturalEarthFeature(feature: Feature, year: number): Feature {
+function annotateNaturalEarthFeature(
+	feature: Feature,
+	year: number,
+	labelAnchors: Record<string, [number, number]>
+): Feature {
 	const props = feature.properties ?? {};
 	const rawName = readName(props);
 	const countryCode = readIso2(props);
@@ -103,15 +107,9 @@ function annotateNaturalEarthFeature(feature: Feature, year: number): Feature {
 	const leader = code ? getLeaderForYear(code, year) : undefined;
 	const pickId = code ? `${PICK_ID_PREFIX}${code}` : `${PICK_ID_PREFIX}${name}`;
 
-	let labelCentroidLon: number | undefined;
-	let labelCentroidLat: number | undefined;
-	try {
-		const anchor = pointOnFeature(feature);
-		labelCentroidLon = anchor.geometry.coordinates[0];
-		labelCentroidLat = anchor.geometry.coordinates[1];
-	} catch {
-		// omit
-	}
+	const labelCentroid = resolveLabelCentroid(feature, code, rawName, labelAnchors);
+	const labelCentroidLon = labelCentroid?.lon;
+	const labelCentroidLat = labelCentroid?.lat;
 
 	return {
 		...feature,
@@ -230,7 +228,8 @@ function resolveModernBorderDuplicates(features: Feature[], year: number): Featu
 
 async function mergeSupplementalNaturalEarth(
 	basemapFeatures: Feature[],
-	year: number
+	year: number,
+	labelAnchors: Record<string, [number, number]>
 ): Promise<Feature[]> {
 	const neBase = await buildSimplifiedWorldFeatures();
 	const supplemental = neBase
@@ -239,14 +238,15 @@ async function mergeSupplementalNaturalEarth(
 			if (!code || code === '-99') return false;
 			return !isCoveredByBasemap(feature, basemapFeatures);
 		})
-		.map((feature) => annotateNaturalEarthFeature(feature, year));
+		.map((feature) => annotateNaturalEarthFeature(feature, year, labelAnchors));
 
 	return [...basemapFeatures, ...supplemental];
 }
 
 async function replaceWithNaturalEarth(
 	features: Feature[],
-	year: number
+	year: number,
+	labelAnchors: Record<string, [number, number]>
 ): Promise<Feature[]> {
 	const neBase = await buildSimplifiedWorldFeatures();
 	const byCode = new Map<string, Feature>();
@@ -259,7 +259,7 @@ async function replaceWithNaturalEarth(
 	for (const feature of neBase) {
 		const code = readIso2(feature.properties as Record<string, unknown> | null);
 		if (!code || code === '-99') continue;
-		byCode.set(code, annotateNaturalEarthFeature(feature, year));
+		byCode.set(code, annotateNaturalEarthFeature(feature, year, labelAnchors));
 	}
 
 	return [...byCode.values()];
@@ -290,12 +290,13 @@ async function applyNorthAmericaScenarios(
 }
 
 export async function buildWorldBorderGeoJSON(year: number): Promise<FeatureCollection> {
+	const labelAnchors = await loadLabelAnchors();
 	let basemapFeatures = await buildHistoricalBasemapBorderFeatures(year, { scope: 'world' });
 
 	if (year >= 1900) {
-		basemapFeatures = await replaceWithNaturalEarth(basemapFeatures, year);
+		basemapFeatures = await replaceWithNaturalEarth(basemapFeatures, year, labelAnchors);
 	} else {
-		basemapFeatures = await mergeSupplementalNaturalEarth(basemapFeatures, year);
+		basemapFeatures = await mergeSupplementalNaturalEarth(basemapFeatures, year, labelAnchors);
 	}
 
 	basemapFeatures = await applyNorthAmericaScenarios(basemapFeatures, year);

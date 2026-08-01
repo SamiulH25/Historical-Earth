@@ -180,8 +180,16 @@ export function isExcludedAmericasPolity(feature: Feature): boolean {
 	return EXCLUDED_POLITY_NAMES.has(name);
 }
 
-export function prepareBorderFeatures(features: Feature[]): Feature[] {
-	return dedupeBorderFeatures(sanitizeBorderFeatures(features)).filter(
-		(feature) => !isExcludedAmericasPolity(feature)
-	);
+export interface PrepareBorderFeaturesOptions {
+	/** Strip Russia/Alaska slivers from historical-basemap empire layers (Americas bundle only). */
+	excludeAmericasSlivers?: boolean;
+}
+
+export function prepareBorderFeatures(
+	features: Feature[],
+	options: PrepareBorderFeaturesOptions = {}
+): Feature[] {
+	const sanitized = dedupeBorderFeatures(sanitizeBorderFeatures(features));
+	if (!options.excludeAmericasSlivers) return sanitized;
+	return sanitized.filter((feature) => !isExcludedAmericasPolity(feature));
 }

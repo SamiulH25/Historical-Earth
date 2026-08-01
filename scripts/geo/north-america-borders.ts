@@ -1,4 +1,4 @@
-import { booleanIntersects, pointOnFeature, simplify } from '@turf/turf';
+import { booleanIntersects, simplify } from '@turf/turf';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,8 +27,10 @@ import {
 } from './fetch-natural-earth.js';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { prepareBorderFeatures } from '../../src/lib/geo/borderGeometry.js';
+import { loadLabelAnchors, resolveLabelCentroid } from './label-anchors.js';
 import { getPolityMetadata } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
+import { readNaturalEarthIso2 } from './iso-codes.js';
 
 const CIVIL_WAR_STATES_SOURCE_ID = 'historical-earth/civil-war-states';
 
@@ -72,7 +74,6 @@ const MAW_NE_REPLACE_CODES = new Set(['US', 'MX', 'CA']);
 
 /** Manual label anchors [lon, lat] when pointOnFeature lands outside visible territory. */
 const LABEL_ANCHOR_OVERRIDES: Record<string, [number, number]> = {
-	US: [-98.5, 39.8],
 	PM: [-56.18, 46.78]
 };
 
@@ -158,7 +159,8 @@ function resolveModernBorderDuplicates(features: Feature[], year: number): Featu
 async function replaceWithNaturalEarth(
 	features: Feature[],
 	year: number,
-	codes: Set<string>
+	codes: Set<string>,
+	labelAnchors: Record<string, [number, number]>
 ): Promise<Feature[]> {
 	const stripped = features.filter((feature) => {
 		const code = String(feature.properties?.countryCode ?? '').toUpperCase();
@@ -171,15 +173,13 @@ async function replaceWithNaturalEarth(
 			const code = readIso2(feature.properties as Record<string, unknown> | null);
 			return code && codes.has(code);
 		})
-		.map((feature) => annotateNaturalEarthFeature(feature, year));
+		.map((feature) => annotateNaturalEarthFeature(feature, year, labelAnchors));
 
 	return [...stripped, ...replacements];
 }
 
 function readIso2(properties: Record<string, unknown> | null): string {
-	if (!properties) return '';
-	const raw = properties.ISO_A2 ?? properties.iso_a2 ?? properties.ISO_A2_EH;
-	return String(raw).trim().toUpperCase();
+	return readNaturalEarthIso2(properties);
 }
 
 function readName(properties: Record<string, unknown> | null): string {
@@ -207,7 +207,11 @@ function simplifyFeature(feature: Feature): Feature {
 	}
 }
 
-function annotateNaturalEarthFeature(feature: Feature, year: number): Feature {
+function annotateNaturalEarthFeature(
+	feature: Feature,
+	year: number,
+	labelAnchors: Record<string, [number, number]>
+): Feature {
 	const props = feature.properties ?? {};
 	const rawName = readName(props);
 	const countryCode = readIso2(props);
@@ -223,19 +227,13 @@ function annotateNaturalEarthFeature(feature: Feature, year: number): Feature {
 	const leader = code ? getLeaderForYear(code, year) : undefined;
 	const pickId = code ? `${PICK_ID_PREFIX}${code}` : `${PICK_ID_PREFIX}${name}`;
 
-	let labelCentroidLon: number | undefined;
-	let labelCentroidLat: number | undefined;
-	if (code && LABEL_ANCHOR_OVERRIDES[code]) {
-		[labelCentroidLon, labelCentroidLat] = LABEL_ANCHOR_OVERRIDES[code];
-	} else {
-		try {
-			const anchor = pointOnFeature(feature as Feature);
-			labelCentroidLon = anchor.geometry.coordinates[0];
-			labelCentroidLat = anchor.geometry.coordinates[1];
-		} catch {
-			// omit centroid when geometry is invalid
-		}
-	}
+	const mergedAnchors =
+		code && LABEL_ANCHOR_OVERRIDES[code]
+			? { ...labelAnchors, [code]: LABEL_ANCHOR_OVERRIDES[code] }
+			: labelAnchors;
+	const labelCentroid = resolveLabelCentroid(feature, code, rawName, mergedAnchors);
+	const labelCentroidLon = labelCentroid?.lon;
+	const labelCentroidLat = labelCentroid?.lat;
 
 	return {
 		...feature,
@@ -346,7 +344,8 @@ function isAllowedNaturalEarthSupplement(code: string, year: number): boolean {
 
 function mergeSupplementalNaturalEarth(
 	cliopatriaFeatures: Feature[],
-	year: number
+	year: number,
+	labelAnchors: Record<string, [number, number]>
 ): Promise<Feature[]> {
 	return buildSimplifiedNorthAmericaFeatures().then((neBase) => {
 		const supplemental = neBase
@@ -356,26 +355,29 @@ function mergeSupplementalNaturalEarth(
 				if (!isAllowedNaturalEarthSupplement(code, year)) return false;
 				return !isCoveredByCliopatria(feature, cliopatriaFeatures);
 			})
-			.map((feature) => annotateNaturalEarthFeature(feature, year));
+			.map((feature) => annotateNaturalEarthFeature(feature, year, labelAnchors));
 
 		return [...cliopatriaFeatures, ...supplemental];
 	});
 }
 
 export async function buildNorthAmericaBorderGeoJSON(year: number): Promise<FeatureCollection> {
+	const labelAnchors = await loadLabelAnchors(LABEL_ANCHOR_OVERRIDES);
 	let basemapFeatures = await buildHistoricalBasemapBorderFeatures(year);
 
 	if (year >= 1900) {
 		basemapFeatures = await replaceWithNaturalEarth(
 			basemapFeatures,
 			year,
-			MODERN_NE_MAINLAND_CODES
+			MODERN_NE_MAINLAND_CODES,
+			labelAnchors
 		);
 	} else if (isMexicanAmericanWarYear(year)) {
 		basemapFeatures = await replaceWithNaturalEarth(
 			basemapFeatures,
 			year,
-			MAW_NE_REPLACE_CODES
+			MAW_NE_REPLACE_CODES,
+			labelAnchors
 		);
 	}
 
@@ -383,7 +385,8 @@ export async function buildNorthAmericaBorderGeoJSON(year: number): Promise<Feat
 
 	if (scenarioGeo) {
 		let features = prepareBorderFeatures(
-			await mergeSupplementalNaturalEarth(scenarioGeo.features, year)
+			await mergeSupplementalNaturalEarth(scenarioGeo.features, year, labelAnchors),
+			{ excludeAmericasSlivers: true }
 		);
 		const supplementalCount = features.length - scenarioGeo.features.length;
 
@@ -395,10 +398,10 @@ export async function buildNorthAmericaBorderGeoJSON(year: number): Promise<Feat
 	}
 
 	let features = resolveModernBorderDuplicates(
-		await mergeSupplementalNaturalEarth(basemapFeatures, year),
+		await mergeSupplementalNaturalEarth(basemapFeatures, year, labelAnchors),
 		year
 	);
-	features = prepareBorderFeatures(features);
+	features = prepareBorderFeatures(features, { excludeAmericasSlivers: true });
 
 	console.log(
 		`Border geometry: ${features.length} polities for ${year} (${basemapFeatures.length} historical-basemaps + supplemental Natural Earth)`

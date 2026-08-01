@@ -11,6 +11,7 @@
 	import { attachPickController, type PickController } from '$lib/maplibre/pickController';
 	import { initDataStore } from '$lib/data/store';
 	import { requestMapRender } from '$lib/maplibre/map';
+	import { mapStore } from '$lib/stores/mapStore';
 
 	let container: HTMLDivElement;
 	let map: GlobeMap | undefined;
@@ -51,6 +52,7 @@
 			}
 
 			map = createMap(container);
+			mapStore.setMap(map);
 
 			const startLayers = () => {
 				if (!map) return;
@@ -83,6 +85,7 @@
 		}
 		destroyMap(map);
 		map = undefined;
+		mapStore.clearMap();
 	});
 </script>
 
