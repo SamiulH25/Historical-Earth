@@ -2,6 +2,11 @@
  * Flag identifiers for MapLibre sprites and static assets.
  * ISO-like codes use flagcdn; custom polities use /flags/{id}.png.
  */
+import {
+	CUSTOM_FLAG_IDS,
+	flagIdForCountryCodeAndYear
+} from './flag-eras.js';
+
 export const FLAG_IDS = {
 	US: 'us',
 	CA: 'ca',
@@ -14,13 +19,11 @@ export const FLAG_IDS = {
 
 export type FlagId = string;
 
-export function flagIdForCountryCode(countryCode: string | undefined): FlagId | undefined {
-	if (!countryCode) return undefined;
-	const code = countryCode.trim().toUpperCase();
-	if (code === 'CSA') return FLAG_IDS.CSA;
-	if (code === 'TX') return FLAG_IDS.TX;
-	if (code.length === 2 && code !== '-99') return code.toLowerCase();
-	return undefined;
+export function flagIdForCountryCode(
+	countryCode: string | undefined,
+	year?: number
+): FlagId | undefined {
+	return flagIdForCountryCodeAndYear(countryCode, year);
 }
 
 /** flagcdn.com path segment (32×24). */
@@ -29,11 +32,11 @@ export function flagCdnUrl(flagId: string): string {
 }
 
 export function flagAssetPath(flagId: string): string {
-	return `/flags/${flagId}.png`;
+	return `/flags/${flagId}.svg`;
 }
 
 export function isCustomFlagAsset(flagId: string): boolean {
-	return flagId === FLAG_IDS.CSA;
+	return CUSTOM_FLAG_IDS.has(flagId);
 }
 
 export function resolveFlagUrl(flagId: string): string {
@@ -46,7 +49,10 @@ export function resolveFlagHeroUrl(flagId: string): string {
 	return `https://flagcdn.com/w320/${flagId}.png`;
 }
 
-export function flagHeroUrlForCountryCode(countryCode: string | undefined): string | undefined {
-	const flagId = flagIdForCountryCode(countryCode);
+export function flagHeroUrlForCountryCode(
+	countryCode: string | undefined,
+	year?: number
+): string | undefined {
+	const flagId = flagIdForCountryCode(countryCode, year);
 	return flagId ? resolveFlagHeroUrl(flagId) : undefined;
 }

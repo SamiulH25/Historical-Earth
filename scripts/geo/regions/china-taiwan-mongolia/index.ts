@@ -26,7 +26,7 @@ const bundle: RegionalCurationBundle = {
 			'Qing Dynasty': 'CN',
 			'Qing China': 'CN',
 			'Manchu Empire': 'CN',
-			Manchuria: 'CN',
+			'Manchuria': 'CN',
 			Manchukuo: 'CN',
 
 			// Ming and earlier dynasties
@@ -37,12 +37,13 @@ const bundle: RegionalCurationBundle = {
 			'Yuan Dynasty': 'CN',
 			'Great Yuan': 'CN',
 			'Northern Yuan': 'CN',
+			'Mongol Empire': 'MN',
 			'Han Dynasty': 'CN',
 			'Northern Song': 'CN',
 			'Southern Song': 'CN',
 			'Liu Song Dynasty': 'CN',
 
-			// Republic of China era
+			// Republic of China era (1912+ mainland; government-eras applies monarchy before 1912)
 			'Republic of China': 'CN',
 			'Empire of China': 'CN',
 			'Communist Party of China': 'CN',
@@ -69,7 +70,7 @@ const bundle: RegionalCurationBundle = {
 			'Macau (Portugal)': 'MO',
 			'Portuguese Macau': 'MO',
 
-			// Regional labels
+			// Regional labels (Post-Ming Warlords intentionally unmapped)
 			'Shan states': 'CN',
 			'(Warring States China)': 'CN'
 		},

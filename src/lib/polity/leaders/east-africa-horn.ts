@@ -3,6 +3,10 @@ import type { LeaderTerm } from '../leader-term.js';
 /** ISO 3166-1 alpha-2 → leadership terms (East Africa & Horn). */
 export const EAST_AFRICA_HORN_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	ET: [
+		{ leaderName: 'Fasilides', leaderTitle: 'Emperor', fromYear: 1632, toYear: 1667 },
+		{ leaderName: 'Iyasu I', leaderTitle: 'Emperor', fromYear: 1682, toYear: 1706 },
+		{ leaderName: 'Tewodros II', leaderTitle: 'Emperor', fromYear: 1855, toYear: 1868 },
+		{ leaderName: 'Yohannes IV', leaderTitle: 'Emperor', fromYear: 1872, toYear: 1889 },
 		{ leaderName: 'Menelik II', leaderTitle: 'Emperor', fromYear: 1889, toYear: 1913 },
 		{ leaderName: 'Iyasu V', leaderTitle: 'Emperor', fromYear: 1913, toYear: 1916 },
 		{ leaderName: 'Haile Selassie', leaderTitle: 'Emperor', fromYear: 1916, toYear: 1974 },
@@ -78,5 +82,17 @@ export const EAST_AFRICA_HORN_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	],
 	SS: [
 		{ leaderName: 'Salva Kiir Mayardit', leaderTitle: 'President', fromYear: 2011 }
+	],
+	MG: [
+		{ leaderName: 'Andrianampoinimerina', leaderTitle: 'King', fromYear: 1787, toYear: 1810 },
+		{ leaderName: 'Radama I', leaderTitle: 'King', fromYear: 1810, toYear: 1828 },
+		{ leaderName: 'Ranavalona I', leaderTitle: 'Queen', fromYear: 1828, toYear: 1861 },
+		{ leaderName: 'Ranavalona III', leaderTitle: 'Queen', fromYear: 1883, toYear: 1897 },
+		{ leaderName: 'Philibert Tsiranana', leaderTitle: 'President', fromYear: 1960, toYear: 1972 },
+		{ leaderName: 'Didier Ratsiraka', leaderTitle: 'President', fromYear: 1975, toYear: 1993 },
+		{ leaderName: 'Albert Zafy', leaderTitle: 'President', fromYear: 1993, toYear: 1996 },
+		{ leaderName: 'Didier Ratsiraka', leaderTitle: 'President', fromYear: 1997, toYear: 2002 },
+		{ leaderName: 'Marc Ravalomanana', leaderTitle: 'President', fromYear: 2002, toYear: 2009 },
+		{ leaderName: 'Andry Rajoelina', leaderTitle: 'President', fromYear: 2009 }
 	]
 };

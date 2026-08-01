@@ -21,6 +21,7 @@ const bundle: RegionalCurationBundle = {
 			'Viceroyalty of Rio de la Plata': 'AR',
 			'Río de la Plata': 'AR',
 			'Rio de la Plata': 'AR',
+			'United Provinces of La Plata': 'AR',
 
 			// Chile
 			Chile: 'CL',

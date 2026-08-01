@@ -84,6 +84,25 @@ const bundle: RegionalCurationBundle = {
 			'Southern Sudan': 'SS',
 			SS: 'SS',
 
+			// Pre-colonial and regional polities
+			Adal: 'ET',
+			Awsa: 'ET',
+			Oromo: 'ET',
+			'Harer (Egypt)': 'ET',
+			Madagascar: 'MG',
+			Imerina: 'MG',
+			'Expansionist Kingdom of Merina': 'MG',
+			'British East Africa': 'KE',
+			'British Protectorate': 'KE',
+			'Rift Valley States': 'KE',
+			Somalia: 'SO',
+			'Sultinate of Zanzibar': 'TZ',
+			Buganda: 'UG',
+			Bunyoro: 'UG',
+			Nkore: 'UG',
+			'Mirambo Unyanyembe Ukimbu': 'TZ',
+			MG: 'MG',
+
 			// Colonial / composite labels
 			'Anglo-Egyption Sudan': 'SS',
 			'Anglo-Egyptian Sudan': 'SS',
@@ -100,9 +119,10 @@ const bundle: RegionalCurationBundle = {
 			TZ: [35.0, -6.0],
 			RW: [29.9, -2.0],
 			BI: [29.9, -3.5],
-			SS: [30.0, 7.5]
+			SS: [30.0, 7.5],
+			MG: [46.9, -18.8]
 		},
-		anchorYears: [1896, 1935, 1963, 1974, 1991, 1994, 2011]
+		anchorYears: [1600, 1650, 1896, 1935, 1963, 1974, 1991, 1994, 2011]
 	},
 	leaderTerms: EAST_AFRICA_HORN_LEADER_TERMS,
 	polityMetadata: EAST_AFRICA_HORN_POLITY_METADATA,

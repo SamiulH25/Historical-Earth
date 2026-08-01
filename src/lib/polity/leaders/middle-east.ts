@@ -78,6 +78,10 @@ export const MIDDLE_EAST_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Abdul Latif Rashid', leaderTitle: 'President', fromYear: 2022 }
 	],
 	EG: [
+		{ leaderName: 'Selim I', leaderTitle: 'Sultan', fromYear: 1517, toYear: 1520 },
+		{ leaderName: 'Suleiman the Magnificent', leaderTitle: 'Sultan', fromYear: 1520, toYear: 1566 },
+		{ leaderName: 'Muhammad Ali', leaderTitle: 'Wāli', fromYear: 1805, toYear: 1848 },
+		{ leaderName: 'Abbas I', leaderTitle: 'Wāli', fromYear: 1848, toYear: 1854 },
 		{ leaderName: 'Fuad I', leaderTitle: 'King', fromYear: 1922, toYear: 1936 },
 		{ leaderName: 'Farouk', leaderTitle: 'King', fromYear: 1936, toYear: 1952 },
 		{ leaderName: 'Muhammad Naguib', leaderTitle: 'President', fromYear: 1953, toYear: 1954 },

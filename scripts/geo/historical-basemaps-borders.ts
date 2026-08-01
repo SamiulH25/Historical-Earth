@@ -12,7 +12,7 @@ import {
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
 import { AMERICAS_BBOX } from './americas-bbox.js';
-import { inferColonialCountryCode, isColonialQualifierName } from './colonial-codes.js';
+import { inferColonialCountryCode } from './colonial-codes.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 import { getPolityMetadata } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
@@ -149,31 +149,17 @@ function readBasemapName(feature: Feature): string {
 	return String(props.NAME ?? props.name ?? props.SUBJECTO ?? props.PARTOF ?? 'Unknown').trim();
 }
 
-function inferCountryCode(name: string, nameCountryCode: Record<string, string>): string | undefined {
+function resolveExplicitCountryCode(
+	name: string,
+	nameCountryCode: Record<string, string>
+): string | undefined {
 	if (nameCountryCode[name]) return nameCountryCode[name];
+	return inferColonialCountryCode(name);
+}
 
-	const colonial = inferColonialCountryCode(name);
-	if (colonial) return colonial;
-
-	const normalized = name.toLowerCase();
-	if (normalized.includes('united states')) return 'US';
-	if (normalized === 'canada') return 'CA';
-	if (normalized.includes('mexico') || normalized.includes('new spain')) return 'MX';
-	if (normalized.includes('cuba')) return 'CU';
-	if (normalized === 'greenland') return 'GL';
-	if (normalized.includes('britain') || normalized.includes('england')) return 'GB';
-	if (normalized.includes('germany') || normalized.includes('prussia')) return 'DE';
-	if (normalized.includes('ottoman')) return 'TR';
-	if (normalized.includes('russia') || normalized.includes('soviet')) return 'RU';
-	if (normalized.includes('china')) return 'CN';
-	if (normalized.includes('japan')) return 'JP';
-	if (normalized.includes('india')) return 'IN';
-	if (normalized.includes('brazil')) return 'BR';
-
-	// Metropolitan states only — not "Martinique (France)" etc.
-	if (normalized.includes('france') && !isColonialQualifierName(name)) return 'FR';
-
-	return undefined;
+/** @deprecated Use resolveExplicitCountryCode — generic name heuristics caused anachronistic ISO codes. */
+function inferCountryCode(name: string, nameCountryCode: Record<string, string>): string | undefined {
+	return resolveExplicitCountryCode(name, nameCountryCode);
 }
 
 function slugPolityId(name: string): string {
@@ -217,7 +203,8 @@ function shouldIncludeFeature(
 	if (inferCountryCode(rawName, nameCountryCode)) return true;
 	if (COLONIAL_LAYER_PATTERN.test(rawName)) return true;
 	if (scope === 'world') {
-		if (year < 1783) return areaKm2 >= 25_000;
+		if (year < 1783) return areaKm2 >= 75_000;
+		if (year < 1900) return areaKm2 >= 15_000;
 		return areaKm2 >= 200;
 	}
 	if (year < 1783) return areaKm2 >= 50_000;
@@ -252,9 +239,10 @@ function annotateBasemapFeature(
 ): Feature {
 	const rawName = readBasemapName(feature);
 	const displayName = formatPolityDisplayName(rawName);
-	const countryCode = inferCountryCode(rawName, lookups.nameCountryCode);
-	const metadata = countryCode ? getPolityMetadata(countryCode) : getPolityMetadata('');
-	const leader = countryCode ? getLeaderForYear(countryCode, year) : undefined;
+	const countryCode = resolveExplicitCountryCode(rawName, lookups.nameCountryCode);
+	const curated = Boolean(countryCode);
+	const metadata = curated ? getPolityMetadata(countryCode!, year) : null;
+	const leader = curated ? getLeaderForYear(countryCode!, year) : undefined;
 	const pickId = countryCode
 		? `${PICK_ID_PREFIX}${countryCode}`
 		: `${PICK_ID_PREFIX}hb:${slugPolityId(rawName)}`;
@@ -270,8 +258,10 @@ function annotateBasemapFeature(
 			name: displayName,
 			polity: rawName,
 			countryCode,
-			governmentType: metadata.governmentType,
-			polityType: metadata.polityType,
+			...(metadata
+				? { governmentType: metadata.governmentType, polityType: metadata.polityType }
+				: {}),
+			curated,
 			historicalEarthId: pickId,
 			snapshotYear: year,
 			basemapSnapshotYear: snapshotYear,
@@ -280,7 +270,7 @@ function annotateBasemapFeature(
 			labelCentroidLon,
 			labelCentroidLat,
 			source: HISTORICAL_BASEMAPS_SOURCE_ID,
-			flagId: flagIdForCountryCode(countryCode)
+			flagId: curated ? flagIdForCountryCode(countryCode, year) : undefined
 		}
 	};
 }

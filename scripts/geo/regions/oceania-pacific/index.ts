@@ -3,105 +3,15 @@ import { OCEANIA_PACIFIC_LEADER_TERMS } from '../../../../src/lib/polity/leaders
 import { OCEANIA_PACIFIC_POLITY_METADATA } from '../../government-types/oceania-pacific.js';
 import type { RegionalCurationBundle } from '../merge.js';
 
+/**
+ * Pre-1900 Pacific basemap polities (Fiji, Samoa, colonial Australia, etc.) stay
+ * uncurated so labels use basemap names via MAJOR_EMPIRE_NAMES. Modern sovereign
+ * ISO codes are supplied by Natural Earth from 1900 onward.
+ */
 const bundle: RegionalCurationBundle = {
 	border: {
 		nameCountryCode: {
-			// Australia
-			Australia: 'AU',
-			'Commonwealth of Australia': 'AU',
-			'British Australia': 'AU',
-			'New South Wales': 'AU',
-			'New South Wales (GB)': 'AU',
-			'Western Australia': 'AU',
-			'Western Australia (GB)': 'AU',
-			'South Australia': 'AU',
-			'South Australia (GB)': 'AU',
-			'Victoria (GB)': 'AU',
-			Victoria: 'AU',
-			'Queensland (GB)': 'AU',
-			Queensland: 'AU',
-			Tasmania: 'AU',
-			'Tasmania (GB)': 'AU',
-			AU: 'AU',
-
-			// New Zealand
-			'New Zealand': 'NZ',
-			'Dominion of New Zealand': 'NZ',
-			'New Zealand (GB)': 'NZ',
-			NZ: 'NZ',
-
-			// Papua New Guinea
-			'Papua New Guinea': 'PG',
-			'Papua N Guin': 'PG',
-			'Papua (Australia)': 'PG',
-			'Papua (GB)': 'PG',
-			'German New Guinea': 'PG',
-			PG: 'PG',
-
-			// Fiji
-			Fiji: 'FJ',
-			'Republic of Fiji': 'FJ',
-			'Fiji (GB)': 'FJ',
-			FJ: 'FJ',
-
-			// Solomon Islands
-			'Solomon Islands': 'SB',
-			'Solomon Is': 'SB',
-			'Solomon Islands (GB)': 'SB',
-			SB: 'SB',
-
-			// Vanuatu
-			Vanuatu: 'VU',
-			'New Hebrides': 'VU',
-			'New Hebrides (France/UK)': 'VU',
-			VU: 'VU',
-
-			// Samoa
-			Samoa: 'WS',
-			'Western Samoa': 'WS',
-			'German Samoa': 'WS',
-			WS: 'WS',
-
-			// Tonga
-			Tonga: 'TO',
-			'Kingdom of Tonga': 'TO',
-			TO: 'TO',
-
-			// Kiribati
-			Kiribati: 'KI',
-			'Gilbert Islands': 'KI',
-			'Gilbert and Ellice Islands': 'KI',
-			KI: 'KI',
-
-			// Micronesia
-			Micronesia: 'FM',
-			'Federated States of Micronesia': 'FM',
-			'Caroline Islands': 'FM',
-			'German Caroline Islands': 'FM',
-			FM: 'FM',
-
-			// Marshall Islands
-			'Marshall Islands': 'MH',
-			'Marshall Is': 'MH',
-			'German Marshall Islands': 'MH',
-			MH: 'MH',
-
-			// Palau
-			Palau: 'PW',
-			'Republic of Palau': 'PW',
-			PW: 'PW',
-
-			// Nauru
-			Nauru: 'NR',
-			'Republic of Nauru': 'NR',
-			NR: 'NR',
-
-			// Tuvalu
-			Tuvalu: 'TV',
-			'Ellice Islands': 'TV',
-			TV: 'TV',
-
-			// French territories
+			// French Pacific territories (stable overseas collectivities)
 			'New Caledonia': 'NC',
 			'New Caledonia (France)': 'NC',
 			NC: 'NC',

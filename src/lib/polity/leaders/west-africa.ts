@@ -55,6 +55,10 @@ export const WEST_AFRICA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Alassane Ouattara', leaderTitle: 'President', fromYear: 2010 }
 	],
 	GH: [
+		{ leaderName: 'Osei Tutu', leaderTitle: 'Asantehene', fromYear: 1701, toYear: 1717 },
+		{ leaderName: 'Opoku Ware I', leaderTitle: 'Asantehene', fromYear: 1720, toYear: 1750 },
+		{ leaderName: 'Osei Kwadwo', leaderTitle: 'Asantehene', fromYear: 1764, toYear: 1777 },
+		{ leaderName: 'Osei Bonsu', leaderTitle: 'Asantehene', fromYear: 1800, toYear: 1824 },
 		{ leaderName: 'Kwame Nkrumah', leaderTitle: 'President', fromYear: 1960, toYear: 1966 },
 		{ leaderName: 'Joseph Arthur Ankrah', leaderTitle: 'Chairman', fromYear: 1966, toYear: 1969 },
 		{ leaderName: 'Edward Akufo-Addo', leaderTitle: 'President', fromYear: 1970, toYear: 1972 },
@@ -85,6 +89,11 @@ export const WEST_AFRICA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Patrice Talon', leaderTitle: 'President', fromYear: 2016 }
 	],
 	NG: [
+		{ leaderName: 'Ewuare', leaderTitle: 'Oba', fromYear: 1440, toYear: 1473 },
+		{ leaderName: 'Esigie', leaderTitle: 'Oba', fromYear: 1504, toYear: 1550 },
+		{ leaderName: 'Alafin Abiodun', leaderTitle: 'Alafin', fromYear: 1770, toYear: 1789 },
+		{ leaderName: 'Usman dan Fodio', leaderTitle: 'Caliph', fromYear: 1804, toYear: 1817 },
+		{ leaderName: 'Muhammad Bello', leaderTitle: 'Caliph', fromYear: 1817, toYear: 1837 },
 		{ leaderName: 'Nnamdi Azikiwe', leaderTitle: 'Governor-General', fromYear: 1960, toYear: 1963 },
 		{ leaderName: 'Nnamdi Azikiwe', leaderTitle: 'President', fromYear: 1963, toYear: 1966 },
 		{ leaderName: 'Yakubu Gowon', leaderTitle: 'Head of State', fromYear: 1966, toYear: 1975 },
@@ -125,6 +134,12 @@ export const WEST_AFRICA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Ibrahim Traoré', leaderTitle: 'President', fromYear: 2022 }
 	],
 	ML: [
+		{ leaderName: 'Sundiata Keita', leaderTitle: 'Mansa', fromYear: 1235, toYear: 1255 },
+		{ leaderName: 'Mansa Musa', leaderTitle: 'Mansa', fromYear: 1312, toYear: 1337 },
+		{ leaderName: 'Sulayman', leaderTitle: 'Mansa', fromYear: 1341, toYear: 1360 },
+		{ leaderName: 'Sunni Ali', leaderTitle: 'Emperor', fromYear: 1464, toYear: 1492 },
+		{ leaderName: 'Askia Mohammad I', leaderTitle: 'Emperor', fromYear: 1493, toYear: 1528 },
+		{ leaderName: 'Samori Ture', leaderTitle: 'Emperor', fromYear: 1878, toYear: 1898 },
 		{ leaderName: 'Modibo Keïta', leaderTitle: 'President', fromYear: 1960, toYear: 1968 },
 		{ leaderName: 'Moussa Traoré', leaderTitle: 'President', fromYear: 1968, toYear: 1991 },
 		{ leaderName: 'Alpha Oumar Konaré', leaderTitle: 'President', fromYear: 1992, toYear: 2002 },

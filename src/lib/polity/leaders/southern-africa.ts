@@ -3,6 +3,10 @@ import type { LeaderTerm } from '../leader-term.js';
 /** ISO 3166-1 alpha-2 → leadership terms (Southern Africa). */
 export const SOUTHERN_AFRICA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	ZA: [
+		{ leaderName: 'Shaka', leaderTitle: 'King', fromYear: 1816, toYear: 1828 },
+		{ leaderName: 'Dingane', leaderTitle: 'King', fromYear: 1828, toYear: 1840 },
+		{ leaderName: 'Mpande', leaderTitle: 'King', fromYear: 1840, toYear: 1872 },
+		{ leaderName: 'Cetshwayo', leaderTitle: 'King', fromYear: 1872, toYear: 1884 },
 		{ leaderName: 'Paul Kruger', leaderTitle: 'President', fromYear: 1883, toYear: 1902 },
 		{ leaderName: 'Louis Botha', leaderTitle: 'Prime Minister', fromYear: 1910, toYear: 1919 },
 		{ leaderName: 'Jan Smuts', leaderTitle: 'Prime Minister', fromYear: 1919, toYear: 1924 },

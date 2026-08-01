@@ -70,6 +70,12 @@ export const WESTERN_EUROPE_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Angela Merkel', leaderTitle: 'Chancellor', fromYear: 2005, toYear: 2021 },
 		{ leaderName: 'Olaf Scholz', leaderTitle: 'Chancellor', fromYear: 2021 }
 	],
+	DD: [
+		{ leaderName: 'Wilhelm Pieck', leaderTitle: 'President', fromYear: 1949, toYear: 1960 },
+		{ leaderName: 'Walter Ulbricht', leaderTitle: 'Chairman of the State Council', fromYear: 1960, toYear: 1971 },
+		{ leaderName: 'Erich Honecker', leaderTitle: 'Chairman of the State Council', fromYear: 1971, toYear: 1989 },
+		{ leaderName: 'Egon Krenz', leaderTitle: 'Chairman of the State Council', fromYear: 1989, toYear: 1990 }
+	],
 	IT: [
 		{ leaderName: 'Philip III', leaderTitle: 'King of Spain', fromYear: 1600, toYear: 1621 },
 		{ leaderName: 'Victor Amadeus I', leaderTitle: 'Duke of Savoy', fromYear: 1630, toYear: 1637 },

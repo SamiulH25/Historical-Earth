@@ -7,6 +7,8 @@ import {
 	formatPolitySubtext,
 	formatPolityType
 } from '$lib/polity/governmentTypes';
+import { getEraPolityMetadata } from '$lib/polity/government-eras';
+import type { GovernmentType, PolityType } from '$lib/polity/governmentTypes';
 import { getLeaderForYear, getLeaderYearFromDate } from '$lib/polity/leaders';
 import { queryBorderSnapshotDateForDate, queryBorderSnapshotForDate } from '$lib/data/store';
 import { requestMapRender } from '$lib/maplibre/map';
@@ -21,6 +23,7 @@ import { polityFillColor, politySortKey } from '$lib/maplibre/polityColors';
 import {
 	BORDER_LABEL_LAYER_CONFIG,
 	formatLabelText,
+	isMajorEmpireName,
 	labelTierForPolity,
 	tierFeatureFilter
 } from '$lib/maplibre/labelTiers';
@@ -40,7 +43,7 @@ const geometryCache = new Map<string, FeatureCollection>();
 const labelSourceCache = new Map<string, FeatureCollection>();
 
 /** Bump when label layout logic changes so HMR does not reuse stale caches. */
-const LABEL_CACHE_VERSION = 8;
+const LABEL_CACHE_VERSION = 10;
 
 const LEGACY_LABEL_LAYERS = [
 	'border-labels',
@@ -62,6 +65,20 @@ function formatSnapshotDateLabel(date: string): string {
 	return `Borders · ${year}`;
 }
 
+function resolvePolityMetadata(
+	countryCode: string | undefined,
+	leaderYear: number,
+	bakedGovernmentType: string | undefined,
+	bakedPolityType: string | undefined
+): { governmentType: string; polityType: string } {
+	const fallback = {
+		governmentType: (bakedGovernmentType ?? 'republic') as GovernmentType,
+		polityType: (bakedPolityType ?? 'nation') as PolityType
+	};
+	if (!countryCode) return fallback;
+	return getEraPolityMetadata(countryCode, leaderYear, fallback);
+}
+
 function buildPolityCard(
 	name: string,
 	countryCode: string | undefined,
@@ -69,7 +86,8 @@ function buildPolityCard(
 	polityType: string | undefined,
 	leaderTitle: string | undefined,
 	leaderName: string | undefined,
-	snapshotDate: string
+	snapshotDate: string,
+	leaderYear: number
 ): RichCardContent {
 	const govLabel = formatGovernmentType(governmentType);
 	const polityLabel = formatPolityType(polityType);
@@ -86,7 +104,7 @@ function buildPolityCard(
 		polityType,
 		leaderName,
 		leaderTitle,
-		imageUrl: flagHeroUrlForCountryCode(countryCode)
+		imageUrl: flagHeroUrlForCountryCode(countryCode, leaderYear)
 	};
 }
 
@@ -146,16 +164,23 @@ function registerBorderPickables(
 		if (!pickId) continue;
 
 		const leader = countryCode ? getLeaderForYear(countryCode, leaderYear) : undefined;
+		const metadata = resolvePolityMetadata(
+			countryCode,
+			leaderYear,
+			governmentType,
+			polityType
+		);
 		registerPickable(
 			pickId,
 			buildPolityCard(
 				name,
 				countryCode,
-				governmentType,
-				polityType,
+				metadata.governmentType,
+				metadata.polityType,
 				leader?.leaderTitle,
 				leader?.leaderName,
-				snapshotDate
+				snapshotDate,
+				leaderYear
 			)
 		);
 		pickIds.push(pickId);
@@ -176,20 +201,38 @@ function buildLabelFeatures(geojson: FeatureCollection, activeDate: string): Fea
 
 		const rawName = String(props.name ?? props.polity ?? 'Unknown');
 		const name = formatPolityDisplayName(rawName);
+		const curated = props.curated === true;
 		const countryCode =
 			typeof props.countryCode === 'string' ? props.countryCode : undefined;
+
+		if (!curated && !isMajorEmpireName(name) && !isMajorEmpireName(rawName)) continue;
+
 		const governmentType =
 			typeof props.governmentType === 'string' ? props.governmentType : undefined;
+		const polityType =
+			typeof props.polityType === 'string' ? props.polityType : undefined;
 		const leader = countryCode ? getLeaderForYear(countryCode, leaderYear) : undefined;
-		const flagId =
-			typeof props.flagId === 'string'
+		const bakedLeaderName =
+			typeof props.leaderName === 'string' ? props.leaderName : undefined;
+		const bakedLeaderTitle =
+			typeof props.leaderTitle === 'string' ? props.leaderTitle : undefined;
+		const metadata = curated
+			? resolvePolityMetadata(countryCode, leaderYear, governmentType, polityType)
+			: null;
+		const flagId = curated
+			? typeof props.flagId === 'string' && props.flagId
 				? props.flagId
-				: flagIdForCountryCode(countryCode);
-		const subtext = formatPolitySubtext(
-			countryCode === 'GL' && leaderYear < 1953 ? undefined : governmentType,
-			leader?.leaderTitle,
-			leader?.leaderName
-		);
+				: flagIdForCountryCode(countryCode, leaderYear)
+			: undefined;
+		const subtext = curated
+			? formatPolitySubtext(
+					countryCode === 'GL' && leaderYear < 1953 ? undefined : metadata?.governmentType,
+					leader?.leaderTitle,
+					leader?.leaderName
+				)
+			: bakedLeaderName
+				? `${bakedLeaderTitle?.trim() || 'Leader'} ${bakedLeaderName}`
+				: '';
 		const pickId =
 			typeof props[PICK_ID_PROPERTY] === 'string' ? props[PICK_ID_PROPERTY] : undefined;
 		const labelTier = labelTierForPolity(name, countryCode);

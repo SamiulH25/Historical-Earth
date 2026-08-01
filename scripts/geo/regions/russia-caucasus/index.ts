@@ -11,6 +11,7 @@ const bundle: RegionalCurationBundle = {
 			'Russian Empire': 'RU',
 			'Russian Federation': 'RU',
 			'Tsardom of Russia': 'RU',
+			'Tsardom of Muscovy': 'RU',
 			'Grand Duchy of Moscow': 'RU',
 			Muscovy: 'RU',
 			'Soviet Union': 'RU',

@@ -11,5 +11,6 @@ export const EAST_AFRICA_HORN_POLITY_METADATA: Record<string, PolityMetadata> = 
 	TZ: { governmentType: 'republic', polityType: 'nation' },
 	RW: { governmentType: 'republic', polityType: 'nation' },
 	BI: { governmentType: 'republic', polityType: 'nation' },
-	SS: { governmentType: 'republic', polityType: 'nation' }
+	SS: { governmentType: 'republic', polityType: 'nation' },
+	MG: { governmentType: 'republic', polityType: 'nation' }
 };

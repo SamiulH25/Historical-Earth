@@ -6,6 +6,12 @@ import type { RegionalCurationBundle } from '../merge.js';
 const bundle: RegionalCurationBundle = {
 	border: {
 		nameCountryCode: {
+			// Greece
+			Greece: 'GR',
+			'Kingdom of Greece': 'GR',
+			'Hellenic Republic': 'GR',
+			GR: 'GR',
+
 			// Poland
 			Poland: 'PL',
 			'Republic of Poland': 'PL',
@@ -21,7 +27,7 @@ const bundle: RegionalCurationBundle = {
 			PL: 'PL',
 
 			// Czechia
-			Czechoslovakia: 'CZ',
+			Czechoslovakia: 'CS',
 			'Czech Republic': 'CZ',
 			Czechia: 'CZ',
 			Bohemia: 'CZ',
@@ -62,10 +68,11 @@ const bundle: RegionalCurationBundle = {
 			Serbia: 'RS',
 			'Kingdom of Serbia': 'RS',
 			'Republic of Serbia': 'RS',
-			Yugoslavia: 'RS',
-			'Federal Republic of Yugoslavia': 'RS',
-			'Socialist Federal Republic of Yugoslavia': 'RS',
-			'Kingdom of Serbs, Croats and Slovenes': 'RS',
+			Yugoslavia: 'YU',
+			'Federal Republic of Yugoslavia': 'YU',
+			'Socialist Federal Republic of Yugoslavia': 'YU',
+			'Kingdom of Serbs, Croats and Slovenes': 'YU',
+			YU: 'YU',
 			RS: 'RS',
 
 			// Croatia
@@ -134,6 +141,7 @@ const bundle: RegionalCurationBundle = {
 			BY: 'BY'
 		},
 		labelAnchors: {
+			GR: [22, 39],
 			PL: [19, 52],
 			CZ: [15.5, 49.8],
 			SK: [19.5, 48.7],

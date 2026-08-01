@@ -4,6 +4,7 @@ import type { PolityMetadata } from '../government-types.js';
 export const WESTERN_EUROPE_POLITY_METADATA: Record<string, PolityMetadata> = {
 	FR: { governmentType: 'republic', polityType: 'nation' },
 	DE: { governmentType: 'federal_republic', polityType: 'nation' },
+	DD: { governmentType: 'republic', polityType: 'nation' },
 	IT: { governmentType: 'republic', polityType: 'nation' },
 	ES: { governmentType: 'constitutional_monarchy', polityType: 'nation' },
 	PT: { governmentType: 'republic', polityType: 'nation' },

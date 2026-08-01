@@ -138,7 +138,11 @@ const DEFAULT_METADATA: PolityMetadata = {
 	polityType: 'nation'
 };
 
-export function getPolityMetadata(countryCode: string): PolityMetadata {
+import { getEraPolityMetadata } from '../../src/lib/polity/government-eras.js';
+
+export function getPolityMetadata(countryCode: string, year?: number): PolityMetadata {
 	const code = countryCode.trim().toUpperCase();
-	return POLITY_METADATA[code] ?? DEFAULT_METADATA;
+	const base = POLITY_METADATA[code] ?? DEFAULT_METADATA;
+	if (year === undefined) return base;
+	return getEraPolityMetadata(code, year, base);
 }

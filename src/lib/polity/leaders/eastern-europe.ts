@@ -127,6 +127,28 @@ export const EASTERN_EUROPE_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Rosen Plevneliev', leaderTitle: 'President', fromYear: 2012, toYear: 2017 },
 		{ leaderName: 'Rumen Radev', leaderTitle: 'President', fromYear: 2017 }
 	],
+	YU: [
+		{ leaderName: 'Peter I', leaderTitle: 'King of Serbs, Croats and Slovenes', fromYear: 1918, toYear: 1921 },
+		{ leaderName: 'Alexander I', leaderTitle: 'King', fromYear: 1921, toYear: 1934 },
+		{ leaderName: 'Peter II', leaderTitle: 'King', fromYear: 1934, toYear: 1945 },
+		{ leaderName: 'Josip Broz Tito', leaderTitle: 'President', fromYear: 1945, toYear: 1980 },
+		{ leaderName: 'Lazar Koliševski', leaderTitle: 'President of the Presidency', fromYear: 1980, toYear: 1981 },
+		{ leaderName: 'Raif Dizdarević', leaderTitle: 'President of the Presidency', fromYear: 1988, toYear: 1989 },
+		{ leaderName: 'Janez Drnovšek', leaderTitle: 'President of the Presidency', fromYear: 1989, toYear: 1990 },
+		{ leaderName: 'Stjepan Mesić', leaderTitle: 'President of the Presidency', fromYear: 1991, toYear: 1991 },
+		{ leaderName: 'Branko Kostić', leaderTitle: 'President of the Presidency', fromYear: 1991, toYear: 1992 }
+	],
+	CS: [
+		{ leaderName: 'Tomáš Masaryk', leaderTitle: 'President', fromYear: 1918, toYear: 1935 },
+		{ leaderName: 'Edvard Beneš', leaderTitle: 'President', fromYear: 1935, toYear: 1938 },
+		{ leaderName: 'Emil Hácha', leaderTitle: 'President', fromYear: 1939, toYear: 1945 },
+		{ leaderName: 'Edvard Beneš', leaderTitle: 'President', fromYear: 1945, toYear: 1948 },
+		{ leaderName: 'Klement Gottwald', leaderTitle: 'President', fromYear: 1948, toYear: 1953 },
+		{ leaderName: 'Antonín Novotný', leaderTitle: 'President', fromYear: 1957, toYear: 1968 },
+		{ leaderName: 'Ludvík Svoboda', leaderTitle: 'President', fromYear: 1968, toYear: 1975 },
+		{ leaderName: 'Gustáv Husák', leaderTitle: 'President', fromYear: 1975, toYear: 1989 },
+		{ leaderName: 'Václav Havel', leaderTitle: 'President', fromYear: 1989, toYear: 1992 }
+	],
 	RS: [
 		{ leaderName: 'Peter I', leaderTitle: 'King', fromYear: 1903, toYear: 1918 },
 		{ leaderName: 'Peter I', leaderTitle: 'King of Serbs, Croats and Slovenes', fromYear: 1918, toYear: 1921 },

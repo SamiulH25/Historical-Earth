@@ -15,7 +15,7 @@ const bundle: RegionalCurationBundle = {
 			Bhutan: 'BT',
 			Maldives: 'MV',
 			Afghanistan: 'AF',
-			// Mughal and early modern
+			// Mughal and early modern empires
 			'Mughal Empire': 'IN',
 			'Timurid Empire': 'AF',
 			'Vijayanagara Empire': 'IN',
@@ -27,7 +27,6 @@ const bundle: RegionalCurationBundle = {
 			'Sikh Empire': 'IN',
 			'Sikh Confederacy': 'IN',
 			Sikhs: 'IN',
-			Lahore: 'PK',
 			'Durrani Empire': 'AF',
 			'Durrani Dynasty': 'AF',
 			'Kingdom of Mysore': 'IN',
@@ -41,8 +40,13 @@ const bundle: RegionalCurationBundle = {
 			'Nawabs of Bengal': 'BD',
 			Bengal: 'IN',
 			Madras: 'IN',
-			Sind: 'PK',
-			Sindh: 'PK',
+			Multan: 'IN',
+			Oudh: 'IN',
+			Travancore: 'IN',
+			Cochin: 'IN',
+			Lahore: 'IN',
+			Sind: 'IN',
+			Sindh: 'IN',
 			'Sind-Habbari Dynasty': 'PK',
 			'Sind-Samma Dynasty': 'PK',
 			Kashmir: 'IN',
@@ -81,9 +85,8 @@ const bundle: RegionalCurationBundle = {
 			'Kingdom of Afghanistan': 'AF',
 			'Republic of Afghanistan': 'AF',
 			'Islamic Emirate of Afghanistan': 'AF',
-			// Composite / regional labels
-			'Hindu Kingdoms': 'IN',
-			'Islamic and Hindu states': 'IN',
+			// Regional composite labels (Ahmadnagar, Bijapur, Golconda, Orissa, Islamic and Hindu states)
+			// intentionally unmapped — basemap names surface via MAJOR_EMPIRE_NAMES
 			'Oman (British Raj)': 'IN',
 			'Thanjavur Maratha Kingdom': 'IN'
 		},

@@ -52,6 +52,8 @@ export const NORTH_AFRICA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 		{ leaderName: 'Mohamed al-Menfi', leaderTitle: 'President', fromYear: 2021 }
 	],
 	EG: [
+		{ leaderName: 'Selim I', leaderTitle: 'Sultan', fromYear: 1517, toYear: 1520 },
+		{ leaderName: 'Suleiman the Magnificent', leaderTitle: 'Sultan', fromYear: 1520, toYear: 1566 },
 		{ leaderName: 'Muhammad Ali', leaderTitle: 'Wāli', fromYear: 1805, toYear: 1848 },
 		{ leaderName: 'Abbas I', leaderTitle: 'Wāli', fromYear: 1848, toYear: 1854 },
 		{ leaderName: 'Sa\'id', leaderTitle: 'Wāli', fromYear: 1854, toYear: 1863 },

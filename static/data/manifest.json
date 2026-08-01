@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-08-01T01:44:40.291Z",
+  "generatedAt": "2026-08-01T16:09:36.737Z",
   "region": "world",
   "dateRange": {
     "from": "1600-01-01",
@@ -42,6 +42,10 @@
     "granularity": "granularity.json",
     "borders": [
       {
+        "date": "1517-01-01",
+        "path": "borders/1517.json"
+      },
+      {
         "date": "1600-01-01",
         "path": "borders/1600.json"
       },
@@ -74,8 +78,8 @@
         "path": "borders/1789.json"
       },
       {
-        "date": "1801-01-01",
-        "path": "borders/1801.json"
+        "date": "1800-01-01",
+        "path": "borders/1800.json"
       },
       {
         "date": "1803-01-01",
@@ -132,6 +136,10 @@
       {
         "date": "1898-01-01",
         "path": "borders/1898.json"
+      },
+      {
+        "date": "1901-01-01",
+        "path": "borders/1901.json"
       },
       {
         "date": "1910-01-01",

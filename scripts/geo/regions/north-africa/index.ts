@@ -87,7 +87,21 @@ const bundle: RegionalCurationBundle = {
 			Maghreb: 'MA',
 			'Barbary States': 'TN',
 			'French North Africa': 'DZ',
-			'North Africa': 'DZ'
+			'North Africa': 'DZ',
+			Algiers: 'DZ',
+			'Algeria (FR)': 'DZ',
+			Tunis: 'TN',
+			'Watassid Morocco': 'MA',
+			'Spanish Morocco': 'MA',
+			'Mamluk Sultanate': 'EG',
+			'Eyalet of Egypt': 'EG',
+			'Ottoman Egypt': 'EG',
+			'Harer (Egypt)': 'ET',
+			Darfur: 'SD',
+			Funj: 'SD',
+			'Wadai Empire': 'CF',
+			Wadai: 'CF',
+			Bagirmi: 'CF'
 		},
 		labelAnchors: {
 			MA: [-7.1, 31.8],
@@ -99,7 +113,7 @@ const bundle: RegionalCurationBundle = {
 			EH: [-12.9, 24.2],
 			MR: [-10.9, 20.3]
 		},
-		anchorYears: [1830, 1881, 1912, 1956, 1962, 1969, 2011]
+		anchorYears: [1517, 1600, 1650, 1830, 1881, 1912, 1952, 1956, 1962, 1969, 2011]
 	},
 	leaderTerms: NORTH_AFRICA_LEADER_TERMS,
 	polityMetadata: NORTH_AFRICA_POLITY_METADATA,

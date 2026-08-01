@@ -10,18 +10,19 @@ Historical Earth combines **curated narratives** with **automated ingestion** fr
 | Cities / events | Curated + Wikidata + Wikipedia lists | 68 entities | Americas focus |
 | Conflicts | Curated polygons + points | 1 zone + 3 points | Thin; not tied to academic war datasets yet |
 | Trade routes | Curated | 1 (NAFTA/USMCA) | Line geometry densified for globe rendering |
-| Leaders / government | Curated `leaders.ts` | Per ISO/year | Not yet Wikidata officeholders |
+| Leaders / government | Curated `leaders.ts` + era rules | Per ISO/year | Flags and government types vary by regime (`flag-eras.ts`, `government-eras.ts`) |
 
 The timeline runs **1600 → today** across the Americas with era-based scrub granularity.
 
 ## Border pipeline (implemented)
 
-Build path: `scripts/geo/north-america-borders.ts` → `static/data/historical-earth.db`.
+Build path: `scripts/geo/world-borders.ts` → `static/data/historical-earth.db`.
 
-1. **Historical basemaps** — empire/colonial layers clipped to the Americas bbox.
-2. **Natural Earth admin-0** — modern country polygons (US, CA, MX, CO, VE, GY, Caribbean) from 1900 onward.
+1. **Historical basemaps** — world cultural/political layers at ~20 CE snapshot years.
+2. **Natural Earth admin-0** — modern country polygons; **full replacement only from 2020+**; earlier years prefer basemap geometry with NE filling gaps.
 3. **Scenario overrides** — US Civil War (admin-1 state union), Mexican–American War (1845–1848).
-4. **Geometry cleanup** — empty polygon rings removed, duplicate polities deduped (NE preferred), Russia slivers excluded (`src/lib/geo/borderGeometry.ts`).
+4. **Geometry cleanup** — empty polygon rings removed, duplicate polities deduped (NE preferred), Russia slivers excluded in Americas-only builds (`src/lib/geo/borderGeometry.ts`).
+5. **Era-varying flags & government** — `src/lib/polity/flag-eras.ts` and `government-eras.ts` resolve regime-specific flags and polity types by year at build and runtime.
 
 Attribution: record all sources in `static/data/manifest.json` (`sources[]`).
 

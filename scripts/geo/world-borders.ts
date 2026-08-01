@@ -35,6 +35,10 @@ const WORLD_SIMPLIFIED_META = join(CACHE_DIR, 'ne_world_simplified.meta.json');
 const SIMPLIFY_TOLERANCE = 0.015;
 const NATURAL_EARTH_SOURCE_ID = 'natural-earth/ne_50m_admin_0_countries';
 const MIXED_SOURCE_ID = `${HISTORICAL_BASEMAPS_SOURCE_ID}+${NATURAL_EARTH_SOURCE_ID}`;
+/** From this year onward, Natural Earth fully replaces basemap-coded polities (modern borders). */
+const FULL_NE_REPLACE_FROM_YEAR = 2020;
+/** Natural Earth geographic supplement only applies from this year (basemap-only before). */
+const NE_SUPPLEMENT_FROM_YEAR = 1900;
 
 /** Key political transition years worldwide + regional anchors (merged at build). */
 export const WORLD_BORDER_ANCHOR_YEARS = [
@@ -103,7 +107,7 @@ function annotateNaturalEarthFeature(
 	const countryCode = readIso2(props);
 	const code = countryCode !== '-99' && countryCode ? countryCode : undefined;
 	const name = formatPolityDisplayName(rawName);
-	const metadata = code ? getPolityMetadata(code) : getPolityMetadata('');
+	const metadata = code ? getPolityMetadata(code, year) : getPolityMetadata('');
 	const leader = code ? getLeaderForYear(code, year) : undefined;
 	const pickId = code ? `${PICK_ID_PREFIX}${code}` : `${PICK_ID_PREFIX}${name}`;
 
@@ -130,7 +134,8 @@ function annotateNaturalEarthFeature(
 			simplified: true,
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: NATURAL_EARTH_SOURCE_ID,
-			flagId: code ? flagIdForCountryCode(code) : undefined
+			curated: true,
+			flagId: code ? flagIdForCountryCode(code, year) : undefined
 		}
 	};
 }
@@ -243,6 +248,30 @@ async function mergeSupplementalNaturalEarth(
 	return [...basemapFeatures, ...supplemental];
 }
 
+async function mergeBasemapPriorityWithGeographicNe(
+	basemapFeatures: Feature[],
+	year: number,
+	labelAnchors: Record<string, [number, number]>
+): Promise<Feature[]> {
+	const neBase = await buildSimplifiedWorldFeatures();
+	const codedInBasemap = new Set(
+		basemapFeatures
+			.map((f) => String(f.properties?.countryCode ?? '').toUpperCase())
+			.filter(Boolean)
+	);
+
+	const supplemental = neBase
+		.filter((feature) => {
+			const code = readIso2(feature.properties as Record<string, unknown> | null);
+			if (!code || code === '-99') return false;
+			if (codedInBasemap.has(code)) return false;
+			return !isCoveredByBasemap(feature, basemapFeatures);
+		})
+		.map((feature) => annotateNaturalEarthFeature(feature, year, labelAnchors));
+
+	return [...basemapFeatures, ...supplemental];
+}
+
 async function replaceWithNaturalEarth(
 	features: Feature[],
 	year: number,
@@ -293,10 +322,14 @@ export async function buildWorldBorderGeoJSON(year: number): Promise<FeatureColl
 	const labelAnchors = await loadLabelAnchors();
 	let basemapFeatures = await buildHistoricalBasemapBorderFeatures(year, { scope: 'world' });
 
-	if (year >= 1900) {
+	if (year >= FULL_NE_REPLACE_FROM_YEAR) {
 		basemapFeatures = await replaceWithNaturalEarth(basemapFeatures, year, labelAnchors);
-	} else {
-		basemapFeatures = await mergeSupplementalNaturalEarth(basemapFeatures, year, labelAnchors);
+	} else if (year >= NE_SUPPLEMENT_FROM_YEAR) {
+		basemapFeatures = await mergeBasemapPriorityWithGeographicNe(
+			basemapFeatures,
+			year,
+			labelAnchors
+		);
 	}
 
 	basemapFeatures = await applyNorthAmericaScenarios(basemapFeatures, year);
