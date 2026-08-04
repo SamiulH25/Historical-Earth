@@ -1,0 +1,567 @@
+{
+  "initial": {
+    "displayDate": "August 1, 2026",
+    "featureCount": 438,
+    "hasCSA": false,
+    "sampleNames": [
+      "United States",
+      "Tonga",
+      "Samoa",
+      "New Zealand",
+      "Niue",
+      "Kiribati"
+    ],
+    "prevLayerOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0
+    ]
+  },
+  "drag1860_1865": {
+    "samples": [
+      {
+        "step": 1,
+        "phase": "drag",
+        "displayDate": "December 3, 1861",
+        "featureCount": 610,
+        "hasCSA": false,
+        "sampleNames": [
+          "United States",
+          "Tonga",
+          "Samoa",
+          "New Zealand",
+          "Niue",
+          "Kiribati"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 2,
+        "phase": "drag",
+        "displayDate": "October 10, 1862",
+        "featureCount": 626,
+        "hasCSA": true,
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Aceh",
+          "Sultanate of Terengganu"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 3,
+        "phase": "drag",
+        "displayDate": "August 18, 1863",
+        "featureCount": 620,
+        "hasCSA": true,
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 4,
+        "phase": "drag",
+        "displayDate": "June 24, 1864",
+        "featureCount": 620,
+        "hasCSA": true,
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 5,
+        "phase": "drag",
+        "displayDate": "May 2, 1865",
+        "featureCount": 622,
+        "hasCSA": true,
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 6,
+        "phase": "drag",
+        "displayDate": "March 10, 1866",
+        "featureCount": 620,
+        "hasCSA": true,
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      }
+    ],
+    "beforeRelease": {
+      "displayDate": "March 10, 1866",
+      "featureCount": 608,
+      "hasCSA": false,
+      "sampleNames": [
+        "Kingdom of Hawaii",
+        "Fiji",
+        "Kuwait",
+        "Beylik of Tunis",
+        "Burma",
+        "Dutch East Indies"
+      ],
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ]
+    },
+    "afterRelease": {
+      "displayDate": "March 10, 1866",
+      "featureCount": 608,
+      "hasCSA": false,
+      "sampleNames": [
+        "Kingdom of Hawaii",
+        "Fiji",
+        "Kuwait",
+        "Beylik of Tunis",
+        "Burma",
+        "Dutch East Indies"
+      ],
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ]
+    }
+  },
+  "drag1914_1919": {
+    "samples": [
+      {
+        "step": 1,
+        "phase": "drag",
+        "displayDate": "March 1, 1917",
+        "featureCount": 608,
+        "hasCSA": false,
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 2,
+        "phase": "drag",
+        "displayDate": "January 7, 1918",
+        "featureCount": 420,
+        "hasCSA": false,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 3,
+        "phase": "drag",
+        "displayDate": "October 30, 1918",
+        "featureCount": 422,
+        "hasCSA": false,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 4,
+        "phase": "drag",
+        "displayDate": "September 7, 1919",
+        "featureCount": 422,
+        "hasCSA": false,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 5,
+        "phase": "drag",
+        "displayDate": "July 14, 1920",
+        "featureCount": 436,
+        "hasCSA": false,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      },
+      {
+        "step": 6,
+        "phase": "drag",
+        "displayDate": "May 22, 1921",
+        "featureCount": 438,
+        "hasCSA": false,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ]
+      }
+    ],
+    "beforeRelease": {
+      "displayDate": "May 22, 1921",
+      "featureCount": 460,
+      "hasCSA": false,
+      "sampleNames": [
+        "New Zealand",
+        "Fiji",
+        "French Polynesia",
+        "Brazil",
+        "Spain",
+        "Portugal"
+      ],
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ]
+    },
+    "afterRelease": {
+      "displayDate": "May 22, 1921",
+      "featureCount": 460,
+      "hasCSA": false,
+      "sampleNames": [
+        "New Zealand",
+        "Fiji",
+        "French Polynesia",
+        "Brazil",
+        "Spain",
+        "Portugal"
+      ],
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ]
+    }
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "checks": {
+    "dateChangedDuringDrag1": true,
+    "bordersChangedDuringDrag1": true,
+    "bordersChangedBeforeRelease": true,
+    "noCrossfadeOnRelease": true
+  },
+  "pass": true
+}

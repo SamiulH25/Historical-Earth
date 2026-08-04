@@ -1,0 +1,7 @@
+{
+  "targetColor": "#40c038",
+  "tolerance": 40,
+  "minComponentPixels": 150,
+  "simplifyToleranceDeg": 0.04,
+  "crop": { "x": 0, "y": 0, "width": 3000, "height": 3400 }
+}

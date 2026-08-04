@@ -175,7 +175,7 @@ export function createRelationLayer(map: MapLibreMap): LayerHandle {
 
 	const init = Promise.resolve(refresh(get(activeDate)));
 
-	const dateScheduler = createLayerDateScheduler((date) => refresh(date));
+	const dateScheduler = createLayerDateScheduler((date, _ctx) => refresh(date));
 
 	const unsubscribe = activeDate.subscribe((date) => {
 		void init.then(() => dateScheduler.schedule(date));

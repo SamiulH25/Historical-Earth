@@ -3,7 +3,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Feature, FeatureCollection } from 'geojson';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import type { BorderSnapshot } from '../../src/lib/types/data.js';
 import {
 	buildHistoricalBasemapBorderFeatures,
@@ -254,7 +254,7 @@ function annotateNaturalEarthFeature(
 			simplified: true,
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: NATURAL_EARTH_SOURCE_ID,
-			flagId: code ? flagIdForCountryCode(code) : undefined
+			flagId: flagIdForPolity({ countryCode: code, name: rawName, year })
 		}
 	};
 }
@@ -381,7 +381,7 @@ export async function buildNorthAmericaBorderGeoJSON(year: number): Promise<Feat
 		);
 	}
 
-	const scenarioGeo = await buildScenarioBorderGeoJSON(year, basemapFeatures);
+	const scenarioGeo = await buildScenarioBorderGeoJSON(`${year}-01-01`, basemapFeatures);
 
 	if (scenarioGeo) {
 		let features = prepareBorderFeatures(

@@ -1,9 +1,11 @@
 import maplibregl, { type Map, type StyleSpecification } from 'maplibre-gl';
+import { IMAGERY_PAINT } from './imagery';
 import {
 	LAYER_IMAGERY,
 	SOURCE_IMAGERY
 } from './layerIds';
 import { WORLD_VIEW, REGIONS, type RegionDefinition } from '$lib/regions/registry';
+import { GLOBE_SKY } from './sky';
 
 export type GlobeMap = Map;
 
@@ -41,20 +43,21 @@ function buildBaseStyle(): StyleSpecification {
 					'Esri, Maxar, Earthstar Geographics, and the GIS User Community'
 			}
 		},
+		sky: GLOBE_SKY,
 		layers: [
 			{
 				id: 'background',
 				type: 'background',
-				paint: { 'background-color': '#070b14' }
+				paint: {
+					'background-color': '#05070d',
+					'background-opacity': 0
+				}
 			},
 			{
 				id: LAYER_IMAGERY,
 				type: 'raster',
 				source: SOURCE_IMAGERY,
-				paint: {
-					'raster-opacity': 1,
-					'raster-fade-duration': 0
-				}
+				paint: IMAGERY_PAINT
 			}
 		]
 	};
@@ -82,6 +85,70 @@ export function frameNorthAmerica(map: Map): void {
 	}
 }
 
+/** Frame a map to a [west, south, east, north] bounding box. */
+export function frameBBox(
+	map: Map,
+	bbox: [number, number, number, number],
+	padding = 24
+): void {
+	const [west, south, east, north] = bbox;
+	map.fitBounds(
+		[
+			[west, south],
+			[east, north]
+		],
+		{ padding, duration: 0 }
+	);
+}
+
+export interface MapCameraState {
+	center: [number, number];
+	zoom: number;
+	pitch: number;
+	bearing: number;
+}
+
+export function captureMapCamera(map: Map): MapCameraState {
+	const center = map.getCenter();
+	return {
+		center: [center.lng, center.lat],
+		zoom: map.getZoom(),
+		pitch: map.getPitch(),
+		bearing: map.getBearing()
+	};
+}
+
+export function restoreMapCamera(
+	map: Map,
+	state: MapCameraState,
+	options?: { duration?: number }
+): void {
+	map.easeTo({
+		center: state.center,
+		zoom: state.zoom,
+		pitch: state.pitch,
+		bearing: state.bearing,
+		duration: options?.duration ?? 2200,
+		easing: (t) => t * (2 - t)
+	});
+}
+
+/** Smoothly frame a war theater bounding box. */
+export function flyToTheaterBBox(
+	map: Map,
+	bbox: [number, number, number, number],
+	padding = 72
+): void {
+	const [west, south, east, north] = bbox;
+	map.fitBounds(
+		[
+			[west, south],
+			[east, north]
+		],
+		{ padding, duration: 2200, easing: (t) => t * (2 - t) }
+	);
+}
+
 export function createMap(container: HTMLElement): Map {
 	const map = new maplibregl.Map({
 		container,
@@ -97,6 +164,7 @@ export function createMap(container: HTMLElement): Map {
 
 	map.on('style.load', () => {
 		map.setProjection({ type: 'globe' });
+		map.setSky(GLOBE_SKY);
 	});
 
 	(container as HTMLElement & { __heMap?: Map }).__heMap = map;

@@ -1,0 +1,41 @@
+import { describe, it, expect } from 'vitest';
+import { vectorizeLabels } from './vectorize.js';
+import type { PaletteRegion } from './types.js';
+
+const identityTransform = {
+	type: 'affine' as const,
+	forward: [
+		[0.05, 0, -5],
+		[0, -0.05, 55]
+	] as [[number, number, number], [number, number, number]],
+	inverse: [
+		[20, 0, 100],
+		[0, -20, 1100]
+	] as [[number, number, number], [number, number, number]]
+};
+
+describe('vectorizeLabels', () => {
+	it('extracts a rectangle region as polygon feature', () => {
+		const w = 40;
+		const h = 40;
+		const labels = new Uint16Array(w * h);
+		const region: PaletteRegion = { id: 'box', rgb: [200, 0, 0] };
+		const regionByLabel = new Map<number, PaletteRegion>([[1, region]]);
+
+		for (let y = 10; y < 30; y++) {
+			for (let x = 10; x < 30; x++) {
+				labels[y * w + x] = 1;
+			}
+		}
+
+		const features = vectorizeLabels(labels, w, h, { x: 0, y: 0 }, identityTransform, 'equirectangular', regionByLabel, {
+			minRegionPixels: 100,
+			simplifyToleranceDeg: 0.001,
+			mergeAdjacent: true
+		});
+
+		expect(features.length).toBe(1);
+		expect(features[0]!.properties?.regionId).toBe('box');
+		expect(features[0]!.geometry?.type).toMatch(/Polygon|MultiPolygon/);
+	});
+});

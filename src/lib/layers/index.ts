@@ -2,6 +2,7 @@ import type { Map as MapLibreMap } from 'maplibre-gl';
 import { createBorderLayer } from './borderLayer';
 import { createEntityLayer } from './entityLayer';
 import { createRelationLayer } from './relationLayer';
+import { createWarTheaterLayer } from './warTheaterLayer';
 import { clearPickableRegistry } from './entityRegistry';
 import type { LayerHandle } from './types';
 
@@ -13,6 +14,7 @@ export function attachLayers(map: MapLibreMap): void {
 	const handles: LayerHandle[] = [
 		createRelationLayer(map),
 		createBorderLayer(map),
+		createWarTheaterLayer(map),
 		createEntityLayer(map)
 	];
 

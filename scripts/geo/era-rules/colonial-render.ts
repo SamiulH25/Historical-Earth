@@ -4,6 +4,11 @@ import {
 	isColonialEraYear,
 	shouldExcludeCliopatriaByName
 } from './colonial.js';
+import {
+	filterEarlyModernAreaThreshold,
+	filterEarlyModernRenderFeatures,
+	isEarlyModernYear
+} from './overlaps.js';
 
 /** ISO codes that may legitimately show multiple contemporaneous polities. */
 export const CODES_WITH_DISTINCT_POLITIES = new Set(['CN', 'DE', 'GB', 'IN', 'IT']);
@@ -34,9 +39,13 @@ function isCliopatriaFeature(feature: Feature): boolean {
 	return source.includes('cliopatria');
 }
 
-/** Drop ethnographic basemap fragments and redundant Cliopatria overlays at colonial anchor years. */
+/**
+ * Drop uncoded ethnographic basemap fragments and redundant Cliopatria overlays.
+ * Applies for the full early-modern window (1600–1800); prior behaviour stopped
+ * at 1783, which let uncoded basemap tribal slivers flood 1784–1800 snapshots.
+ */
 export function filterColonialEraRenderFeatures(features: Feature[], year: number): Feature[] {
-	if (!isColonialEraYear(year)) return features;
+	if (!isEarlyModernYear(year)) return features;
 
 	return features.filter((feature) => {
 		const name = readPolityLabel(feature);
@@ -67,7 +76,7 @@ export function filterColonialEraAreaThreshold(
 	year: number,
 	minAreaKm2 = 25_000
 ): Feature[] {
-	if (!isColonialEraYear(year)) return features;
+	if (!isEarlyModernYear(year)) return features;
 
 	return features.filter((feature) => {
 		if (feature.properties?.curated) return true;
@@ -76,3 +85,5 @@ export function filterColonialEraAreaThreshold(
 		return area(feature) / 1e6 >= minAreaKm2;
 	});
 }
+
+export { filterEarlyModernAreaThreshold, filterEarlyModernRenderFeatures };

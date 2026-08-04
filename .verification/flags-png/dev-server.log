@@ -1,0 +1,561 @@
+npm notice run historical-earth@0.0.1 dev
+npm notice run vite dev
+
+  VITE v8.2.0  ready in 473 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+4:59:23 p.m. [vite] (client) [console.warn] Image "es" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "kr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "za" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "sa" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "ru" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "pl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "pg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "pk" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "ng" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "mg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "jp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "it" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "ir" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "id" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "in" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "de" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "fr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "et" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "eg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "gl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "cn" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "au" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "mx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "cu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "co" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "br" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "ar" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Image "ca" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+000A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0020 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0041 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0042 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0043 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0044 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0045 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0046 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0047 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0049 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0050 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0052 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0053 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0054 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0055 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0056 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0058 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0059 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+005A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0061 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0062 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0063 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0064 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0065 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0066 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0067 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0068 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0069 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0070 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0072 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0073 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0074 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0075 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0077 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0079 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+007A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00B7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FA locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0076 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0078 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00ED locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:23 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+011F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Image "gb" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ua" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "tr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "es" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "kr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "za" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "sa" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ru" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pk" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ng" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "mg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "jp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "it" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ir" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "id" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "in" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "de" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "fr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "et" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "eg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "gl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "cn" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "au" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ve" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "us" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "mx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "cu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "co" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "br" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ar" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ca" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "tr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "es" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "kr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "za" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "sa" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ru" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "pk" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ng" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "mg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "jp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "it" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ir" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "id" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "in" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "de" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "fr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "et" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "eg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "gl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "cn" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "au" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "mx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "cu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "co" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "br" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ar" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Image "ca" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+000A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0020 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0041 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0042 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0043 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0044 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0045 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0046 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0047 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0049 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0050 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0052 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0053 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0054 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0055 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0056 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0058 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0059 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+005A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0061 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0062 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0063 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0064 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0065 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0066 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0067 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0068 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0069 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0070 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0072 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0073 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0074 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0075 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0077 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0079 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+007A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00B7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FA locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0076 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0078 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00ED locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:25 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+011F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+000A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0020 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0041 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0042 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0043 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0044 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0045 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0046 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0047 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0049 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0050 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0052 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0053 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0054 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0055 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0056 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0058 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0059 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+005A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0061 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0062 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0063 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0064 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0065 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0066 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0067 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0068 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0069 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0070 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0072 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0073 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0074 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0075 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0077 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0079 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+007A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00B7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FA locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0076 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0078 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00ED locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:26 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+011F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Image "ua" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "tr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "es" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "kr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "za" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "sa" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "ru" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "pl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "pg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "pk" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "ng" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "mg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "jp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "it" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "ir" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "id" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "in" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "de" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "fr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "et" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "eg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "gl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "cn" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "au" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "mx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "cu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "co" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "br" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "ar" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Image "ca" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+011F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+000A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0020 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0041 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0042 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0043 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0044 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0045 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0046 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0047 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0049 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+004F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0050 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0052 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0053 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0054 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0055 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0056 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0058 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0059 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+005A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0061 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0062 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0063 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0064 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0065 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0066 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0067 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0068 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0069 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+006F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0070 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0072 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0073 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0074 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0075 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0077 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0079 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+007A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00B7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FA locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0076 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0078 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00ED locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:28 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:28 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0028 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0029 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0048 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0051 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0057 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00F3 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FC locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+0101 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Image "et-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "tr-ottoman" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "ir-safavid" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "cn-qing" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "in-mughal" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "at-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "jp-mon" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "ru-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "kr-joseon" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "th-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+0071 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E9 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:30 p.m. [vite] (client) [console.warn] Image "gt" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "br-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "tx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Image "pe" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:30 p.m. [vite] (client) [console.warn] Unable to load glyph range 2, 512-767. Rendering codepoint U+02BB locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/512-767.pbf
+4:59:34 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:34 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00F6 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+0130 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+0142 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:36 p.m. [vite] (client) [console.warn] Image "es-franco" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Image "su" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Image "za-apartheid" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Image "ir-pahlavi" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Image "eg-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Image "cn-roc" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:36 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+002E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:41 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:41 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:42 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00C9 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+4:59:42 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+014D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:42 p.m. [vite] (client) [console.warn] Image "de-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:42 p.m. [vite] (client) [console.warn] Image "it-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:49 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:49 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:50 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+015B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+4:59:50 p.m. [vite] (client) [console.warn] Image "es-republic" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:50 p.m. [vite] (client) [console.warn] Image "de-ww2" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:50 p.m. [vite] (client) [console.warn] Image "it-fascist" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+4:59:58 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+4:59:58 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:00 p.m. [vite] (client) [console.warn] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E2 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+5:00:00 p.m. [vite] (client) [console.warn] Image "de-west" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+5:00:00 p.m. [vite] (client) [console.warn] Image "pl-ppr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+5:00:03 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:03 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:04 p.m. [vite] (client) [console.warn] Image "eg-arab" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+5:00:07 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:07 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:13 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'setPointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerDown src/lib/components/TimelineUI.svelte:137:44
+    135 |  		isDragging = true;
+    136 |  		engine?.beginScrub();
+    137 |  		(event.currentTarget as HTMLInputElement).setPointerCapture(event.pointerId);
+        |                                              ^
+    138 |  	}
+    139 |  
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:13 p.m. [vite] (client) [Unhandled error] NotFoundError: Failed to execute 'releasePointerCapture' on 'Element': No active pointer with the given id is found.
+ > HTMLInputElement.handlePointerUp src/lib/components/TimelineUI.svelte:141:44
+    139 |  
+    140 |  	function handlePointerUp(event: PointerEvent): void {
+    141 |  		(event.currentTarget as HTMLInputElement).releasePointerCapture(event.pointerId);
+        |                                              ^
+    142 |  		applyPendingScrub();
+    143 |  		isDragging = false;
+ > HTMLDivElement.handle_event_propagation node_modules/svelte/src/internal/client/dom/elements/events.js:273:15
+
+5:00:15 p.m. [vite] (client) [console.warn] Unable to load glyph range 1, 256-511. Rendering codepoint U+016B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf

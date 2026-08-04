@@ -3,7 +3,12 @@ import type { LeaderTerm } from '../leader-term.js';
 /** ISO 3166-1 alpha-2 → leadership terms (China, Taiwan & Mongolia). */
 export const CHINA_TAIWAN_MONGOLIA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	CN: [
-		// Qing dynasty (simplified)
+		// Ming dynasty (1368–1644)
+		{ leaderName: 'Wanli', leaderTitle: 'Emperor', fromYear: 1572, toYear: 1620 },
+		{ leaderName: 'Taichang', leaderTitle: 'Emperor', fromYear: 1620, toYear: 1620 },
+		{ leaderName: 'Tianqi', leaderTitle: 'Emperor', fromYear: 1620, toYear: 1627 },
+		{ leaderName: 'Chongzhen', leaderTitle: 'Emperor', fromYear: 1627, toYear: 1644 },
+		// Qing dynasty
 		{ leaderName: 'Shunzhi', leaderTitle: 'Emperor', fromYear: 1644, toYear: 1661 },
 		{ leaderName: 'Kangxi', leaderTitle: 'Emperor', fromYear: 1661, toYear: 1722 },
 		{ leaderName: 'Yongzheng', leaderTitle: 'Emperor', fromYear: 1722, toYear: 1735 },

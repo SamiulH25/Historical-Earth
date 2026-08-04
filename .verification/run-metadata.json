@@ -1,0 +1,25 @@
+{
+  "baseUrl": "http://localhost:5173/",
+  "screenshots": {
+    "01": "/home/bob2142/Dev/Projects/Historical Earth/.verification/01-world.png",
+    "02": "/home/bob2142/Dev/Projects/Historical Earth/.verification/02-war-entry.png",
+    "03": "/home/bob2142/Dev/Projects/Historical Earth/.verification/03-war-late.png",
+    "04a": "/home/bob2142/Dev/Projects/Historical Earth/.verification/04a-borders-transition.png",
+    "04b": "/home/bob2142/Dev/Projects/Historical Earth/.verification/04b-borders-transition.png",
+    "04c": "/home/bob2142/Dev/Projects/Historical Earth/.verification/04c-borders-transition.png",
+    "05": "/home/bob2142/Dev/Projects/Historical Earth/.verification/05-zoom-battles.png",
+    "06": "/home/bob2142/Dev/Projects/Historical Earth/.verification/06-post-war.png"
+  },
+  "dates": {
+    "warEntry": "April 15, 1863",
+    "warLate": "June 3, 1864",
+    "postWar": "December 25, 1869"
+  },
+  "warPanelVisibleAfterExit": false,
+  "warTimelineAfterExit": false,
+  "consoleErrorCount": 2,
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

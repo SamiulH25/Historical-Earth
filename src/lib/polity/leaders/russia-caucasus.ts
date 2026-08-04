@@ -5,6 +5,7 @@ export const RUSSIA_CAUCASUS_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	RU: [
 		{ leaderName: 'Ivan IV', leaderTitle: 'Tsar', fromYear: 1547, toYear: 1584 },
 		{ leaderName: 'Boris Godunov', leaderTitle: 'Tsar', fromYear: 1598, toYear: 1605 },
+		{ leaderName: 'Vasily IV', leaderTitle: 'Tsar', fromYear: 1606, toYear: 1612 },
 		{ leaderName: 'Michael I', leaderTitle: 'Tsar', fromYear: 1613, toYear: 1645 },
 		{ leaderName: 'Alexis I', leaderTitle: 'Tsar', fromYear: 1645, toYear: 1676 },
 		{ leaderName: 'Feodor III', leaderTitle: 'Tsar', fromYear: 1676, toYear: 1682 },

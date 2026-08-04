@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'no
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import type { PolityType } from './government-types.js';
 import { getPolityMetadata } from './government-types.js';
 import { resolveLeader } from '../../src/lib/polity/leaders.js';
@@ -13,6 +13,7 @@ import { getCliopatriaCacheMtime, loadCliopatriaPolities } from './fetch-cliopat
 import { resolveLabelCentroid } from './label-anchors.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 import { resolveExplicitCountryCode } from './resolve-country-code.js';
+import { correctMislabeledHawaiiPolityName } from './hawaii-polity-correction.js';
 
 const PICK_ID_PREFIX = 'polity:';
 
@@ -276,7 +277,7 @@ function annotateCliopatriaWorldFeature(
 	labelAnchors: Record<string, [number, number]>
 ): Feature {
 	const props = feature.properties as CliopatriaProperties;
-	const rawName = props.Name;
+	const rawName = correctMislabeledHawaiiPolityName(props.Name, feature);
 	const displayName = formatPolityDisplayName(rawName);
 	const wikidataId = props.Wikidata?.trim() || undefined;
 	const curated = Boolean(countryCode);
@@ -316,7 +317,7 @@ function annotateCliopatriaWorldFeature(
 			simplified: true,
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: CLIOPATRIA_WORLD_SOURCE_ID,
-			flagId: curated ? flagIdForCountryCode(countryCode!, year) : undefined,
+			flagId: flagIdForPolity({ countryCode, name: rawName, year }),
 			wikidataId,
 			wikidataUrl,
 			wikipediaUrl,

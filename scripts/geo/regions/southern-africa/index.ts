@@ -14,6 +14,8 @@ const bundle: RegionalCurationBundle = {
 			'Transvaal': 'ZA',
 			'Orange Free State': 'ZA',
 			'Cape Colony': 'ZA',
+			'British Cape Colony': 'ZA',
+			'Dutch Cape Colony': 'ZA',
 			'Natal': 'ZA',
 			'British South Africa': 'ZA',
 			'Apartheid South Africa': 'ZA',

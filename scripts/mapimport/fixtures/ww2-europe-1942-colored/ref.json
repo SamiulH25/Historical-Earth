@@ -1,0 +1,106 @@
+{
+  "image": "/home/bob2142/Dev/Projects/Historical Earth/scripts/mapimport/fixtures/ww2-europe-1942-colored/map.png",
+  "width": 3000,
+  "height": 3400,
+  "transform": {
+    "type": "affine",
+    "forward": [
+      [
+        0.028294260307194827,
+        0,
+        -25.735650767987064
+      ],
+      [
+        0,
+        -0.025492499009629462,
+        107.09348086263422
+      ]
+    ],
+    "inverse": [
+      [
+        35.34285714285714,
+        0,
+        909.5714285714284
+      ],
+      [
+        0,
+        -39.22722521720067,
+        4200.980093092523
+      ]
+    ]
+  },
+  "projection": "webMercator",
+  "contentBounds": {
+    "x": 26,
+    "y": 183,
+    "width": 2474,
+    "height": 3217
+  },
+  "residuals": {
+    "maxKm": 0,
+    "meanKm": 0,
+    "rmsKm": 0,
+    "points": [
+      {
+        "pixel": [
+          26,
+          183
+        ],
+        "expected": [
+          -25,
+          71
+        ],
+        "fitted": [
+          -25,
+          71
+        ],
+        "errorKm": 0
+      },
+      {
+        "pixel": [
+          2499,
+          183
+        ],
+        "expected": [
+          45,
+          71
+        ],
+        "fitted": [
+          45,
+          71
+        ],
+        "errorKm": 0
+      },
+      {
+        "pixel": [
+          26,
+          3399
+        ],
+        "expected": [
+          -25,
+          20
+        ],
+        "fitted": [
+          -25,
+          20
+        ],
+        "errorKm": 0
+      },
+      {
+        "pixel": [
+          2499,
+          3399
+        ],
+        "expected": [
+          45,
+          20
+        ],
+        "fitted": [
+          45,
+          20
+        ],
+        "errorKm": 0
+      }
+    ]
+  }
+}

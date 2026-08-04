@@ -13,6 +13,7 @@ const bundle: RegionalCurationBundle = {
 			'Kingdom of Thailand': 'TH',
 			'Rattanakosin Kingdom': 'TH',
 			Ayutthaya: 'TH',
+			'Ayutthaya Kingdom': 'TH',
 			'Lan Na': 'TH',
 			TH: 'TH',
 
@@ -26,6 +27,9 @@ const bundle: RegionalCurationBundle = {
 			'South Vietnam': 'VN',
 			'Dai Viet': 'VN',
 			'Dại Việt': 'VN',
+			'Đại Việt': 'VN',
+			'Nguyễn dynasty': 'VN',
+			'Tây Sơn dynasty': 'VN',
 			Annam: 'VN',
 			Tonkin: 'VN',
 			'Cochin China': 'VN',

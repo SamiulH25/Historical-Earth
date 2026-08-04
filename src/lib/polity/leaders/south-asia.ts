@@ -3,6 +3,18 @@ import type { LeaderTerm } from '../leader-term.js';
 /** ISO 3166-1 alpha-2 → leadership terms (South Asia). */
 export const SA_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	IN: [
+		// Mughal Empire
+		{ leaderName: 'Akbar', leaderTitle: 'Emperor', fromYear: 1556, toYear: 1605 },
+		{ leaderName: 'Jahangir', leaderTitle: 'Emperor', fromYear: 1605, toYear: 1627 },
+		{ leaderName: 'Shah Jahan', leaderTitle: 'Emperor', fromYear: 1628, toYear: 1658 },
+		{ leaderName: 'Aurangzeb', leaderTitle: 'Emperor', fromYear: 1658, toYear: 1707 },
+		{ leaderName: 'Bahadur Shah I', leaderTitle: 'Emperor', fromYear: 1707, toYear: 1712 },
+		{ leaderName: 'Jahandar Shah', leaderTitle: 'Emperor', fromYear: 1712, toYear: 1713 },
+		{ leaderName: 'Farrukhsiyar', leaderTitle: 'Emperor', fromYear: 1713, toYear: 1719 },
+		{ leaderName: 'Muhammad Shah', leaderTitle: 'Emperor', fromYear: 1719, toYear: 1748 },
+		{ leaderName: 'Ahmad Shah Bahadur', leaderTitle: 'Emperor', fromYear: 1748, toYear: 1754 },
+		{ leaderName: 'Alamgir II', leaderTitle: 'Emperor', fromYear: 1754, toYear: 1759 },
+		{ leaderName: 'Shah Alam II', leaderTitle: 'Emperor', fromYear: 1759, toYear: 1806 },
 		{ leaderName: 'Jawaharlal Nehru', leaderTitle: 'Prime Minister', fromYear: 1947, toYear: 1964 },
 		{ leaderName: 'Gulzarilal Nanda', leaderTitle: 'Prime Minister', fromYear: 1964, toYear: 1964 },
 		{ leaderName: 'Lal Bahadur Shastri', leaderTitle: 'Prime Minister', fromYear: 1964, toYear: 1966 },

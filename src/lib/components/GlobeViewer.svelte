@@ -12,6 +12,7 @@
 	import { initDataStore } from '$lib/data/store';
 	import { requestMapRender } from '$lib/maplibre/map';
 	import { mapStore } from '$lib/stores/mapStore';
+	import { initWarStore } from '$lib/stores/warStore';
 
 	let container: HTMLDivElement;
 	let map: GlobeMap | undefined;
@@ -50,6 +51,8 @@
 				console.error('Failed to load Historical Earth data:', error);
 				return;
 			}
+
+			initWarStore();
 
 			map = createMap(container);
 			mapStore.setMap(map);

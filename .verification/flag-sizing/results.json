@@ -1,0 +1,5351 @@
+{
+  "screenshots": {
+    "1957-08-09-europe": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1957-08-09-europe.png",
+    "1900-europe-kingdoms": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1900-europe-kingdoms.png",
+    "1970-europe-africa-me": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1970-europe-africa-me.png",
+    "1997-afghanistan": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1997-afghanistan.png",
+    "1957-08-09-zoomed-in": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1957-08-09-zoomed-in.png",
+    "1957-08-09-world-zoom": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flag-sizing/1957-08-09-world-zoom.png"
+  },
+  "imageReports": {
+    "1957-08-09-europe": {
+      "count": 144,
+      "images": [
+        {
+          "flagId": "ae",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "as",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ch",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ck",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "de",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "es",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ga",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ge",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ht",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "id",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ie",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "il",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "im",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "in",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "io",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "iq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ir",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "is",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "it",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "je",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ke",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ki",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "la",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "li",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ls",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ly",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ma",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "md",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "me",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ml",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mx",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "my",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "na",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ne",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ng",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ni",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "no",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "np",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "om",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pe",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ph",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ps",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "py",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "qa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ro",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "rs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ru",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "se",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "si",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ss",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "st",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "th",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "to",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ua",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ug",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "us",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "va",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ve",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "vn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "vu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "wf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ws",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "xk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ye",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "za",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        }
+      ]
+    },
+    "1900-europe-kingdoms": {
+      "count": 205,
+      "images": [
+        {
+          "flagId": "ad",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ae",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "af",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "al",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "am",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ao",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "aq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ar",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "as",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "at",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "au",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ax",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "az",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ba",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "be",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "br",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "by",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ch",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ci",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ck",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "co",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "de",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "do",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ec",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ee",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "er",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "es",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fi",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ga",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ge",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ht",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "id",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ie",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "il",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "im",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "in",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "io",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "iq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ir",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "is",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "it",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "je",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ke",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ki",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "km",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "la",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "li",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ls",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ly",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ma",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "md",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "me",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ml",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mx",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "my",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "na",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ne",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ng",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ni",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "no",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "np",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "om",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pe",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ph",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ps",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "py",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "qa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ro",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "rs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ru",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sc",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "se",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "si",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ss",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "st",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "td",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "th",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "to",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ua",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ug",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "us",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "va",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ve",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "vn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "vu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "wf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ws",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "xk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ye",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "za",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        }
+      ]
+    },
+    "1970-europe-africa-me": {
+      "count": 134,
+      "images": [
+        {
+          "flagId": "ae",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "af",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "al",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ao",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ar",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "at",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "au",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "be",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "br",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ca",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ch",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ci",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "co",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "do",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ec",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fi",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ga",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ht",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "id",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ie",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "il",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "in",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "iq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "is",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ke",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "km",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "la",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ls",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ly",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ma",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ml",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mx",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "my",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "na",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ne",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ng",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ni",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "no",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "np",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "om",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pe",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ph",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "py",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "qa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "se",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "td",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "th",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ug",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "us",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ve",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ye",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        }
+      ]
+    },
+    "1997-afghanistan": {
+      "count": 164,
+      "images": [
+        {
+          "flagId": "ae",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "al",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "am",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ao",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ar",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "at",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "au",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "az",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ba",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "be",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "br",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bs",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "bw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "by",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ca",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ch",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ci",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "co",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "cz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "de",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "do",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "dz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ec",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ee",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "eg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "er",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "es",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fi",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "fr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ga",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ge",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "gy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ht",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "hu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "id",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ie",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "il",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "in",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "iq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ir",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "is",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jo",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "jp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ke",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kh",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "km",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kp",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "kz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "la",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ls",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "lv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ly",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ma",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "md",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ml",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mq",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mu",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mx",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "my",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "mz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "na",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ne",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ng",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ni",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "no",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "np",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "nz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "om",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pe",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pf",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ph",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "pt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "py",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "qa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "re",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ro",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ru",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sa",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sb",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sd",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "se",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "si",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sk",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sl",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sv",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "sz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "td",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tg",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "th",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tj",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tr",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tt",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "tz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ua",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ug",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "us",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uy",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "uz",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ve",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "vn",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "ye",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "yu",
+          "sourceWidth": 320,
+          "sourceHeight": 240,
+          "pixelRatio": 10,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "za",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zm",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        },
+        {
+          "flagId": "zw",
+          "sourceWidth": 32,
+          "sourceHeight": 24,
+          "pixelRatio": 1,
+          "logicalWidth": 32,
+          "logicalHeight": 24
+        }
+      ]
+    }
+  },
+  "customFlags": [
+    {
+      "flagId": "yu",
+      "sourceWidth": 320,
+      "sourceHeight": 240,
+      "pixelRatio": 10,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    }
+  ],
+  "isoFlags": [
+    {
+      "flagId": "de",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "fr",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "gb",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "us",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "de",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "fr",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "gb",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "us",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "fr",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "gb",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "us",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "de",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "fr",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "gb",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    },
+    {
+      "flagId": "us",
+      "sourceWidth": 32,
+      "sourceHeight": 24,
+      "pixelRatio": 1,
+      "logicalWidth": 32,
+      "logicalHeight": 24
+    }
+  ],
+  "oversized": [],
+  "flag404Count": 0,
+  "flag404Urls": [],
+  "svgRequestCount": 0,
+  "svgRequestUrls": [],
+  "consoleErrorCount": 2,
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pass": true
+}

@@ -1,4 +1,5 @@
 import { area, pointOnFeature, type Feature, type Polygon } from '@turf/turf';
+import { shouldUseCountryLabelAnchor } from './polity-label-identity.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 
 /** Manual label anchors [lon, lat] for polities where geometry-based placement is misleading. */
@@ -74,13 +75,17 @@ export function resolveLabelCentroid(
 	rawName: string,
 	labelAnchors: Record<string, [number, number]>
 ): { lon: number; lat: number } | undefined {
-	if (countryCode && labelAnchors[countryCode]) {
-		const [lon, lat] = labelAnchors[countryCode];
+	if (labelAnchors[rawName]) {
+		const [lon, lat] = labelAnchors[rawName];
 		return { lon, lat };
 	}
 
-	if (labelAnchors[rawName]) {
-		const [lon, lat] = labelAnchors[rawName];
+	if (
+		countryCode &&
+		labelAnchors[countryCode] &&
+		shouldUseCountryLabelAnchor(rawName, countryCode)
+	) {
+		const [lon, lat] = labelAnchors[countryCode];
 		return { lon, lat };
 	}
 

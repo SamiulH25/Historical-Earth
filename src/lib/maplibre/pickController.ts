@@ -7,10 +7,13 @@ import {
 	LAYER_BORDERS_FILL,
 	LAYER_CONFLICTS_FILL,
 	LAYER_EVENTS,
-	LAYER_ROUTES
+	LAYER_ROUTES,
+	WAR_PICK_LAYERS
 } from './layerIds';
 import { extractAnchorFromFeature } from './pickAnchor';
 import { selectionStore } from '$lib/stores/selectionStore';
+import { selectWar } from '$lib/stores/warStore';
+import { queryEntityById } from '$lib/data/store';
 
 export interface PickController {
 	destroy(): void;
@@ -18,6 +21,10 @@ export interface PickController {
 
 /** Prefer event dots only when the click is near the symbol. */
 const EVENT_PICK_RADIUS_PX = 14;
+/** Battle markers are small; modest hit target. */
+const BATTLE_PICK_RADIUS_PX = 10;
+/** Front lines need a corridor for line picking. */
+const FRONT_PICK_RADIUS_PX = 12;
 /** Thin trade routes need a small hit corridor. */
 const ROUTE_PICK_RADIUS_PX = 10;
 
@@ -57,6 +64,18 @@ function pickAtPoint(
 	map: Map,
 	point: { x: number; y: number }
 ): PickResult | null {
+	const battleHits = map.queryRenderedFeatures(pickBox(point, BATTLE_PICK_RADIUS_PX), {
+		layers: [WAR_PICK_LAYERS[0], WAR_PICK_LAYERS[1]]
+	});
+	const battlePick = firstPickable(battleHits);
+	if (battlePick) return battlePick;
+
+	const frontHits = map.queryRenderedFeatures(pickBox(point, FRONT_PICK_RADIUS_PX), {
+		layers: [WAR_PICK_LAYERS[2], WAR_PICK_LAYERS[3]]
+	});
+	const frontPick = firstPickable(frontHits);
+	if (frontPick) return frontPick;
+
 	const eventHits = map.queryRenderedFeatures(pickBox(point, EVENT_PICK_RADIUS_PX), {
 		layers: [LAYER_EVENTS]
 	});
@@ -90,6 +109,10 @@ export function attachPickController(map: Map): PickController {
 				lat: event.lngLat.lat
 			});
 			selectionStore.select(pick.id, pick.card, anchor);
+			const entity = queryEntityById(pick.id);
+			if (entity?.type === 'war') {
+				selectWar(pick.id);
+			}
 			return;
 		}
 

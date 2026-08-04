@@ -245,7 +245,7 @@ Parallel development phases are documented in [`AGENTS.md`](AGENTS.md) (globe sc
 
 | Output | Description |
 |--------|-------------|
-| `static/data/borders/<year>.json` | GeoJSON snapshots (~45 anchor years + detected changes) |
+| `static/data/borders/<YYYY-MM-DD>.json` | GeoJSON border snapshots (anchor years + detected changes; Civil War uses sub-year dates) |
 | `static/data/historical-earth.db` | SQLite: borders, entities, granularity rules |
 | `static/data/entities.json` | Cities, events, conflicts |
 | `static/data/granularity.json` | 116+ timeline step rules |

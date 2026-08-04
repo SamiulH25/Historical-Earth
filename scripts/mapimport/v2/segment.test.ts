@@ -1,0 +1,50 @@
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { PNG } from 'pngjs';
+import { decodeImageFile } from '../image.js';
+import { segmentByPalette } from './segment.js';
+import { paletteFileSchema } from './types.js';
+
+const FIXTURE = join(
+	import.meta.dirname,
+	'../fixtures/ww2-europe-1942-colored'
+);
+
+describe('segmentByPalette', () => {
+	it('labels pixels by nearest palette color', () => {
+		const palette = paletteFileSchema.parse(
+			JSON.parse(readFileSync(join(FIXTURE, 'palette.json'), 'utf8'))
+		);
+		const image = decodeImageFile(join(FIXTURE, 'map.png'));
+		const crop = { x: 0, y: 0, width: 200, height: 200 };
+		const result = segmentByPalette(image, crop, palette);
+
+		expect(result.width).toBe(200);
+		expect(result.height).toBe(200);
+		expect(result.labels.length).toBe(200 * 200);
+		expect(result.regionByLabel.size).toBe(palette.regions.length);
+
+		let labeled = 0;
+		for (let i = 0; i < result.labels.length; i++) {
+			if (result.labels[i]! > 0) labeled++;
+		}
+		expect(labeled).toBeGreaterThan(100);
+	});
+
+	it('ignores near-white pixels', () => {
+		const png = new PNG({ width: 4, height: 4 });
+		for (let i = 0; i < png.data.length; i += 4) {
+			png.data[i] = 255;
+			png.data[i + 1] = 255;
+			png.data[i + 2] = 255;
+			png.data[i + 3] = 255;
+		}
+		const image = { width: 4, height: 4, data: png.data };
+		const palette = paletteFileSchema.parse({
+			regions: [{ id: 'test', rgb: [232, 72, 56] as [number, number, number] }]
+		});
+		const result = segmentByPalette(image, { x: 0, y: 0, width: 4, height: 4 }, palette);
+		expect(result.labels.every((l) => l === 0)).toBe(true);
+	});
+});

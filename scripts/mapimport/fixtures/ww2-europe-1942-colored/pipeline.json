@@ -1,0 +1,13 @@
+{
+	"image": "map.png",
+	"crop": { "x": 0, "y": 0, "width": 2500, "height": 3400 },
+	"points": "points.json",
+	"palette": "palette.json",
+	"useContentBounds": true,
+	"geographicBounds": { "west": -25, "east": 45, "north": 71, "south": 20 },
+	"projection": "webMercator",
+	"maxGeorefResidualKm": 80,
+	"minRegionPixels": 1500,
+	"simplifyToleranceDeg": 0.025,
+	"mergeAdjacent": true
+}

@@ -4,8 +4,12 @@
  */
 import {
 	CUSTOM_FLAG_IDS,
-	flagIdForCountryCodeAndYear
+	flagIdForCountryCodeAndYear,
+	resolveFlagId,
+	type FlagResolveInput
 } from './flag-eras.js';
+
+export { CUSTOM_FLAG_IDS, resolveFlagId, type FlagResolveInput };
 
 export const FLAG_IDS = {
 	US: 'us',
@@ -21,9 +25,14 @@ export type FlagId = string;
 
 export function flagIdForCountryCode(
 	countryCode: string | undefined,
-	year?: number
+	year?: number,
+	name?: string
 ): FlagId | undefined {
-	return flagIdForCountryCodeAndYear(countryCode, year);
+	return flagIdForCountryCodeAndYear(countryCode, year, name);
+}
+
+export function flagIdForPolity(input: FlagResolveInput): FlagId | undefined {
+	return resolveFlagId(input);
 }
 
 /** flagcdn.com path segment (32×24). */
@@ -32,7 +41,7 @@ export function flagCdnUrl(flagId: string): string {
 }
 
 export function flagAssetPath(flagId: string): string {
-	return `/flags/${flagId}.svg`;
+	return `/flags/${flagId}.png`;
 }
 
 export function isCustomFlagAsset(flagId: string): boolean {
@@ -51,8 +60,14 @@ export function resolveFlagHeroUrl(flagId: string): string {
 
 export function flagHeroUrlForCountryCode(
 	countryCode: string | undefined,
-	year?: number
+	year?: number,
+	name?: string
 ): string | undefined {
-	const flagId = flagIdForCountryCode(countryCode, year);
+	const flagId = flagIdForCountryCode(countryCode, year, name);
+	return flagId ? resolveFlagHeroUrl(flagId) : undefined;
+}
+
+export function flagHeroUrlForPolity(input: FlagResolveInput): string | undefined {
+	const flagId = resolveFlagId(input);
 	return flagId ? resolveFlagHeroUrl(flagId) : undefined;
 }

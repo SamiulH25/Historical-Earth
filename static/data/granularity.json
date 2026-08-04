@@ -782,5 +782,348 @@
     "to": "1962-11-30",
     "stepDays": 1,
     "reason": "Cuban Missile Crisis"
+  },
+  {
+    "regionId": "world",
+    "from": "1648-10-24",
+    "to": "1649-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1648-10-24"
+  },
+  {
+    "regionId": "world",
+    "from": "1713-04-11",
+    "to": "1714-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1713-04-11"
+  },
+  {
+    "regionId": "world",
+    "from": "1763-02-10",
+    "to": "1775-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1763-02-10"
+  },
+  {
+    "regionId": "world",
+    "from": "1815-06-09",
+    "to": "1819-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1815-06-09"
+  },
+  {
+    "regionId": "world",
+    "from": "1861-04-12",
+    "to": "1861-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1861-04-12"
+  },
+  {
+    "regionId": "world",
+    "from": "1862-03-01",
+    "to": "1862-08-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1862-03-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1862-09-01",
+    "to": "1863-04-30",
+    "stepDays": 1,
+    "reason": "Border snapshot 1862-09-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1863-05-01",
+    "to": "1863-07-04",
+    "stepDays": 1,
+    "reason": "Border snapshot 1863-05-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1863-07-05",
+    "to": "1863-11-30",
+    "stepDays": 1,
+    "reason": "Border snapshot 1863-07-05"
+  },
+  {
+    "regionId": "world",
+    "from": "1863-12-01",
+    "to": "1863-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1863-12-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1864-02-01",
+    "to": "1864-08-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1864-02-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1864-09-01",
+    "to": "1864-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1864-09-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1865-04-03",
+    "to": "1865-04-14",
+    "stepDays": 1,
+    "reason": "Border snapshot 1865-04-03"
+  },
+  {
+    "regionId": "world",
+    "from": "1865-04-15",
+    "to": "1865-04-25",
+    "stepDays": 1,
+    "reason": "Border snapshot 1865-04-15"
+  },
+  {
+    "regionId": "world",
+    "from": "1865-04-26",
+    "to": "1865-05-25",
+    "stepDays": 1,
+    "reason": "Border snapshot 1865-04-26"
+  },
+  {
+    "regionId": "world",
+    "from": "1865-05-26",
+    "to": "1865-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1865-05-26"
+  },
+  {
+    "regionId": "world",
+    "from": "1871-01-18",
+    "to": "1871-05-09",
+    "stepDays": 1,
+    "reason": "Border snapshot 1871-01-18"
+  },
+  {
+    "regionId": "world",
+    "from": "1871-05-10",
+    "to": "1872-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1871-05-10"
+  },
+  {
+    "regionId": "world",
+    "from": "1918-11-11",
+    "to": "1919-06-27",
+    "stepDays": 1,
+    "reason": "Border snapshot 1918-11-11"
+  },
+  {
+    "regionId": "world",
+    "from": "1919-06-28",
+    "to": "1920-06-03",
+    "stepDays": 1,
+    "reason": "Border snapshot 1919-06-28"
+  },
+  {
+    "regionId": "world",
+    "from": "1920-06-04",
+    "to": "1920-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1920-06-04"
+  },
+  {
+    "regionId": "world",
+    "from": "1923-07-24",
+    "to": "1930-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1923-07-24"
+  },
+  {
+    "regionId": "world",
+    "from": "1939-09-01",
+    "to": "1940-06-21",
+    "stepDays": 1,
+    "reason": "Border snapshot 1939-09-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1940-06-22",
+    "to": "1940-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1940-06-22"
+  },
+  {
+    "regionId": "world",
+    "from": "1941-06-22",
+    "to": "1941-06-30",
+    "stepDays": 1,
+    "reason": "Border snapshot 1941-06-22"
+  },
+  {
+    "regionId": "world",
+    "from": "1941-07-01",
+    "to": "1942-05-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1941-07-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1942-06-01",
+    "to": "1943-09-07",
+    "stepDays": 1,
+    "reason": "Border snapshot 1942-06-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1943-09-08",
+    "to": "1944-07-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1943-09-08"
+  },
+  {
+    "regionId": "world",
+    "from": "1944-08-01",
+    "to": "1945-05-07",
+    "stepDays": 1,
+    "reason": "Border snapshot 1944-08-01"
+  },
+  {
+    "regionId": "world",
+    "from": "1945-05-08",
+    "to": "1945-12-31",
+    "stepDays": 1,
+    "reason": "Border snapshot 1945-05-08"
+  },
+  {
+    "regionId": "war:war-thirty-years-war",
+    "from": "1618-05-23",
+    "to": "1648-10-24",
+    "stepDays": 30,
+    "reason": "Thirty Years' War"
+  },
+  {
+    "regionId": "war:war-english-civil-war",
+    "from": "1642-08-22",
+    "to": "1651-09-03",
+    "stepDays": 14,
+    "reason": "English Civil War"
+  },
+  {
+    "regionId": "war:war-franco-dutch",
+    "from": "1672-04-06",
+    "to": "1678-09-17",
+    "stepDays": 14,
+    "reason": "Franco-Dutch War"
+  },
+  {
+    "regionId": "war:war-great-turkish",
+    "from": "1683-07-14",
+    "to": "1699-01-26",
+    "stepDays": 14,
+    "reason": "Great Turkish War"
+  },
+  {
+    "regionId": "war:war-spanish-succession",
+    "from": "1701-05-15",
+    "to": "1714-09-07",
+    "stepDays": 14,
+    "reason": "War of the Spanish Succession"
+  },
+  {
+    "regionId": "war:war-great-northern",
+    "from": "1700-02-22",
+    "to": "1721-08-30",
+    "stepDays": 14,
+    "reason": "Great Northern War"
+  },
+  {
+    "regionId": "war:war-austrian-succession",
+    "from": "1740-12-16",
+    "to": "1748-10-18",
+    "stepDays": 14,
+    "reason": "War of the Austrian Succession"
+  },
+  {
+    "regionId": "war:war-seven-years",
+    "from": "1756-05-17",
+    "to": "1763-02-15",
+    "stepDays": 14,
+    "reason": "Seven Years' War"
+  },
+  {
+    "regionId": "war:war-french-revolutionary",
+    "from": "1792-04-20",
+    "to": "1802-03-25",
+    "stepDays": 14,
+    "reason": "French Revolutionary Wars"
+  },
+  {
+    "regionId": "war:war-napoleonic",
+    "from": "1803-05-18",
+    "to": "1815-11-20",
+    "stepDays": 14,
+    "reason": "Napoleonic Wars"
+  },
+  {
+    "regionId": "war:war-greek-independence",
+    "from": "1821-03-25",
+    "to": "1829-09-12",
+    "stepDays": 14,
+    "reason": "Greek War of Independence"
+  },
+  {
+    "regionId": "war:war-italian-unification",
+    "from": "1848-03-22",
+    "to": "1871-02-12",
+    "stepDays": 14,
+    "reason": "Wars of Italian Unification"
+  },
+  {
+    "regionId": "war:war-crimean",
+    "from": "1853-10-05",
+    "to": "1856-03-30",
+    "stepDays": 7,
+    "reason": "Crimean War"
+  },
+  {
+    "regionId": "war:war-austro-prussian",
+    "from": "1866-06-14",
+    "to": "1866-08-23",
+    "stepDays": 7,
+    "reason": "Austro-Prussian War"
+  },
+  {
+    "regionId": "war:war-franco-prussian",
+    "from": "1870-07-19",
+    "to": "1871-05-28",
+    "stepDays": 7,
+    "reason": "Franco-Prussian War"
+  },
+  {
+    "regionId": "war:war-balkan",
+    "from": "1912-10-08",
+    "to": "1913-08-10",
+    "stepDays": 7,
+    "reason": "Balkan Wars"
+  },
+  {
+    "regionId": "war:war-us-civil-war",
+    "from": "1861-04-12",
+    "to": "1865-05-26",
+    "stepDays": 7,
+    "reason": "American Civil War"
+  },
+  {
+    "regionId": "war:war-ww1",
+    "from": "1914-07-28",
+    "to": "1918-11-11",
+    "stepDays": 7,
+    "reason": "World War I"
+  },
+  {
+    "regionId": "war:war-ww2",
+    "from": "1939-09-01",
+    "to": "1945-09-02",
+    "stepDays": 7,
+    "reason": "World War II"
   }
 ]

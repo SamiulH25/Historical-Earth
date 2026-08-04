@@ -1,0 +1,5156 @@
+{
+  "label": "before",
+  "timestamp": "2026-08-01T21:06:16.818Z",
+  "spans": {
+    "1600-2026": {
+      "dragDurationMs": 83746,
+      "totalSteps": 80,
+      "visibleUpdatesDuringDrag": 25,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785618377745,
+          "readAt": 1785618378890,
+          "lagMs": 1145,
+          "position": 0.012427484003012978,
+          "displayDate": "July 21, 1600",
+          "featureCount": 610,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "United States",
+            "Tonga",
+            "Samoa",
+            "New Zealand",
+            "Niue",
+            "Kiribati",
+            "Fr. Polynesia",
+            "Fiji"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 1,
+          "moveAt": 1785618378890,
+          "readAt": 1785618379485,
+          "lagMs": 595,
+          "position": 0.024851758905103955,
+          "displayDate": "December 21, 1605",
+          "featureCount": 106,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea",
+            "Sardinia",
+            "Naples"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 2,
+          "moveAt": 1785618379485,
+          "readAt": 1785618380015,
+          "lagMs": 530,
+          "position": 0.03727603380719493,
+          "displayDate": "May 23, 1611",
+          "featureCount": 106,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea",
+            "Sardinia",
+            "Naples"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 3,
+          "moveAt": 1785618380015,
+          "readAt": 1785618380416,
+          "lagMs": 401,
+          "position": 0.049700308709285906,
+          "displayDate": "October 21, 1616",
+          "featureCount": 106,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea",
+            "Sardinia",
+            "Naples"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 4,
+          "moveAt": 1785618380416,
+          "readAt": 1785618380837,
+          "lagMs": 421,
+          "position": 0.062124583611376884,
+          "displayDate": "March 23, 1622",
+          "featureCount": 106,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea",
+            "Sardinia",
+            "Naples"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 5,
+          "moveAt": 1785618381617,
+          "readAt": 1785618382057,
+          "lagMs": 440,
+          "position": 0.07454885851346786,
+          "displayDate": "August 23, 1627",
+          "featureCount": 112,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "New France",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea",
+            "Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 6,
+          "moveAt": 1785618382057,
+          "readAt": 1785618382406,
+          "lagMs": 349,
+          "position": 0.08697313341555883,
+          "displayDate": "January 22, 1633",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 7,
+          "moveAt": 1785618382406,
+          "readAt": 1785618382923,
+          "lagMs": 517,
+          "position": 0.09939740831764982,
+          "displayDate": "June 23, 1638",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 8,
+          "moveAt": 1785618382923,
+          "readAt": 1785618383334,
+          "lagMs": 411,
+          "position": 0.1118216832197408,
+          "displayDate": "December 9, 1643",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 9,
+          "moveAt": 1785618383334,
+          "readAt": 1785618383787,
+          "lagMs": 453,
+          "position": 0.12424595812183177,
+          "displayDate": "May 9, 1649",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 10,
+          "moveAt": 1785618384755,
+          "readAt": 1785618385175,
+          "lagMs": 420,
+          "position": 0.13667023302392275,
+          "displayDate": "October 9, 1654",
+          "featureCount": 150,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 11,
+          "moveAt": 1785618385175,
+          "readAt": 1785618385739,
+          "lagMs": 564,
+          "position": 0.14909450792601373,
+          "displayDate": "March 10, 1660",
+          "featureCount": 150,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 12,
+          "moveAt": 1785618385739,
+          "readAt": 1785618386197,
+          "lagMs": 458,
+          "position": 0.1615187828281047,
+          "displayDate": "August 10, 1665",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 13,
+          "moveAt": 1785618386197,
+          "readAt": 1785618386665,
+          "lagMs": 468,
+          "position": 0.17394305773019567,
+          "displayDate": "January 9, 1671",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 14,
+          "moveAt": 1785618386665,
+          "readAt": 1785618387158,
+          "lagMs": 493,
+          "position": 0.18636733263228666,
+          "displayDate": "June 10, 1676",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 15,
+          "moveAt": 1785618388248,
+          "readAt": 1785618388845,
+          "lagMs": 597,
+          "position": 0.19879160753437763,
+          "displayDate": "November 10, 1681",
+          "featureCount": 148,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 16,
+          "moveAt": 1785618388845,
+          "readAt": 1785618389318,
+          "lagMs": 473,
+          "position": 0.2112158824364686,
+          "displayDate": "April 12, 1687",
+          "featureCount": 145,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 17,
+          "moveAt": 1785618389318,
+          "readAt": 1785618389992,
+          "lagMs": 674,
+          "position": 0.2236401573385596,
+          "displayDate": "September 10, 1692",
+          "featureCount": 145,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 18,
+          "moveAt": 1785618389992,
+          "readAt": 1785618390602,
+          "lagMs": 610,
+          "position": 0.23606443224065055,
+          "displayDate": "February 10, 1698",
+          "featureCount": 145,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 19,
+          "moveAt": 1785618390602,
+          "readAt": 1785618391080,
+          "lagMs": 478,
+          "position": 0.24848870714274154,
+          "displayDate": "July 14, 1703",
+          "featureCount": 145,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 20,
+          "moveAt": 1785618392158,
+          "readAt": 1785618392731,
+          "lagMs": 573,
+          "position": 0.26091298204483254,
+          "displayDate": "December 13, 1708",
+          "featureCount": 143,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 21,
+          "moveAt": 1785618392731,
+          "readAt": 1785618393354,
+          "lagMs": 623,
+          "position": 0.2733372569469235,
+          "displayDate": "May 30, 1714",
+          "featureCount": 143,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Brunei"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 22,
+          "moveAt": 1785618393354,
+          "readAt": 1785618393924,
+          "lagMs": 570,
+          "position": 0.2857615318490144,
+          "displayDate": "October 30, 1719",
+          "featureCount": 154,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Regency of Algiers",
+            "Beylik of Tunis",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 23,
+          "moveAt": 1785618393924,
+          "readAt": 1785618394556,
+          "lagMs": 632,
+          "position": 0.29818580675110545,
+          "displayDate": "March 30, 1725",
+          "featureCount": 209,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 24,
+          "moveAt": 1785618394556,
+          "readAt": 1785618395030,
+          "lagMs": 474,
+          "position": 0.3106100816531964,
+          "displayDate": "August 30, 1730",
+          "featureCount": 209,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 25,
+          "moveAt": 1785618396097,
+          "readAt": 1785618396678,
+          "lagMs": 581,
+          "position": 0.3230343565552874,
+          "displayDate": "January 30, 1736",
+          "featureCount": 209,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 26,
+          "moveAt": 1785618396678,
+          "readAt": 1785618397385,
+          "lagMs": 707,
+          "position": 0.3354586314573784,
+          "displayDate": "July 1, 1741",
+          "featureCount": 209,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 27,
+          "moveAt": 1785618397385,
+          "readAt": 1785618398041,
+          "lagMs": 656,
+          "position": 0.34788290635946933,
+          "displayDate": "November 30, 1746",
+          "featureCount": 210,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 28,
+          "moveAt": 1785618398041,
+          "readAt": 1785618398668,
+          "lagMs": 627,
+          "position": 0.3603071812615603,
+          "displayDate": "May 1, 1752",
+          "featureCount": 206,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya",
+            "Dutch Republic"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 29,
+          "moveAt": 1785618398668,
+          "readAt": 1785618399244,
+          "lagMs": 576,
+          "position": 0.37273145616365133,
+          "displayDate": "October 1, 1757",
+          "featureCount": 210,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaya"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 30,
+          "moveAt": 1785618400460,
+          "readAt": 1785618400836,
+          "lagMs": 376,
+          "position": 0.3851557310657423,
+          "displayDate": "March 2, 1763",
+          "featureCount": 221,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Kuwait",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 31,
+          "moveAt": 1785618400836,
+          "readAt": 1785618401315,
+          "lagMs": 479,
+          "position": 0.39758000596783327,
+          "displayDate": "August 1, 1768",
+          "featureCount": 221,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 32,
+          "moveAt": 1785618401315,
+          "readAt": 1785618402035,
+          "lagMs": 720,
+          "position": 0.41000428086992424,
+          "displayDate": "January 1, 1774",
+          "featureCount": 221,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 33,
+          "moveAt": 1785618402035,
+          "readAt": 1785618402592,
+          "lagMs": 557,
+          "position": 0.4224285557720152,
+          "displayDate": "June 3, 1779",
+          "featureCount": 221,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 34,
+          "moveAt": 1785618402592,
+          "readAt": 1785618403157,
+          "lagMs": 565,
+          "position": 0.4348528306741062,
+          "displayDate": "November 17, 1784",
+          "featureCount": 219,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 35,
+          "moveAt": 1785618404311,
+          "readAt": 1785618404535,
+          "lagMs": 224,
+          "position": 0.4472771055761972,
+          "displayDate": "April 19, 1790",
+          "featureCount": 219,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 36,
+          "moveAt": 1785618404535,
+          "readAt": 1785618405016,
+          "lagMs": 481,
+          "position": 0.4597013804782882,
+          "displayDate": "September 18, 1795",
+          "featureCount": 219,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 37,
+          "moveAt": 1785618405016,
+          "readAt": 1785618405551,
+          "lagMs": 535,
+          "position": 0.4721256553803791,
+          "displayDate": "February 18, 1801",
+          "featureCount": 219,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 38,
+          "moveAt": 1785618405551,
+          "readAt": 1785618406144,
+          "lagMs": 593,
+          "position": 0.4845499302824701,
+          "displayDate": "July 21, 1806",
+          "featureCount": 214,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Spain",
+            "Portugal",
+            "Siam"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 39,
+          "moveAt": 1785618406144,
+          "readAt": 1785618406684,
+          "lagMs": 540,
+          "position": 0.4969742051845611,
+          "displayDate": "December 21, 1811",
+          "featureCount": 1078,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Tuʻi Tonga Empire",
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana",
+            "Sultanate of Sambas"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 40,
+          "moveAt": 1785618408052,
+          "readAt": 1785618408687,
+          "lagMs": 635,
+          "position": 0.509398480086652,
+          "displayDate": "May 21, 1817",
+          "featureCount": 648,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 41,
+          "moveAt": 1785618408687,
+          "readAt": 1785618409401,
+          "lagMs": 714,
+          "position": 0.5218227549887431,
+          "displayDate": "October 21, 1822",
+          "featureCount": 648,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 42,
+          "moveAt": 1785618409401,
+          "readAt": 1785618410153,
+          "lagMs": 752,
+          "position": 0.534247029890834,
+          "displayDate": "March 22, 1828",
+          "featureCount": 650,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 43,
+          "moveAt": 1785618410153,
+          "readAt": 1785618410941,
+          "lagMs": 788,
+          "position": 0.546671304792925,
+          "displayDate": "August 22, 1833",
+          "featureCount": 650,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 44,
+          "moveAt": 1785618410941,
+          "readAt": 1785618411840,
+          "lagMs": 899,
+          "position": 0.559095579695016,
+          "displayDate": "January 21, 1839",
+          "featureCount": 650,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Bahrain",
+            "Empire of Brazil",
+            "Sultanate of Banjar"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 45,
+          "moveAt": 1785618413233,
+          "readAt": 1785618413895,
+          "lagMs": 662,
+          "position": 0.5715198545971069,
+          "displayDate": "June 22, 1844",
+          "featureCount": 666,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil",
+            "Sultanate of Banjar",
+            "Sultanate of Bima"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 46,
+          "moveAt": 1785618413895,
+          "readAt": 1785618414635,
+          "lagMs": 740,
+          "position": 0.5839441294991979,
+          "displayDate": "November 22, 1849",
+          "featureCount": 666,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil",
+            "Sultanate of Banjar",
+            "Sultanate of Bima"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 47,
+          "moveAt": 1785618414635,
+          "readAt": 1785618415365,
+          "lagMs": 730,
+          "position": 0.5963684044012889,
+          "displayDate": "May 9, 1855",
+          "featureCount": 690,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil",
+            "Bahrain",
+            "Sultanate of Banjar"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 48,
+          "moveAt": 1785618415365,
+          "readAt": 1785618416205,
+          "lagMs": 840,
+          "position": 0.6087926793033799,
+          "displayDate": "October 8, 1860",
+          "featureCount": 690,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil",
+            "Bahrain",
+            "Sultanate of Banjar"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 49,
+          "moveAt": 1785618416205,
+          "readAt": 1785618417024,
+          "lagMs": 819,
+          "position": 0.6212169542054709,
+          "displayDate": "March 10, 1866",
+          "featureCount": 622,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States",
+            "Sultanate of Banjar",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Kingdom of Lunda",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 50,
+          "moveAt": 1785618418560,
+          "readAt": 1785618419235,
+          "lagMs": 675,
+          "position": 0.6336412291075618,
+          "displayDate": "August 9, 1871",
+          "featureCount": 608,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 51,
+          "moveAt": 1785618419235,
+          "readAt": 1785618419953,
+          "lagMs": 718,
+          "position": 0.6460655040096528,
+          "displayDate": "January 8, 1877",
+          "featureCount": 608,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 52,
+          "moveAt": 1785618419953,
+          "readAt": 1785618420663,
+          "lagMs": 710,
+          "position": 0.6584897789117438,
+          "displayDate": "June 10, 1882",
+          "featureCount": 598,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Burma",
+            "Dutch East Indies",
+            "Beylik of Tunis",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 53,
+          "moveAt": 1785618420663,
+          "readAt": 1785618421380,
+          "lagMs": 717,
+          "position": 0.6709140538138348,
+          "displayDate": "November 10, 1887",
+          "featureCount": 598,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Burma",
+            "Dutch East Indies",
+            "Beylik of Tunis",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 54,
+          "moveAt": 1785618421380,
+          "readAt": 1785618422177,
+          "lagMs": 797,
+          "position": 0.6833383287159257,
+          "displayDate": "April 10, 1893",
+          "featureCount": 570,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Burma",
+            "Beylik of Tunis",
+            "Dutch East Indies",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 55,
+          "moveAt": 1785618423669,
+          "readAt": 1785618424281,
+          "lagMs": 612,
+          "position": 0.6957626036180167,
+          "displayDate": "September 10, 1898",
+          "featureCount": 346,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta",
+            "Greece"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 56,
+          "moveAt": 1785618424281,
+          "readAt": 1785618425170,
+          "lagMs": 889,
+          "position": 0.7081868785201078,
+          "displayDate": "February 11, 1904",
+          "featureCount": 346,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta",
+            "Greece"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 57,
+          "moveAt": 1785618425170,
+          "readAt": 1785618425937,
+          "lagMs": 767,
+          "position": 0.7206111534221986,
+          "displayDate": "July 13, 1909",
+          "featureCount": 368,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "Brazil",
+            "French West Africa",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 58,
+          "moveAt": 1785618425937,
+          "readAt": 1785618426743,
+          "lagMs": 806,
+          "position": 0.7330354283242897,
+          "displayDate": "December 28, 1914",
+          "featureCount": 386,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 59,
+          "moveAt": 1785618426743,
+          "readAt": 1785618427617,
+          "lagMs": 874,
+          "position": 0.7454597032263807,
+          "displayDate": "May 29, 1920",
+          "featureCount": 386,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 60,
+          "moveAt": 1785618429116,
+          "readAt": 1785618430007,
+          "lagMs": 891,
+          "position": 0.7578839781284715,
+          "displayDate": "October 28, 1925",
+          "featureCount": 438,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 61,
+          "moveAt": 1785618430007,
+          "readAt": 1785618431549,
+          "lagMs": 1542,
+          "position": 0.7703082530305626,
+          "displayDate": "March 30, 1931",
+          "featureCount": 438,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 62,
+          "moveAt": 1785618431549,
+          "readAt": 1785618432450,
+          "lagMs": 901,
+          "position": 0.7827325279326536,
+          "displayDate": "August 29, 1936",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 63,
+          "moveAt": 1785618432450,
+          "readAt": 1785618433278,
+          "lagMs": 828,
+          "position": 0.7951568028347445,
+          "displayDate": "January 29, 1942",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 64,
+          "moveAt": 1785618433278,
+          "readAt": 1785618434200,
+          "lagMs": 922,
+          "position": 0.8075810777368355,
+          "displayDate": "June 30, 1947",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 65,
+          "moveAt": 1785618435740,
+          "readAt": 1785618436377,
+          "lagMs": 637,
+          "position": 0.8200053526389265,
+          "displayDate": "November 29, 1952",
+          "featureCount": 467,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 66,
+          "moveAt": 1785618436377,
+          "readAt": 1785618437394,
+          "lagMs": 1017,
+          "position": 0.8324296275410175,
+          "displayDate": "May 1, 1958",
+          "featureCount": 467,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 67,
+          "moveAt": 1785618437394,
+          "readAt": 1785618438636,
+          "lagMs": 1242,
+          "position": 0.8448539024431084,
+          "displayDate": "September 30, 1963",
+          "featureCount": 477,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 68,
+          "moveAt": 1785618438636,
+          "readAt": 1785618440272,
+          "lagMs": 1636,
+          "position": 0.8572781773451995,
+          "displayDate": "March 1, 1969",
+          "featureCount": 465,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 69,
+          "moveAt": 1785618440272,
+          "readAt": 1785618441321,
+          "lagMs": 1049,
+          "position": 0.8697024522472904,
+          "displayDate": "August 1, 1974",
+          "featureCount": 471,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 70,
+          "moveAt": 1785618443231,
+          "readAt": 1785618444007,
+          "lagMs": 776,
+          "position": 0.8821267271493813,
+          "displayDate": "January 1, 1980",
+          "featureCount": 483,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 71,
+          "moveAt": 1785618444007,
+          "readAt": 1785618445899,
+          "lagMs": 1892,
+          "position": 0.8945510020514724,
+          "displayDate": "June 17, 1985",
+          "featureCount": 483,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 72,
+          "moveAt": 1785618445899,
+          "readAt": 1785618446831,
+          "lagMs": 932,
+          "position": 0.9069752769535633,
+          "displayDate": "November 17, 1990",
+          "featureCount": 477,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 73,
+          "moveAt": 1785618446831,
+          "readAt": 1785618448262,
+          "lagMs": 1431,
+          "position": 0.9193995518556544,
+          "displayDate": "April 17, 1996",
+          "featureCount": 477,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 74,
+          "moveAt": 1785618448262,
+          "readAt": 1785618449698,
+          "lagMs": 1436,
+          "position": 0.9318238267577453,
+          "displayDate": "September 17, 2001",
+          "featureCount": 477,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 75,
+          "moveAt": 1785618451413,
+          "readAt": 1785618452145,
+          "lagMs": 732,
+          "position": 0.9442481016598362,
+          "displayDate": "February 17, 2007",
+          "featureCount": 519,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 76,
+          "moveAt": 1785618452145,
+          "readAt": 1785618453767,
+          "lagMs": 1622,
+          "position": 0.9566723765619273,
+          "displayDate": "July 19, 2012",
+          "featureCount": 519,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 77,
+          "moveAt": 1785618453767,
+          "readAt": 1785618455188,
+          "lagMs": 1421,
+          "position": 0.9690966514640182,
+          "displayDate": "December 18, 2017",
+          "featureCount": 523,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 78,
+          "moveAt": 1785618455188,
+          "readAt": 1785618456419,
+          "lagMs": 1231,
+          "position": 0.9815209263661092,
+          "displayDate": "May 20, 2023",
+          "featureCount": 529,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 79,
+          "moveAt": 1785618456419,
+          "readAt": 1785618457763,
+          "lagMs": 1344,
+          "position": 0.9939452012682002,
+          "displayDate": "August 1, 2026",
+          "featureCount": 529,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        }
+      ],
+      "beforeRelease": {
+        "displayDate": "August 1, 2026",
+        "featureCount": 610,
+        "sampleNames": [
+          "United States",
+          "Tonga",
+          "Samoa",
+          "New Zealand",
+          "Niue",
+          "Kiribati",
+          "Fr. Polynesia",
+          "Fiji"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease50": {
+        "at": 1785618460466,
+        "displayDate": "August 1, 2026",
+        "featureCount": 610,
+        "sampleNames": [
+          "United States",
+          "Tonga",
+          "Samoa",
+          "New Zealand",
+          "Niue",
+          "Kiribati",
+          "Fr. Polynesia",
+          "Fiji"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease250": {
+        "at": 1785618460666,
+        "displayDate": "August 1, 2026",
+        "featureCount": 610,
+        "sampleNames": [
+          "United States",
+          "Tonga",
+          "Samoa",
+          "New Zealand",
+          "Niue",
+          "Kiribati",
+          "Fr. Polynesia",
+          "Fiji"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "releaseLatencyMs": 82721,
+      "screenshots": [
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-05.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-10.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-15.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-20.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-25.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-30.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-35.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-40.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-45.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-50.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-55.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-60.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-65.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-70.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-75.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1600-2026-step-80.png"
+      ],
+      "lagStats": {
+        "p50": 674,
+        "p95": 1542,
+        "max": 1892,
+        "count": 80
+      },
+      "perfStats": null
+    },
+    "1860-1865": {
+      "dragDurationMs": 25066,
+      "totalSteps": 20,
+      "visibleUpdatesDuringDrag": 2,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785618461507,
+          "readAt": 1785618461884,
+          "lagMs": 377,
+          "position": 0.6100812135510858,
+          "displayDate": "April 28, 1861",
+          "featureCount": 610,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "United States",
+            "Tonga",
+            "Samoa",
+            "New Zealand",
+            "Niue",
+            "Kiribati",
+            "Fr. Polynesia",
+            "Fiji"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 1,
+          "moveAt": 1785618461884,
+          "readAt": 1785618463251,
+          "lagMs": 1367,
+          "position": 0.6106675162895352,
+          "displayDate": "July 31, 1861",
+          "featureCount": 610,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "United States",
+            "Tonga",
+            "Samoa",
+            "New Zealand",
+            "Niue",
+            "Kiribati",
+            "Fr. Polynesia",
+            "Fiji"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 2,
+          "moveAt": 1785618463251,
+          "readAt": 1785618464306,
+          "lagMs": 1055,
+          "position": 0.6112538190279846,
+          "displayDate": "November 1, 1861",
+          "featureCount": 626,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 3,
+          "moveAt": 1785618464306,
+          "readAt": 1785618465479,
+          "lagMs": 1173,
+          "position": 0.6118401217664339,
+          "displayDate": "February 3, 1862",
+          "featureCount": 626,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 4,
+          "moveAt": 1785618465479,
+          "readAt": 1785618466671,
+          "lagMs": 1192,
+          "position": 0.6124264245048832,
+          "displayDate": "May 7, 1862",
+          "featureCount": 626,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 5,
+          "moveAt": 1785618468491,
+          "readAt": 1785618469204,
+          "lagMs": 713,
+          "position": 0.6130127272433326,
+          "displayDate": "August 9, 1862",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 6,
+          "moveAt": 1785618469204,
+          "readAt": 1785618470114,
+          "lagMs": 910,
+          "position": 0.613599029981782,
+          "displayDate": "November 10, 1862",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 7,
+          "moveAt": 1785618470114,
+          "readAt": 1785618471199,
+          "lagMs": 1085,
+          "position": 0.6141853327202312,
+          "displayDate": "February 12, 1863",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 8,
+          "moveAt": 1785618471199,
+          "readAt": 1785618471998,
+          "lagMs": 799,
+          "position": 0.6147716354586805,
+          "displayDate": "May 16, 1863",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 9,
+          "moveAt": 1785618471998,
+          "readAt": 1785618472779,
+          "lagMs": 781,
+          "position": 0.6153579381971299,
+          "displayDate": "August 18, 1863",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 10,
+          "moveAt": 1785618474613,
+          "readAt": 1785618475353,
+          "lagMs": 740,
+          "position": 0.6159442409355793,
+          "displayDate": "November 19, 1863",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 11,
+          "moveAt": 1785618475353,
+          "readAt": 1785618476258,
+          "lagMs": 905,
+          "position": 0.6165305436740286,
+          "displayDate": "February 21, 1864",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 12,
+          "moveAt": 1785618476258,
+          "readAt": 1785618477315,
+          "lagMs": 1057,
+          "position": 0.6171168464124779,
+          "displayDate": "May 24, 1864",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 13,
+          "moveAt": 1785618477315,
+          "readAt": 1785618478101,
+          "lagMs": 786,
+          "position": 0.6177031491509273,
+          "displayDate": "August 26, 1864",
+          "featureCount": 622,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 14,
+          "moveAt": 1785618478101,
+          "readAt": 1785618479015,
+          "lagMs": 914,
+          "position": 0.6182894518893767,
+          "displayDate": "November 27, 1864",
+          "featureCount": 622,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 15,
+          "moveAt": 1785618480484,
+          "readAt": 1785618481141,
+          "lagMs": 657,
+          "position": 0.618875754627826,
+          "displayDate": "March 1, 1865",
+          "featureCount": 622,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 16,
+          "moveAt": 1785618481141,
+          "readAt": 1785618482117,
+          "lagMs": 976,
+          "position": 0.6194620573662752,
+          "displayDate": "June 2, 1865",
+          "featureCount": 622,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 17,
+          "moveAt": 1785618482117,
+          "readAt": 1785618482936,
+          "lagMs": 819,
+          "position": 0.6200483601047246,
+          "displayDate": "September 4, 1865",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 18,
+          "moveAt": 1785618482936,
+          "readAt": 1785618483839,
+          "lagMs": 903,
+          "position": 0.620634662843174,
+          "displayDate": "December 6, 1865",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 19,
+          "moveAt": 1785618483839,
+          "readAt": 1785618484661,
+          "lagMs": 822,
+          "position": 0.6212209655816233,
+          "displayDate": "March 10, 1866",
+          "featureCount": 620,
+          "hasCSA": true,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Sultanate of Selangor"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        }
+      ],
+      "beforeRelease": {
+        "displayDate": "March 10, 1866",
+        "featureCount": 608,
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies",
+          "Wadai Empire",
+          "Sultanate of Terengganu"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease50": {
+        "at": 1785618486010,
+        "displayDate": "March 10, 1866",
+        "featureCount": 608,
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies",
+          "Wadai Empire",
+          "Sultanate of Terengganu"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease250": {
+        "at": 1785618486210,
+        "displayDate": "March 10, 1866",
+        "featureCount": 608,
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies",
+          "Wadai Empire",
+          "Sultanate of Terengganu"
+        ],
+        "hasCSA": false,
+        "hasUSSR": false,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "releaseLatencyMs": 24503,
+      "screenshots": [
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1860-1865-step-05.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1860-1865-step-10.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1860-1865-step-15.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1860-1865-step-20.png"
+      ],
+      "lagStats": {
+        "p50": 905,
+        "p95": 1367,
+        "max": 1367,
+        "count": 20
+      },
+      "perfStats": null
+    },
+    "1910-1925": {
+      "dragDurationMs": 28587,
+      "totalSteps": 20,
+      "visibleUpdatesDuringDrag": 1,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785618486590,
+          "readAt": 1785618486883,
+          "lagMs": 293,
+          "position": 0.728462379282917,
+          "displayDate": "December 26, 1912",
+          "featureCount": 608,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 1,
+          "moveAt": 1785618486883,
+          "readAt": 1785618487734,
+          "lagMs": 851,
+          "position": 0.7302206456780806,
+          "displayDate": "October 2, 1913",
+          "featureCount": 608,
+          "hasCSA": false,
+          "hasUSSR": false,
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies",
+            "Wadai Empire",
+            "Sultanate of Terengganu"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 2,
+          "moveAt": 1785618487734,
+          "readAt": 1785618488459,
+          "lagMs": 725,
+          "position": 0.7319789120732443,
+          "displayDate": "July 9, 1914",
+          "featureCount": 402,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 3,
+          "moveAt": 1785618488459,
+          "readAt": 1785618489154,
+          "lagMs": 695,
+          "position": 0.7337371784684079,
+          "displayDate": "April 16, 1915",
+          "featureCount": 410,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 4,
+          "moveAt": 1785618489154,
+          "readAt": 1785618489929,
+          "lagMs": 775,
+          "position": 0.7354954448635715,
+          "displayDate": "January 21, 1916",
+          "featureCount": 410,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 5,
+          "moveAt": 1785618491499,
+          "readAt": 1785618492203,
+          "lagMs": 704,
+          "position": 0.7372537112587352,
+          "displayDate": "October 28, 1916",
+          "featureCount": 418,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 6,
+          "moveAt": 1785618492203,
+          "readAt": 1785618492705,
+          "lagMs": 502,
+          "position": 0.7390119776538988,
+          "displayDate": "August 4, 1917",
+          "featureCount": 418,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 7,
+          "moveAt": 1785618492705,
+          "readAt": 1785618493430,
+          "lagMs": 725,
+          "position": 0.7407702440490624,
+          "displayDate": "May 12, 1918",
+          "featureCount": 420,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 8,
+          "moveAt": 1785618493430,
+          "readAt": 1785618494150,
+          "lagMs": 720,
+          "position": 0.7425285104442261,
+          "displayDate": "February 16, 1919",
+          "featureCount": 420,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 9,
+          "moveAt": 1785618494150,
+          "readAt": 1785618494907,
+          "lagMs": 757,
+          "position": 0.7442867768393897,
+          "displayDate": "November 24, 1919",
+          "featureCount": 422,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 10,
+          "moveAt": 1785618496492,
+          "readAt": 1785618497285,
+          "lagMs": 793,
+          "position": 0.7460450432345533,
+          "displayDate": "August 30, 1920",
+          "featureCount": 436,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 11,
+          "moveAt": 1785618497285,
+          "readAt": 1785618498910,
+          "lagMs": 1625,
+          "position": 0.747803309629717,
+          "displayDate": "June 7, 1921",
+          "featureCount": 438,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 12,
+          "moveAt": 1785618498910,
+          "readAt": 1785618500891,
+          "lagMs": 1981,
+          "position": 0.7495615760248806,
+          "displayDate": "February 26, 1922",
+          "featureCount": 438,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 13,
+          "moveAt": 1785618500891,
+          "readAt": 1785618502342,
+          "lagMs": 1451,
+          "position": 0.7513198424200442,
+          "displayDate": "December 4, 1922",
+          "featureCount": 460,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 14,
+          "moveAt": 1785618502342,
+          "readAt": 1785618503180,
+          "lagMs": 838,
+          "position": 0.7530781088152079,
+          "displayDate": "September 10, 1923",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 15,
+          "moveAt": 1785618505420,
+          "readAt": 1785618506975,
+          "lagMs": 1555,
+          "position": 0.7548363752103715,
+          "displayDate": "June 17, 1924",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 16,
+          "moveAt": 1785618506975,
+          "readAt": 1785618508310,
+          "lagMs": 1335,
+          "position": 0.7565946416055351,
+          "displayDate": "April 9, 1925",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 17,
+          "moveAt": 1785618508310,
+          "readAt": 1785618509736,
+          "lagMs": 1426,
+          "position": 0.7583529080006988,
+          "displayDate": "December 30, 1925",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 18,
+          "moveAt": 1785618509736,
+          "readAt": 1785618510879,
+          "lagMs": 1143,
+          "position": 0.7601111743958624,
+          "displayDate": "October 6, 1926",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        },
+        {
+          "step": 19,
+          "moveAt": 1785618510879,
+          "readAt": 1785618512287,
+          "lagMs": 1408,
+          "position": 0.761869440791026,
+          "displayDate": "July 14, 1927",
+          "featureCount": 463,
+          "hasCSA": false,
+          "hasUSSR": true,
+          "sampleNames": [
+            "New Zealand",
+            "Fiji",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Malta"
+          ],
+          "prevLayerOpacity": [
+            "*",
+            [
+              "case",
+              [
+                "boolean",
+                [
+                  "feature-state",
+                  "hover"
+                ],
+                false
+              ],
+              0.65,
+              0.5
+            ],
+            0
+          ],
+          "perfSnapshot": null
+        }
+      ],
+      "beforeRelease": {
+        "displayDate": "July 14, 1927",
+        "featureCount": 463,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal",
+          "Italy/Sardinia",
+          "Malta"
+        ],
+        "hasCSA": false,
+        "hasUSSR": true,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease50": {
+        "at": 1785618514289,
+        "displayDate": "July 14, 1927",
+        "featureCount": 463,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal",
+          "Italy/Sardinia",
+          "Malta"
+        ],
+        "hasCSA": false,
+        "hasUSSR": true,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "afterRelease250": {
+        "at": 1785618514489,
+        "displayDate": "July 14, 1927",
+        "featureCount": 463,
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal",
+          "Italy/Sardinia",
+          "Malta"
+        ],
+        "hasCSA": false,
+        "hasUSSR": true,
+        "prevLayerOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "perfSnapshot": null,
+        "perfEvents": []
+      },
+      "releaseLatencyMs": 27699,
+      "screenshots": [
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1910-1925-step-05.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1910-1925-step-10.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1910-1925-step-15.png",
+        "/home/bob2142/Dev/Projects/Historical Earth/.verification/timeline-performance/before-1910-1925-step-20.png"
+      ],
+      "lagStats": {
+        "p50": 838,
+        "p95": 1981,
+        "max": 1981,
+        "count": 20
+      },
+      "perfStats": null
+    }
+  },
+  "cacheRevisit": {
+    "coldMs": 343,
+    "warmMs": 1048,
+    "coldVisit": {
+      "displayDate": "January 3, 1862",
+      "featureCount": 463,
+      "sampleNames": [
+        "New Zealand",
+        "Fiji",
+        "French Polynesia",
+        "Brazil",
+        "Spain",
+        "Portugal",
+        "Italy/Sardinia",
+        "Malta"
+      ],
+      "hasCSA": false,
+      "hasUSSR": true,
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ],
+      "perfSnapshot": null,
+      "perfEvents": []
+    },
+    "warmVisit": {
+      "displayDate": "January 3, 1862",
+      "featureCount": 595,
+      "sampleNames": [
+        "Fiji",
+        "United States (Union)",
+        "Sultanate of Bima",
+        "Wadai Empire",
+        "Sultanate of Terengganu",
+        "Kelantan",
+        "Negeri Sembilan",
+        "Sultanate of Selangor"
+      ],
+      "hasCSA": true,
+      "hasUSSR": true,
+      "prevLayerOpacity": [
+        "*",
+        [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        0
+      ],
+      "perfSnapshot": null,
+      "perfEvents": []
+    }
+  }
+}

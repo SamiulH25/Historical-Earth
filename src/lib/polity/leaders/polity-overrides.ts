@@ -32,5 +32,8 @@ export const POLITY_LEADER_TERMS: Record<string, LeaderTerm[]> = {
 	],
 	'Ayutthaya Kingdom': [
 		{ leaderName: 'Naresuan', leaderTitle: 'King', fromYear: 1590, toYear: 1605 }
+	],
+	'French Consulate': [
+		{ leaderName: 'Napoleon Bonaparte', leaderTitle: 'First Consul', fromYear: 1799, toYear: 1804 }
 	]
 };

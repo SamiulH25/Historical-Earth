@@ -1,0 +1,65 @@
+{
+  "regions": [
+    {
+      "id": "axis-occupied",
+      "label": "German occupation",
+      "targetColor": "#6484c8",
+      "tolerance": 35,
+      "side": "axis"
+    },
+    {
+      "id": "axis-occupied-dark",
+      "label": "Darker occupation zones",
+      "targetColor": "#4068b8",
+      "tolerance": 30,
+      "side": "axis"
+    },
+    {
+      "id": "axis-allies",
+      "label": "Axis allies and puppets",
+      "targetColor": "#9cb8f4",
+      "tolerance": 35,
+      "side": "axis"
+    },
+    {
+      "id": "germany-reich",
+      "label": "Nazi Germany proper",
+      "targetColor": "#000000",
+      "tolerance": 30,
+      "side": "axis"
+    },
+    {
+      "id": "vichy",
+      "label": "Vichy France",
+      "targetColor": "#f8c8c4",
+      "tolerance": 40,
+      "side": "axis"
+    },
+    {
+      "id": "ussr",
+      "label": "Soviet Union",
+      "targetColor": "#e84838",
+      "tolerance": 35,
+      "side": "ussr"
+    },
+    {
+      "id": "uk-allies",
+      "label": "United Kingdom and British holdings",
+      "targetColor": "#40c038",
+      "tolerance": 35,
+      "side": "allies"
+    },
+    {
+      "id": "neutral",
+      "label": "Neutral Europe",
+      "targetColor": "#c0c0c0",
+      "tolerance": 30,
+      "side": "neutral"
+    }
+  ],
+  "minRegionPixels": 2000,
+  "simplifyToleranceDeg": 0.04,
+  "mergeAdjacent": true,
+  "skipBackground": true,
+  "crop": { "x": 0, "y": 0, "width": 3000, "height": 3400 }
+}

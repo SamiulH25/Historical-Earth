@@ -98,8 +98,7 @@ export function writeHistoricalEarthDatabase(dbPath: string, input: DatabaseWrit
 		`INSERT INTO border_snapshots (date, source, json_path) VALUES (?, ?, ?)`
 	);
 	for (const snapshot of input.borderSnapshots) {
-		const year = snapshot.date.slice(0, 4);
-		insertBorder.run(snapshot.date, snapshot.source, `borders/${year}.json`);
+		insertBorder.run(snapshot.date, snapshot.source, `borders/${snapshot.date}.json`);
 	}
 
 	const insertGranularity = db.prepare(

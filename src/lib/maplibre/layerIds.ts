@@ -36,6 +36,28 @@ export const SOURCE_CONFLICTS = 'conflicts';
 export const LAYER_CONFLICTS_FILL = 'conflicts-fill';
 export const LAYER_CONFLICTS_LINE = 'conflicts-line';
 
+/** Globe marker image for war container entities. */
+export const WAR_MARKER_ID = 'war-marker';
+export const WAR_BATTLE_MAJOR_MARKER_ID = 'globe-war-battle-major';
+export const WAR_BATTLE_MINOR_MARKER_ID = 'globe-war-battle-minor';
+
+export const SOURCE_WAR_CONTROL = 'globe-war-control';
+export const SOURCE_WAR_FRONTS = 'globe-war-fronts';
+export const SOURCE_WAR_BATTLES = 'globe-war-battles';
+
+export const LAYER_WAR_CONTROL_FILL = 'globe-war-control-fill';
+export const LAYER_WAR_FRONTS_HALO = 'globe-war-fronts-halo';
+export const LAYER_WAR_FRONTS = 'globe-war-fronts';
+export const LAYER_WAR_BATTLES_MAJOR = 'globe-war-battles-major';
+export const LAYER_WAR_BATTLES_MINOR = 'globe-war-battles-minor';
+
+export const WAR_PICK_LAYERS = [
+	LAYER_WAR_BATTLES_MAJOR,
+	LAYER_WAR_BATTLES_MINOR,
+	LAYER_WAR_FRONTS,
+	LAYER_WAR_FRONTS_HALO
+] as const;
+
 export const PICKABLE_LAYERS = [
 	LAYER_BORDERS_FILL,
 	LAYER_EVENTS,

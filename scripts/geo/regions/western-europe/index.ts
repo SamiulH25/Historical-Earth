@@ -22,6 +22,7 @@ const bundle: RegionalCurationBundle = {
 			'French Third Republic': 'FR',
 			'French Fourth Republic': 'FR',
 			'French Fifth Republic': 'FR',
+			'French Consulate': 'FR',
 			'Vichy France': 'FR',
 			FR: 'FR',
 
@@ -51,6 +52,10 @@ const bundle: RegionalCurationBundle = {
 			Baden: 'DE',
 			Württemberg: 'DE',
 			'East Prussia': 'DE',
+			'Duchy of Bavaria': 'DE',
+			'Electorate of Saxony': 'DE',
+			'Electorate of Hanover': 'DE',
+			'Kingdom of Württemberg': 'DE',
 			DE: 'DE',
 
 			// Italy
@@ -98,6 +103,7 @@ const bundle: RegionalCurationBundle = {
 			'United Kingdom of the Netherlands': 'NL',
 			'Habsburg Netherlands': 'NL',
 			'Austrian Netherlands': 'BE',
+			'Spanish Netherlands': 'BE',
 			'Netherlands Antilles': 'NL',
 			NL: 'NL',
 
@@ -121,6 +127,7 @@ const bundle: RegionalCurationBundle = {
 			// Austria
 			Austria: 'AT',
 			'Austrian Empire': 'AT',
+			'Habsburg Monarchy': 'AT',
 			'Austro-Hungarian Empire': 'AT',
 			'Austria-Hungary': 'AT',
 			'Republic of Austria': 'AT',

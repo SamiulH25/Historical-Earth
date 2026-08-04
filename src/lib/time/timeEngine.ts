@@ -30,6 +30,8 @@ export interface TimeEngine {
 	beginScrub(): void;
 	endScrub(): void;
 	setSpeed(speed: number): void;
+	/** Restrict play/step/scrub bounds to a war window (null = full visible range). */
+	setFocusedRange(range: { start: string; end: string } | null): void;
 	destroy(): void;
 }
 
@@ -40,17 +42,25 @@ export function createTimeEngine(stores: TimeEngineStores): TimeEngine {
 	let lastFrameMs = 0;
 	let accumulatedMs = 0;
 	let scrubbing = false;
+	let focusedRange: { start: string; end: string } | null = null;
+
+	function effectiveRange(): { start: string; end: string } {
+		return focusedRange ?? getVisibleRange();
+	}
 
 	function syncDate(date: string): void {
+		const { start, end } = effectiveRange();
 		const clamped = clampDateToVisible(clampDate(date));
-		if (get(activeDate) === clamped) return;
-		activeDate.set(clamped);
+		const withinFocus = clamped >= start && clamped <= end;
+		const next = withinFocus ? clamped : clamped < start ? start : end;
+		if (get(activeDate) === next) return;
+		activeDate.set(next);
 	}
 
 	function advanceOneStep(): boolean {
 		const current = get(activeDate);
 		const next = stepForward(current);
-		const { end } = getVisibleRange();
+		const { end } = effectiveRange();
 		if (next === current || next > end) {
 			pause();
 			if (next > end && current < end) syncDate(end);
@@ -61,7 +71,7 @@ export function createTimeEngine(stores: TimeEngineStores): TimeEngine {
 	}
 
 	function play(): void {
-		const { end, start } = getVisibleRange();
+		const { end, start } = effectiveRange();
 		if (get(activeDate) >= end) {
 			syncDate(start);
 		}
@@ -120,6 +130,16 @@ export function createTimeEngine(stores: TimeEngineStores): TimeEngine {
 		playbackSpeed.set(speed);
 	}
 
+	function setFocusedRange(range: { start: string; end: string } | null): void {
+		focusedRange = range;
+		if (range) {
+			const current = get(activeDate);
+			if (current < range.start || current > range.end) {
+				syncDate(range.start);
+			}
+		}
+	}
+
 	function tick(now: number): void {
 		if (!get(isPlaying)) return;
 
@@ -162,6 +182,7 @@ export function createTimeEngine(stores: TimeEngineStores): TimeEngine {
 		beginScrub,
 		endScrub,
 		setSpeed,
+		setFocusedRange,
 		destroy
 	};
 }

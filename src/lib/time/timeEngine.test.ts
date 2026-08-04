@@ -112,6 +112,40 @@ describe('timeEngine', () => {
 		expect(get(isPlaying)).toBe(false);
 	});
 
+	it('focused range clamps scrub to the war window', () => {
+		engine.setFocusedRange({ start: '1861-04-12', end: '1865-05-26' });
+		engine.scrubTo('1900-01-01');
+		expect(get(activeDate)).toBe('1865-05-26');
+		engine.scrubTo('1800-01-01');
+		expect(get(activeDate)).toBe('1861-04-12');
+	});
+
+	it('focused range bounds playback and stops at the war end', () => {
+		engine.setFocusedRange({ start: '1861-04-12', end: '1865-05-26' });
+		engine.scrubTo('1865-05-19');
+		engine.play();
+		flushFrames(3);
+		expect(get(isPlaying)).toBe(false);
+		expect(get(activeDate)).toBe('1865-05-26');
+	});
+
+	it('focused range wraps playback to the war start when at the end', () => {
+		engine.setFocusedRange({ start: '1861-04-12', end: '1865-05-26' });
+		engine.scrubTo('1865-05-26');
+		engine.play();
+		flushFrames(1);
+		expect(get(isPlaying)).toBe(true);
+		expect(get(activeDate)).toBe('1861-04-12');
+	});
+
+	it('clearing the focused range restores full-range bounds', () => {
+		engine.setFocusedRange({ start: '1861-04-12', end: '1865-05-26' });
+		engine.scrubTo('1861-04-12');
+		engine.setFocusedRange(null);
+		engine.scrubTo('1900-01-01');
+		expect(get(activeDate)).toBe('1900-01-01');
+	});
+
 	it('destroy stops playback loop', () => {
 		engine.play();
 		engine.destroy();

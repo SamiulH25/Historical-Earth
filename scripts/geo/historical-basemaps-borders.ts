@@ -10,7 +10,7 @@ import {
 	type Polygon
 } from '@turf/turf';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import { AMERICAS_BBOX } from './americas-bbox.js';
 import { resolveExplicitCountryCode } from './resolve-country-code.js';
 import { loadMergedRegionalData } from './regions/merge.js';
@@ -23,6 +23,8 @@ import {
 	resolveHistoricalBasemapYear
 } from './fetch-historical-basemaps.js';
 import { BASE_LABEL_ANCHOR_OVERRIDES, resolveLabelCentroid } from './label-anchors.js';
+import { resolveCuratedPickId } from './polity-label-identity.js';
+import { correctMislabeledHawaiiPolityName } from './hawaii-polity-correction.js';
 
 const PICK_ID_PREFIX = 'polity:';
 const SIMPLIFY_TOLERANCE = 0.012;
@@ -152,13 +154,6 @@ function inferCountryCode(name: string, nameCountryCode: Record<string, string>)
 	return resolveExplicitCountryCode(name, nameCountryCode);
 }
 
-function slugPolityId(name: string): string {
-	return name
-		.toLowerCase()
-		.replace(/[^a-z0-9]+/g, '-')
-		.replace(/^-|-$/g, '');
-}
-
 function asPolyFeature(feature: Feature): PolyFeature | null {
 	if (!feature.geometry) return null;
 	const type = feature.geometry.type;
@@ -227,15 +222,13 @@ function annotateBasemapFeature(
 	snapshotYear: number,
 	lookups: { nameCountryCode: Record<string, string>; labelAnchors: Record<string, [number, number]> }
 ): Feature {
-	const rawName = readBasemapName(feature);
+	const rawName = correctMislabeledHawaiiPolityName(readBasemapName(feature), feature);
 	const displayName = formatPolityDisplayName(rawName);
 	const countryCode = resolveExplicitCountryCode(rawName, lookups.nameCountryCode);
 	const curated = Boolean(countryCode);
 	const metadata = curated ? getPolityMetadata(countryCode!, year) : null;
 	const leader = curated ? resolveLeader(rawName, countryCode, year) : undefined;
-	const pickId = countryCode
-		? `${PICK_ID_PREFIX}${countryCode}`
-		: `${PICK_ID_PREFIX}hb:${slugPolityId(rawName)}`;
+	const pickId = resolveCuratedPickId(countryCode, rawName, PICK_ID_PREFIX);
 
 	const labelCentroid = resolveLabelCentroid(feature, countryCode, rawName, lookups.labelAnchors);
 	const labelCentroidLon = labelCentroid?.lon;
@@ -260,7 +253,7 @@ function annotateBasemapFeature(
 			labelCentroidLon,
 			labelCentroidLat,
 			source: HISTORICAL_BASEMAPS_SOURCE_ID,
-			flagId: curated ? flagIdForCountryCode(countryCode, year) : undefined
+			flagId: flagIdForPolity({ countryCode, name: rawName, year })
 		}
 	};
 }

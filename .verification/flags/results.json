@@ -1,0 +1,15 @@
+{
+  "flag404NetworkCount": 0,
+  "flag404NetworkUrls": [],
+  "flag404LogCount": 0,
+  "flag404LogUnique": [],
+  "screenshots": {
+    "1900-europe-kingdoms": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1900-europe-kingdoms.png",
+    "1935-ir-eg": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1935-ir-eg.png",
+    "1956-hu": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1956-hu.png",
+    "1970-junta-derg-communist": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1970-junta-derg-communist.png",
+    "1965-eg-arab": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1965-eg-arab.png",
+    "1997-af-taliban": "/home/bob2142/Dev/Projects/Historical Earth/.verification/flags/1997-af-taliban.png"
+  },
+  "pass": true
+}

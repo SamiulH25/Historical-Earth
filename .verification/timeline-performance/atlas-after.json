@@ -1,0 +1,5369 @@
+{
+  "label": "atlas-after",
+  "timestamp": "2026-08-01T21:34:32.286Z",
+  "atlasArtifact": {
+    "totalMb": 13.93,
+    "medianKb": 96,
+    "p95Kb": 133,
+    "maxKb": 133,
+    "chunks": {
+      "1600-1799": 0.79,
+      "1800-1899": 5.62,
+      "1900-1949": 3.41,
+      "1950+": 4.12
+    }
+  },
+  "atlasMetrics": {
+    "state": "ready",
+    "loadedEras": [
+      "1600-1799",
+      "1800-1899",
+      "1900-1949",
+      "1950+"
+    ],
+    "totalTransferBytes": 14610827,
+    "totalParseMs": 626.7000000011176,
+    "readyAt": 1552,
+    "error": null,
+    "snapshotCount": 157
+  },
+  "coldPreAtlas": {
+    "visibleUpdatesDuringDrag": 11,
+    "maxGapMs": 1760,
+    "events": [
+      {
+        "step": 0,
+        "moveAt": 1785620003683,
+        "readAt": 1785620003900,
+        "lagMs": 217,
+        "position": 0.6100811396838833,
+        "displayDate": "April 4, 1860",
+        "featureCount": 610,
+        "displayQuality": "full",
+        "displayedSnapshot": "2024-01-01",
+        "requestedDate": "1860-04-04",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "United States",
+          "Tonga",
+          "Samoa",
+          "New Zealand",
+          "Niue",
+          "Kiribati"
+        ]
+      },
+      {
+        "step": 1,
+        "moveAt": 1785620003900,
+        "readAt": 1785620004346,
+        "lagMs": 446,
+        "position": 0.6106674423513445,
+        "displayDate": "July 6, 1860",
+        "featureCount": 638,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1860-01-01",
+        "requestedDate": "1860-07-06",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ]
+      },
+      {
+        "step": 2,
+        "moveAt": 1785620004346,
+        "readAt": 1785620004590,
+        "lagMs": 244,
+        "position": 0.6112537450188057,
+        "displayDate": "October 8, 1860",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1860-01-01",
+        "requestedDate": "1860-10-08",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ]
+      },
+      {
+        "step": 3,
+        "moveAt": 1785620004590,
+        "readAt": 1785620005034,
+        "lagMs": 444,
+        "position": 0.6118400476862669,
+        "displayDate": "December 25, 1860",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1860-01-01",
+        "requestedDate": "1860-12-25",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ]
+      },
+      {
+        "step": 4,
+        "moveAt": 1785620005034,
+        "readAt": 1785620005291,
+        "lagMs": 257,
+        "position": 0.612426350353728,
+        "displayDate": "March 28, 1861",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1860-01-01",
+        "requestedDate": "1861-03-28",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ]
+      },
+      {
+        "step": 5,
+        "moveAt": 1785620006106,
+        "readAt": 1785620006350,
+        "lagMs": 244,
+        "position": 0.6130126530211892,
+        "displayDate": "June 30, 1861",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1861-04-12",
+        "requestedDate": "1861-06-30",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Kingdom of Hawaii",
+          "Fiji",
+          "Kuwait",
+          "Beylik of Tunis",
+          "Burma",
+          "Dutch East Indies"
+        ]
+      },
+      {
+        "step": 6,
+        "moveAt": 1785620006350,
+        "readAt": 1785620006580,
+        "lagMs": 230,
+        "position": 0.6135989556886504,
+        "displayDate": "October 1, 1861",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1861-04-12",
+        "requestedDate": "1861-10-01",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Aceh",
+          "Sultanate of Terengganu"
+        ]
+      },
+      {
+        "step": 7,
+        "moveAt": 1785620006580,
+        "readAt": 1785620006875,
+        "lagMs": 295,
+        "position": 0.6141852583561116,
+        "displayDate": "January 3, 1862",
+        "featureCount": 622,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1861-04-12",
+        "requestedDate": "1862-01-03",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Aceh",
+          "Sultanate of Terengganu"
+        ]
+      },
+      {
+        "step": 8,
+        "moveAt": 1785620006875,
+        "readAt": 1785620007120,
+        "lagMs": 245,
+        "position": 0.6147715610235728,
+        "displayDate": "April 6, 1862",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-01-01",
+        "requestedDate": "1862-04-06",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 9,
+        "moveAt": 1785620007120,
+        "readAt": 1785620007377,
+        "lagMs": 257,
+        "position": 0.615357863691034,
+        "displayDate": "July 9, 1862",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-03-01",
+        "requestedDate": "1862-07-09",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 10,
+        "moveAt": 1785620008242,
+        "readAt": 1785620008476,
+        "lagMs": 234,
+        "position": 0.6159441663584952,
+        "displayDate": "September 25, 1862",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-03-01",
+        "requestedDate": "1862-09-25",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 11,
+        "moveAt": 1785620008476,
+        "readAt": 1785620008788,
+        "lagMs": 312,
+        "position": 0.6165304690259564,
+        "displayDate": "December 27, 1862",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-09-01",
+        "requestedDate": "1862-12-27",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 12,
+        "moveAt": 1785620008788,
+        "readAt": 1785620009082,
+        "lagMs": 294,
+        "position": 0.6171167716934176,
+        "displayDate": "March 31, 1863",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-09-01",
+        "requestedDate": "1863-03-31",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 13,
+        "moveAt": 1785620009082,
+        "readAt": 1785620009360,
+        "lagMs": 278,
+        "position": 0.6177030743608788,
+        "displayDate": "July 2, 1863",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1862-09-01",
+        "requestedDate": "1863-07-02",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 14,
+        "moveAt": 1785620009360,
+        "readAt": 1785620009683,
+        "lagMs": 323,
+        "position": 0.61828937702834,
+        "displayDate": "October 4, 1863",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1863-05-01",
+        "requestedDate": "1863-10-04",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 15,
+        "moveAt": 1785620010671,
+        "readAt": 1785620010928,
+        "lagMs": 257,
+        "position": 0.6188756796958012,
+        "displayDate": "January 5, 1864",
+        "featureCount": 616,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1863-07-05",
+        "requestedDate": "1864-01-05",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 16,
+        "moveAt": 1785620010928,
+        "readAt": 1785620011255,
+        "lagMs": 327,
+        "position": 0.6194619823632623,
+        "displayDate": "April 8, 1864",
+        "featureCount": 618,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1864-01-01",
+        "requestedDate": "1864-04-08",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 17,
+        "moveAt": 1785620011255,
+        "readAt": 1785620011580,
+        "lagMs": 325,
+        "position": 0.6200482850307235,
+        "displayDate": "June 24, 1864",
+        "featureCount": 618,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1864-02-01",
+        "requestedDate": "1864-06-24",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 18,
+        "moveAt": 1785620011580,
+        "readAt": 1785620011896,
+        "lagMs": 316,
+        "position": 0.6206345876981847,
+        "displayDate": "September 26, 1864",
+        "featureCount": 618,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1864-02-01",
+        "requestedDate": "1864-09-26",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      {
+        "step": 19,
+        "moveAt": 1785620011896,
+        "readAt": 1785620012188,
+        "lagMs": 292,
+        "position": 0.6212208903656459,
+        "displayDate": "December 28, 1864",
+        "featureCount": 618,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1864-09-01",
+        "requestedDate": "1864-12-28",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      }
+    ],
+    "lagStats": {
+      "p50": 292,
+      "p95": 446,
+      "max": 446
+    },
+    "beforeRelease": {
+      "step": 19,
+      "moveAt": 1785620011896,
+      "readAt": 1785620012188,
+      "lagMs": 292,
+      "position": 0.6212208903656459,
+      "displayDate": "December 28, 1864",
+      "featureCount": 618,
+      "displayQuality": "atlas",
+      "displayedSnapshot": "1864-09-01",
+      "requestedDate": "1864-12-28",
+      "atlasState": "ready",
+      "atlasMetrics": {
+        "state": "ready",
+        "loadedEras": [
+          "1600-1799",
+          "1800-1899",
+          "1900-1949",
+          "1950+"
+        ],
+        "totalTransferBytes": 14610827,
+        "totalParseMs": 626.7000000011176,
+        "readyAt": 1552,
+        "error": null,
+        "snapshotCount": 157
+      },
+      "sampleNames": [
+        "Fiji",
+        "United States (Union)",
+        "Sultanate of Bima",
+        "Wadai Empire",
+        "Sultanate of Terengganu",
+        "Kelantan"
+      ]
+    },
+    "afterRelease50": {
+      "displayDate": "December 28, 1864",
+      "featureCount": 618,
+      "displayQuality": "atlas",
+      "displayedSnapshot": "1864-09-01",
+      "requestedDate": "1864-12-28",
+      "atlasState": "ready",
+      "atlasMetrics": {
+        "state": "ready",
+        "loadedEras": [
+          "1600-1799",
+          "1800-1899",
+          "1900-1949",
+          "1950+"
+        ],
+        "totalTransferBytes": 14610827,
+        "totalParseMs": 626.7000000011176,
+        "readyAt": 1552,
+        "error": null,
+        "snapshotCount": 157
+      },
+      "sampleNames": [
+        "Fiji",
+        "United States (Union)",
+        "Sultanate of Bima",
+        "Wadai Empire",
+        "Sultanate of Terengganu",
+        "Kelantan"
+      ],
+      "ms": 50
+    },
+    "afterRelease300": {
+      "displayDate": "December 28, 1864",
+      "featureCount": 618,
+      "displayQuality": "full",
+      "displayedSnapshot": "1864-09-01",
+      "requestedDate": "1864-12-28",
+      "atlasState": "ready",
+      "atlasMetrics": {
+        "state": "ready",
+        "loadedEras": [
+          "1600-1799",
+          "1800-1899",
+          "1900-1949",
+          "1950+"
+        ],
+        "totalTransferBytes": 14610827,
+        "totalParseMs": 626.7000000011176,
+        "readyAt": 1552,
+        "error": null,
+        "snapshotCount": 157
+      },
+      "sampleNames": [
+        "Fiji",
+        "United States (Union)",
+        "Sultanate of Bima",
+        "Wadai Empire",
+        "Sultanate of Terengganu",
+        "Kelantan"
+      ],
+      "ms": 300
+    }
+  },
+  "warm": {
+    "1600-2026": {
+      "visibleUpdatesDuringDrag": 58,
+      "maxGapMs": 1298,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785620015621,
+          "readAt": 1785620015808,
+          "lagMs": 187,
+          "position": 0.012427482498322361,
+          "displayDate": "April 16, 1605",
+          "featureCount": 622,
+          "displayQuality": "full",
+          "displayedSnapshot": "1864-09-01",
+          "requestedDate": "1605-04-16",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 1,
+          "moveAt": 1785620015808,
+          "readAt": 1785620016156,
+          "lagMs": 348,
+          "position": 0.024851755896111275,
+          "displayDate": "August 15, 1610",
+          "featureCount": 106,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1600-01-01",
+          "requestedDate": "1610-08-15",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea"
+          ]
+        },
+        {
+          "step": 2,
+          "moveAt": 1785620016156,
+          "readAt": 1785620016409,
+          "lagMs": 253,
+          "position": 0.037276029293900184,
+          "displayDate": "November 29, 1615",
+          "featureCount": 106,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1600-01-01",
+          "requestedDate": "1615-11-29",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states",
+            "Korea"
+          ]
+        },
+        {
+          "step": 3,
+          "moveAt": 1785620016409,
+          "readAt": 1785620016655,
+          "lagMs": 246,
+          "position": 0.0497003026916891,
+          "displayDate": "March 14, 1621",
+          "featureCount": 110,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1612-01-01",
+          "requestedDate": "1621-03-14",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Portuguese Ceylon",
+            "New France",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states"
+          ]
+        },
+        {
+          "step": 4,
+          "moveAt": 1785620016655,
+          "readAt": 1785620016866,
+          "lagMs": 211,
+          "position": 0.06212457608947801,
+          "displayDate": "June 28, 1626",
+          "featureCount": 112,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1619-01-01",
+          "requestedDate": "1626-06-28",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "New France",
+            "Portuguese Ceylon",
+            "Spain",
+            "Portugal",
+            "Malaysian Islamic states"
+          ]
+        },
+        {
+          "step": 5,
+          "moveAt": 1785620017584,
+          "readAt": 1785620017623,
+          "lagMs": 39,
+          "position": 0.07454884948726692,
+          "displayDate": "October 12, 1631",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1626-01-01",
+          "requestedDate": "1631-10-12",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 6,
+          "moveAt": 1785620017623,
+          "readAt": 1785620017724,
+          "lagMs": 101,
+          "position": 0.08697312288505583,
+          "displayDate": "February 10, 1637",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1626-01-01",
+          "requestedDate": "1637-02-10",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 7,
+          "moveAt": 1785620017724,
+          "readAt": 1785620017834,
+          "lagMs": 110,
+          "position": 0.09939739628284475,
+          "displayDate": "May 27, 1642",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1626-01-01",
+          "requestedDate": "1642-05-27",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 8,
+          "moveAt": 1785620017834,
+          "readAt": 1785620017943,
+          "lagMs": 109,
+          "position": 0.11182166968063366,
+          "displayDate": "September 10, 1647",
+          "featureCount": 150,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1642-01-01",
+          "requestedDate": "1647-09-10",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 9,
+          "moveAt": 1785620017943,
+          "readAt": 1785620018142,
+          "lagMs": 199,
+          "position": 0.12424594307842257,
+          "displayDate": "December 24, 1652",
+          "featureCount": 150,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1642-01-01",
+          "requestedDate": "1652-12-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 10,
+          "moveAt": 1785620018811,
+          "readAt": 1785620018853,
+          "lagMs": 42,
+          "position": 0.1366702164762115,
+          "displayDate": "April 24, 1658",
+          "featureCount": 150,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1653-01-01",
+          "requestedDate": "1658-04-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 11,
+          "moveAt": 1785620018853,
+          "readAt": 1785620018993,
+          "lagMs": 140,
+          "position": 0.1490944898740004,
+          "displayDate": "August 8, 1663",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1653-01-01",
+          "requestedDate": "1663-08-08",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 12,
+          "moveAt": 1785620018993,
+          "readAt": 1785620019216,
+          "lagMs": 223,
+          "position": 0.16151876327178932,
+          "displayDate": "November 21, 1668",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1653-01-01",
+          "requestedDate": "1668-11-21",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 13,
+          "moveAt": 1785620019216,
+          "readAt": 1785620019416,
+          "lagMs": 200,
+          "position": 0.17394303666957822,
+          "displayDate": "March 7, 1674",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1653-01-01",
+          "requestedDate": "1674-03-07",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 14,
+          "moveAt": 1785620019416,
+          "readAt": 1785620019608,
+          "lagMs": 192,
+          "position": 0.18636731006736715,
+          "displayDate": "July 7, 1679",
+          "featureCount": 148,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1653-01-01",
+          "requestedDate": "1679-07-07",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 15,
+          "moveAt": 1785620020081,
+          "readAt": 1785620020119,
+          "lagMs": 38,
+          "position": 0.19879158346515605,
+          "displayDate": "October 20, 1684",
+          "featureCount": 145,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1677-01-01",
+          "requestedDate": "1684-10-20",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 16,
+          "moveAt": 1785620020119,
+          "readAt": 1785620020232,
+          "lagMs": 113,
+          "position": 0.21121585686294495,
+          "displayDate": "February 3, 1690",
+          "featureCount": 145,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1677-01-01",
+          "requestedDate": "1690-02-03",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 17,
+          "moveAt": 1785620020232,
+          "readAt": 1785620020354,
+          "lagMs": 122,
+          "position": 0.22364013026073387,
+          "displayDate": "May 20, 1695",
+          "featureCount": 145,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1677-01-01",
+          "requestedDate": "1695-05-20",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 18,
+          "moveAt": 1785620020354,
+          "readAt": 1785620020471,
+          "lagMs": 117,
+          "position": 0.23606440365852277,
+          "displayDate": "September 19, 1700",
+          "featureCount": 145,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1677-01-01",
+          "requestedDate": "1700-09-19",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 19,
+          "moveAt": 1785620020471,
+          "readAt": 1785620020592,
+          "lagMs": 121,
+          "position": 0.2484886770563117,
+          "displayDate": "January 2, 1706",
+          "featureCount": 143,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1700-01-01",
+          "requestedDate": "1706-01-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Tokugawa Shogunate",
+            "Philippines",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 20,
+          "moveAt": 1785620021210,
+          "readAt": 1785620021350,
+          "lagMs": 140,
+          "position": 0.2609129504541006,
+          "displayDate": "April 18, 1711",
+          "featureCount": 179,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1709-01-01",
+          "requestedDate": "1711-04-18",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Regency of Algiers",
+            "Beylik of Tunis",
+            "Ottoman Empire",
+            "Tokugawa Shogunate"
+          ]
+        },
+        {
+          "step": 21,
+          "moveAt": 1785620021350,
+          "readAt": 1785620021583,
+          "lagMs": 233,
+          "position": 0.2733372238518896,
+          "displayDate": "August 1, 1716",
+          "featureCount": 203,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1715-01-01",
+          "requestedDate": "1716-08-01",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 22,
+          "moveAt": 1785620021583,
+          "readAt": 1785620021817,
+          "lagMs": 234,
+          "position": 0.2857614972496784,
+          "displayDate": "December 1, 1721",
+          "featureCount": 203,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1715-01-01",
+          "requestedDate": "1721-12-01",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 23,
+          "moveAt": 1785620021817,
+          "readAt": 1785620021855,
+          "lagMs": 38,
+          "position": 0.2981857706474674,
+          "displayDate": "March 17, 1727",
+          "featureCount": 203,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1715-01-01",
+          "requestedDate": "1727-03-17",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 24,
+          "moveAt": 1785620021855,
+          "readAt": 1785620021968,
+          "lagMs": 113,
+          "position": 0.3106100440452563,
+          "displayDate": "June 30, 1732",
+          "featureCount": 203,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1715-01-01",
+          "requestedDate": "1732-06-30",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 25,
+          "moveAt": 1785620022612,
+          "readAt": 1785620022653,
+          "lagMs": 41,
+          "position": 0.3230343174430452,
+          "displayDate": "October 14, 1737",
+          "featureCount": 203,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1734-01-01",
+          "requestedDate": "1737-10-14",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 26,
+          "moveAt": 1785620022653,
+          "readAt": 1785620022779,
+          "lagMs": 126,
+          "position": 0.3354585908408341,
+          "displayDate": "February 13, 1743",
+          "featureCount": 204,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1734-01-01",
+          "requestedDate": "1743-02-13",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain"
+          ]
+        },
+        {
+          "step": 27,
+          "moveAt": 1785620022779,
+          "readAt": 1785620023032,
+          "lagMs": 253,
+          "position": 0.347882864238623,
+          "displayDate": "May 29, 1748",
+          "featureCount": 200,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1738-01-01",
+          "requestedDate": "1748-05-29",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 28,
+          "moveAt": 1785620023032,
+          "readAt": 1785620023291,
+          "lagMs": 259,
+          "position": 0.3603071376364119,
+          "displayDate": "September 12, 1753",
+          "featureCount": 206,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1748-01-01",
+          "requestedDate": "1753-09-12",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Durrani Empire",
+            "Ottoman Empire",
+            "Philippines",
+            "Ceylon"
+          ]
+        },
+        {
+          "step": 29,
+          "moveAt": 1785620023291,
+          "readAt": 1785620023542,
+          "lagMs": 251,
+          "position": 0.3727314110342009,
+          "displayDate": "December 27, 1758",
+          "featureCount": 219,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1750-01-01",
+          "requestedDate": "1758-12-27",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines",
+            "Spain"
+          ]
+        },
+        {
+          "step": 30,
+          "moveAt": 1785620024099,
+          "readAt": 1785620024139,
+          "lagMs": 40,
+          "position": 0.3851556844319898,
+          "displayDate": "April 26, 1764",
+          "featureCount": 221,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1763-01-01",
+          "requestedDate": "1764-04-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Kuwait",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 31,
+          "moveAt": 1785620024139,
+          "readAt": 1785620024275,
+          "lagMs": 136,
+          "position": 0.3975799578297787,
+          "displayDate": "August 10, 1769",
+          "featureCount": 221,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1763-01-01",
+          "requestedDate": "1769-08-10",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Ethiopian Empire",
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 32,
+          "moveAt": 1785620024275,
+          "readAt": 1785620024549,
+          "lagMs": 274,
+          "position": 0.4100042312275676,
+          "displayDate": "November 24, 1774",
+          "featureCount": 219,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1769-01-01",
+          "requestedDate": "1774-11-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 33,
+          "moveAt": 1785620024549,
+          "readAt": 1785620024807,
+          "lagMs": 258,
+          "position": 0.42242850462535647,
+          "displayDate": "March 9, 1780",
+          "featureCount": 219,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1769-01-01",
+          "requestedDate": "1780-03-09",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Kingdom of Georgia",
+            "Ethiopian Empire",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 34,
+          "moveAt": 1785620024807,
+          "readAt": 1785620025051,
+          "lagMs": 244,
+          "position": 0.4348527780231454,
+          "displayDate": "July 9, 1785",
+          "featureCount": 220,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1776-01-01",
+          "requestedDate": "1785-07-09",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 35,
+          "moveAt": 1785620025652,
+          "readAt": 1785620025692,
+          "lagMs": 40,
+          "position": 0.4472770514209343,
+          "displayDate": "October 23, 1790",
+          "featureCount": 219,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1789-01-01",
+          "requestedDate": "1790-10-23",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 36,
+          "moveAt": 1785620025692,
+          "readAt": 1785620025943,
+          "lagMs": 251,
+          "position": 0.4597013248187233,
+          "displayDate": "February 6, 1796",
+          "featureCount": 219,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1789-01-01",
+          "requestedDate": "1796-02-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Japan",
+            "Philippines"
+          ]
+        },
+        {
+          "step": 37,
+          "moveAt": 1785620025943,
+          "readAt": 1785620026084,
+          "lagMs": 141,
+          "position": 0.4721255982165121,
+          "displayDate": "May 23, 1801",
+          "featureCount": 212,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1794-01-01",
+          "requestedDate": "1801-05-23",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Spain"
+          ]
+        },
+        {
+          "step": 38,
+          "moveAt": 1785620026084,
+          "readAt": 1785620026350,
+          "lagMs": 266,
+          "position": 0.4845498716143011,
+          "displayDate": "September 6, 1806",
+          "featureCount": 644,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1801-01-01",
+          "requestedDate": "1806-09-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kuwait",
+            "Ethiopian Empire",
+            "Kingdom of Georgia",
+            "Ottoman Empire",
+            "Philippines",
+            "Spain"
+          ]
+        },
+        {
+          "step": 39,
+          "moveAt": 1785620026350,
+          "readAt": 1785620026651,
+          "lagMs": 301,
+          "position": 0.49697414501209,
+          "displayDate": "January 5, 1812",
+          "featureCount": 1081,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1806-01-01",
+          "requestedDate": "1812-01-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Sultanate of Banjar",
+            "Sultanate of Perak",
+            "Sultanate of Sukadana"
+          ]
+        },
+        {
+          "step": 40,
+          "moveAt": 1785620027609,
+          "readAt": 1785620027650,
+          "lagMs": 41,
+          "position": 0.5093984184098788,
+          "displayDate": "April 20, 1817",
+          "featureCount": 648,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1815-01-01",
+          "requestedDate": "1817-04-20",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar"
+          ]
+        },
+        {
+          "step": 41,
+          "moveAt": 1785620027650,
+          "readAt": 1785620027801,
+          "lagMs": 151,
+          "position": 0.5218226918076677,
+          "displayDate": "August 4, 1822",
+          "featureCount": 647,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1815-01-01",
+          "requestedDate": "1822-08-04",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Portuguese Empire",
+            "Sultanate of Banjar"
+          ]
+        },
+        {
+          "step": 42,
+          "moveAt": 1785620027801,
+          "readAt": 1785620028073,
+          "lagMs": 272,
+          "position": 0.5342469652054567,
+          "displayDate": "November 18, 1827",
+          "featureCount": 644,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1822-01-01",
+          "requestedDate": "1827-11-18",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Bahrain"
+          ]
+        },
+        {
+          "step": 43,
+          "moveAt": 1785620028073,
+          "readAt": 1785620028369,
+          "lagMs": 296,
+          "position": 0.5466712386032456,
+          "displayDate": "March 19, 1833",
+          "featureCount": 658,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1825-01-01",
+          "requestedDate": "1833-03-19",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Bahrain"
+          ]
+        },
+        {
+          "step": 44,
+          "moveAt": 1785620028369,
+          "readAt": 1785620028646,
+          "lagMs": 277,
+          "position": 0.5590955120010345,
+          "displayDate": "July 3, 1838",
+          "featureCount": 654,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1830-01-01",
+          "requestedDate": "1838-07-03",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil"
+          ]
+        },
+        {
+          "step": 45,
+          "moveAt": 1785620029532,
+          "readAt": 1785620029574,
+          "lagMs": 42,
+          "position": 0.5715197853988233,
+          "displayDate": "October 17, 1843",
+          "featureCount": 660,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1842-01-01",
+          "requestedDate": "1843-10-17",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil"
+          ]
+        },
+        {
+          "step": 46,
+          "moveAt": 1785620029574,
+          "readAt": 1785620030082,
+          "lagMs": 508,
+          "position": 0.5839440587966124,
+          "displayDate": "January 30, 1849",
+          "featureCount": 684,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1842-01-01",
+          "requestedDate": "1849-01-30",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kongldom of Hawaii",
+            "Tuʻi Tonga Empire",
+            "Ethiopian Empire",
+            "Kuwait",
+            "Trucial States",
+            "Empire of Brazil"
+          ]
+        },
+        {
+          "step": 47,
+          "moveAt": 1785620030082,
+          "readAt": 1785620030414,
+          "lagMs": 332,
+          "position": 0.5963683321944012,
+          "displayDate": "May 31, 1854",
+          "featureCount": 601,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1849-01-01",
+          "requestedDate": "1854-05-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States",
+            "Sultanate of Banjar",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh"
+          ]
+        },
+        {
+          "step": 48,
+          "moveAt": 1785620030414,
+          "readAt": 1785620030779,
+          "lagMs": 365,
+          "position": 0.6087926055921902,
+          "displayDate": "September 14, 1859",
+          "featureCount": 621,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1853-01-01",
+          "requestedDate": "1859-09-14",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States",
+            "Sultanate of Banjar",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh"
+          ]
+        },
+        {
+          "step": 49,
+          "moveAt": 1785620030779,
+          "readAt": 1785620031104,
+          "lagMs": 325,
+          "position": 0.621216878989979,
+          "displayDate": "December 28, 1864",
+          "featureCount": 630,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1859-01-01",
+          "requestedDate": "1864-12-28",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Dutch East Indies",
+            "Burma"
+          ]
+        },
+        {
+          "step": 50,
+          "moveAt": 1785620032123,
+          "readAt": 1785620032402,
+          "lagMs": 279,
+          "position": 0.6336411523877679,
+          "displayDate": "April 13, 1870",
+          "featureCount": 618,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1868-01-01",
+          "requestedDate": "1870-04-13",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 51,
+          "moveAt": 1785620032402,
+          "readAt": 1785620032654,
+          "lagMs": 252,
+          "position": 0.6460654257855569,
+          "displayDate": "August 13, 1875",
+          "featureCount": 602,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1868-01-01",
+          "requestedDate": "1875-08-13",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 52,
+          "moveAt": 1785620032654,
+          "readAt": 1785620032912,
+          "lagMs": 258,
+          "position": 0.6584896991833458,
+          "displayDate": "November 26, 1880",
+          "featureCount": 580,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1873-01-01",
+          "requestedDate": "1880-11-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Burma",
+            "Beylik of Tunis",
+            "Dutch East Indies",
+            "Wadai Empire"
+          ]
+        },
+        {
+          "step": 53,
+          "moveAt": 1785620032912,
+          "readAt": 1785620033169,
+          "lagMs": 257,
+          "position": 0.6709139725811347,
+          "displayDate": "March 12, 1886",
+          "featureCount": 566,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1880-01-01",
+          "requestedDate": "1886-03-12",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Burma",
+            "Dutch East Indies",
+            "Beylik of Tunis",
+            "Wadai Empire"
+          ]
+        },
+        {
+          "step": 54,
+          "moveAt": 1785620033169,
+          "readAt": 1785620033455,
+          "lagMs": 286,
+          "position": 0.6833382459789236,
+          "displayDate": "June 26, 1891",
+          "featureCount": 308,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1886-01-01",
+          "requestedDate": "1891-06-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Greece"
+          ]
+        },
+        {
+          "step": 55,
+          "moveAt": 1785620034063,
+          "readAt": 1785620034106,
+          "lagMs": 43,
+          "position": 0.6957625193767125,
+          "displayDate": "October 24, 1896",
+          "featureCount": 330,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1896-01-01",
+          "requestedDate": "1896-10-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Greece"
+          ]
+        },
+        {
+          "step": 56,
+          "moveAt": 1785620034106,
+          "readAt": 1785620034227,
+          "lagMs": 121,
+          "position": 0.7081867927745015,
+          "displayDate": "February 8, 1902",
+          "featureCount": 358,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1896-01-01",
+          "requestedDate": "1902-02-08",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "Brazil",
+            "French West Africa",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 57,
+          "moveAt": 1785620034227,
+          "readAt": 1785620034478,
+          "lagMs": 251,
+          "position": 0.7206110661722903,
+          "displayDate": "May 25, 1907",
+          "featureCount": 370,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1901-01-01",
+          "requestedDate": "1907-05-25",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia",
+            "Greece"
+          ]
+        },
+        {
+          "step": 58,
+          "moveAt": 1785620034478,
+          "readAt": 1785620034730,
+          "lagMs": 252,
+          "position": 0.7330353395700793,
+          "displayDate": "September 7, 1912",
+          "featureCount": 394,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1907-01-01",
+          "requestedDate": "1912-09-07",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 59,
+          "moveAt": 1785620034730,
+          "readAt": 1785620034991,
+          "lagMs": 261,
+          "position": 0.7454596129678682,
+          "displayDate": "January 7, 1918",
+          "featureCount": 392,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1912-01-01",
+          "requestedDate": "1918-01-07",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 60,
+          "moveAt": 1785620035831,
+          "readAt": 1785620035870,
+          "lagMs": 39,
+          "position": 0.7578838863656571,
+          "displayDate": "April 23, 1923",
+          "featureCount": 412,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1923-01-01",
+          "requestedDate": "1923-04-23",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 61,
+          "moveAt": 1785620035870,
+          "readAt": 1785620036001,
+          "lagMs": 131,
+          "position": 0.770308159763446,
+          "displayDate": "August 6, 1928",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1923-01-01",
+          "requestedDate": "1928-08-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 62,
+          "moveAt": 1785620036001,
+          "readAt": 1785620036247,
+          "lagMs": 246,
+          "position": 0.7827324331612349,
+          "displayDate": "November 20, 1933",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1923-01-01",
+          "requestedDate": "1933-11-20",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 63,
+          "moveAt": 1785620036247,
+          "readAt": 1785620036504,
+          "lagMs": 257,
+          "position": 0.7951567065590238,
+          "displayDate": "March 22, 1939",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1933-01-01",
+          "requestedDate": "1939-03-22",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 64,
+          "moveAt": 1785620036504,
+          "readAt": 1785620036762,
+          "lagMs": 258,
+          "position": 0.8075809799568128,
+          "displayDate": "July 5, 1944",
+          "featureCount": 455,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1939-01-01",
+          "requestedDate": "1944-07-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 65,
+          "moveAt": 1785620037357,
+          "readAt": 1785620037529,
+          "lagMs": 172,
+          "position": 0.8200052533546016,
+          "displayDate": "October 19, 1949",
+          "featureCount": 449,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1949-01-01",
+          "requestedDate": "1949-10-19",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 66,
+          "moveAt": 1785620037529,
+          "readAt": 1785620037807,
+          "lagMs": 278,
+          "position": 0.8324295267523906,
+          "displayDate": "February 2, 1955",
+          "featureCount": 467,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1949-01-01",
+          "requestedDate": "1955-02-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 67,
+          "moveAt": 1785620037807,
+          "readAt": 1785620038090,
+          "lagMs": 283,
+          "position": 0.8448538001501794,
+          "displayDate": "June 2, 1960",
+          "featureCount": 459,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1955-01-01",
+          "requestedDate": "1960-06-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 68,
+          "moveAt": 1785620038090,
+          "readAt": 1785620038352,
+          "lagMs": 262,
+          "position": 0.8572780735479685,
+          "displayDate": "September 16, 1965",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1960-01-01",
+          "requestedDate": "1965-09-16",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 69,
+          "moveAt": 1785620038352,
+          "readAt": 1785620038646,
+          "lagMs": 294,
+          "position": 0.8697023469457573,
+          "displayDate": "December 31, 1970",
+          "featureCount": 469,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1965-01-01",
+          "requestedDate": "1970-12-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 70,
+          "moveAt": 1785620039675,
+          "readAt": 1785620039856,
+          "lagMs": 181,
+          "position": 0.8821266203435462,
+          "displayDate": "April 15, 1976",
+          "featureCount": 469,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1976-01-01",
+          "requestedDate": "1976-04-15",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 71,
+          "moveAt": 1785620039856,
+          "readAt": 1785620040123,
+          "lagMs": 267,
+          "position": 0.8945508937413351,
+          "displayDate": "August 15, 1981",
+          "featureCount": 469,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1976-01-01",
+          "requestedDate": "1981-08-15",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 72,
+          "moveAt": 1785620040123,
+          "readAt": 1785620040400,
+          "lagMs": 277,
+          "position": 0.906975167139124,
+          "displayDate": "November 29, 1986",
+          "featureCount": 467,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1977-01-01",
+          "requestedDate": "1986-11-29",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 73,
+          "moveAt": 1785620040400,
+          "readAt": 1785620040654,
+          "lagMs": 254,
+          "position": 0.919399440536913,
+          "displayDate": "March 14, 1992",
+          "featureCount": 467,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1977-01-01",
+          "requestedDate": "1992-03-14",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 74,
+          "moveAt": 1785620040654,
+          "readAt": 1785620040945,
+          "lagMs": 291,
+          "position": 0.9318237139347019,
+          "displayDate": "June 28, 1997",
+          "featureCount": 488,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1992-01-01",
+          "requestedDate": "1997-06-28",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 75,
+          "moveAt": 1785620041596,
+          "readAt": 1785620041638,
+          "lagMs": 42,
+          "position": 0.9442479873324907,
+          "displayDate": "October 12, 2002",
+          "featureCount": 509,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "2000-01-01",
+          "requestedDate": "2002-10-12",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 76,
+          "moveAt": 1785620041638,
+          "readAt": 1785620041785,
+          "lagMs": 147,
+          "position": 0.9566722607302797,
+          "displayDate": "February 10, 2008",
+          "featureCount": 509,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "2000-01-01",
+          "requestedDate": "2008-02-10",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 77,
+          "moveAt": 1785620041785,
+          "readAt": 1785620042060,
+          "lagMs": 275,
+          "position": 0.9690965341280686,
+          "displayDate": "May 26, 2013",
+          "featureCount": 513,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "2007-01-01",
+          "requestedDate": "2013-05-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 78,
+          "moveAt": 1785620042060,
+          "readAt": 1785620042345,
+          "lagMs": 285,
+          "position": 0.9815208075258576,
+          "displayDate": "September 9, 2018",
+          "featureCount": 519,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "2012-01-01",
+          "requestedDate": "2018-09-09",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        },
+        {
+          "step": 79,
+          "moveAt": 1785620042345,
+          "readAt": 1785620042603,
+          "lagMs": 258,
+          "position": 0.9939450809236464,
+          "displayDate": "December 24, 2023",
+          "featureCount": 519,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "2012-01-01",
+          "requestedDate": "2023-12-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal"
+          ]
+        }
+      ],
+      "lagStats": {
+        "p50": 246,
+        "p95": 332,
+        "max": 508
+      },
+      "beforeRelease": {
+        "step": 79,
+        "moveAt": 1785620042345,
+        "readAt": 1785620042603,
+        "lagMs": 258,
+        "position": 0.9939450809236464,
+        "displayDate": "December 24, 2023",
+        "featureCount": 519,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "2012-01-01",
+        "requestedDate": "2023-12-24",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "United States",
+          "New Zealand",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ]
+      },
+      "afterRelease50": {
+        "displayDate": "December 24, 2023",
+        "featureCount": 571,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "2020-01-01",
+        "requestedDate": "2023-12-24",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "United States",
+          "Samoa",
+          "New Zealand",
+          "Fr. Polynesia",
+          "Antarctica",
+          "Zimbabwe"
+        ],
+        "ms": 50
+      },
+      "afterRelease300": {
+        "displayDate": "December 24, 2023",
+        "featureCount": 571,
+        "displayQuality": "full",
+        "displayedSnapshot": "2020-01-01",
+        "requestedDate": "2023-12-24",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "United States",
+          "Samoa",
+          "New Zealand",
+          "Fr. Polynesia",
+          "Antarctica",
+          "Zimbabwe"
+        ],
+        "ms": 300
+      }
+    },
+    "1860-1865": {
+      "visibleUpdatesDuringDrag": 10,
+      "maxGapMs": 1284,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785620044909,
+          "readAt": 1785620045165,
+          "lagMs": 256,
+          "position": 0.6100811396838833,
+          "displayDate": "April 4, 1860",
+          "featureCount": 610,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1860-01-01",
+          "requestedDate": "1860-04-04",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "United States",
+            "Tonga",
+            "Samoa",
+            "New Zealand",
+            "Niue",
+            "Kiribati"
+          ]
+        },
+        {
+          "step": 1,
+          "moveAt": 1785620045165,
+          "readAt": 1785620045456,
+          "lagMs": 291,
+          "position": 0.6106674423513445,
+          "displayDate": "July 6, 1860",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1860-01-01",
+          "requestedDate": "1860-07-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 2,
+          "moveAt": 1785620045456,
+          "readAt": 1785620045597,
+          "lagMs": 141,
+          "position": 0.6112537450188057,
+          "displayDate": "October 8, 1860",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1860-01-01",
+          "requestedDate": "1860-10-08",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 3,
+          "moveAt": 1785620045597,
+          "readAt": 1785620045735,
+          "lagMs": 138,
+          "position": 0.6118400476862669,
+          "displayDate": "December 25, 1860",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1860-01-01",
+          "requestedDate": "1860-12-25",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 4,
+          "moveAt": 1785620045735,
+          "readAt": 1785620045872,
+          "lagMs": 137,
+          "position": 0.612426350353728,
+          "displayDate": "March 28, 1861",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1860-01-01",
+          "requestedDate": "1861-03-28",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 5,
+          "moveAt": 1785620046626,
+          "readAt": 1785620046666,
+          "lagMs": 40,
+          "position": 0.6130126530211892,
+          "displayDate": "June 30, 1861",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1861-04-12",
+          "requestedDate": "1861-06-30",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Kingdom of Hawaii",
+            "Fiji",
+            "Kuwait",
+            "Beylik of Tunis",
+            "Burma",
+            "Dutch East Indies"
+          ]
+        },
+        {
+          "step": 6,
+          "moveAt": 1785620046666,
+          "readAt": 1785620046822,
+          "lagMs": 156,
+          "position": 0.6135989556886504,
+          "displayDate": "October 1, 1861",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1861-04-12",
+          "requestedDate": "1861-10-01",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Sultanate of Terengganu"
+          ]
+        },
+        {
+          "step": 7,
+          "moveAt": 1785620046822,
+          "readAt": 1785620047124,
+          "lagMs": 302,
+          "position": 0.6141852583561116,
+          "displayDate": "January 3, 1862",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1861-04-12",
+          "requestedDate": "1862-01-03",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Aceh",
+            "Sultanate of Terengganu"
+          ]
+        },
+        {
+          "step": 8,
+          "moveAt": 1785620047124,
+          "readAt": 1785620047421,
+          "lagMs": 297,
+          "position": 0.6147715610235728,
+          "displayDate": "April 6, 1862",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-01-01",
+          "requestedDate": "1862-04-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 9,
+          "moveAt": 1785620047421,
+          "readAt": 1785620047699,
+          "lagMs": 278,
+          "position": 0.615357863691034,
+          "displayDate": "July 9, 1862",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-03-01",
+          "requestedDate": "1862-07-09",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 10,
+          "moveAt": 1785620048573,
+          "readAt": 1785620048756,
+          "lagMs": 183,
+          "position": 0.6159441663584952,
+          "displayDate": "September 25, 1862",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-09-01",
+          "requestedDate": "1862-09-25",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 11,
+          "moveAt": 1785620048756,
+          "readAt": 1785620049049,
+          "lagMs": 293,
+          "position": 0.6165304690259564,
+          "displayDate": "December 27, 1862",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-09-01",
+          "requestedDate": "1862-12-27",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 12,
+          "moveAt": 1785620049049,
+          "readAt": 1785620049326,
+          "lagMs": 277,
+          "position": 0.6171167716934176,
+          "displayDate": "March 31, 1863",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-09-01",
+          "requestedDate": "1863-03-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 13,
+          "moveAt": 1785620049326,
+          "readAt": 1785620049586,
+          "lagMs": 260,
+          "position": 0.6177030743608788,
+          "displayDate": "July 2, 1863",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1862-09-01",
+          "requestedDate": "1863-07-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 14,
+          "moveAt": 1785620049586,
+          "readAt": 1785620049882,
+          "lagMs": 296,
+          "position": 0.61828937702834,
+          "displayDate": "October 4, 1863",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1863-05-01",
+          "requestedDate": "1863-10-04",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 15,
+          "moveAt": 1785620050903,
+          "readAt": 1785620051166,
+          "lagMs": 263,
+          "position": 0.6188756796958012,
+          "displayDate": "January 5, 1864",
+          "featureCount": 616,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1863-07-05",
+          "requestedDate": "1864-01-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 16,
+          "moveAt": 1785620051166,
+          "readAt": 1785620051312,
+          "lagMs": 146,
+          "position": 0.6194619823632623,
+          "displayDate": "April 8, 1864",
+          "featureCount": 618,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1864-01-01",
+          "requestedDate": "1864-04-08",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 17,
+          "moveAt": 1785620051312,
+          "readAt": 1785620051583,
+          "lagMs": 271,
+          "position": 0.6200482850307235,
+          "displayDate": "June 24, 1864",
+          "featureCount": 618,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1864-02-01",
+          "requestedDate": "1864-06-24",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 18,
+          "moveAt": 1785620051583,
+          "readAt": 1785620051842,
+          "lagMs": 259,
+          "position": 0.6206345876981847,
+          "displayDate": "September 26, 1864",
+          "featureCount": 618,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1864-02-01",
+          "requestedDate": "1864-09-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 19,
+          "moveAt": 1785620051842,
+          "readAt": 1785620052113,
+          "lagMs": 271,
+          "position": 0.6212208903656459,
+          "displayDate": "December 28, 1864",
+          "featureCount": 618,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1864-09-01",
+          "requestedDate": "1864-12-28",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        }
+      ],
+      "lagStats": {
+        "p50": 263,
+        "p95": 302,
+        "max": 302
+      },
+      "beforeRelease": {
+        "step": 19,
+        "moveAt": 1785620051842,
+        "readAt": 1785620052113,
+        "lagMs": 271,
+        "position": 0.6212208903656459,
+        "displayDate": "December 28, 1864",
+        "featureCount": 618,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1864-09-01",
+        "requestedDate": "1864-12-28",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ]
+      },
+      "afterRelease50": {
+        "displayDate": "December 28, 1864",
+        "featureCount": 618,
+        "displayQuality": "full",
+        "displayedSnapshot": "1864-09-01",
+        "requestedDate": "1864-12-28",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "ms": 50
+      },
+      "afterRelease300": {
+        "displayDate": "December 28, 1864",
+        "featureCount": 622,
+        "displayQuality": "full",
+        "displayedSnapshot": "1864-09-01",
+        "requestedDate": "1864-12-28",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "Fiji",
+          "United States (Union)",
+          "Sultanate of Bima",
+          "Wadai Empire",
+          "Sultanate of Terengganu",
+          "Kelantan"
+        ],
+        "ms": 300
+      }
+    },
+    "1910-1925": {
+      "visibleUpdatesDuringDrag": 16,
+      "maxGapMs": 1751,
+      "events": [
+        {
+          "step": 0,
+          "moveAt": 1785620054596,
+          "readAt": 1785620054637,
+          "lagMs": 41,
+          "position": 0.7284622910824007,
+          "displayDate": "October 7, 1910",
+          "featureCount": 622,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1910-01-01",
+          "requestedDate": "1910-10-07",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "Fiji",
+            "United States (Union)",
+            "Sultanate of Bima",
+            "Wadai Empire",
+            "Sultanate of Terengganu",
+            "Kelantan"
+          ]
+        },
+        {
+          "step": 1,
+          "moveAt": 1785620054637,
+          "readAt": 1785620054842,
+          "lagMs": 205,
+          "position": 0.7302205572646776,
+          "displayDate": "June 29, 1911",
+          "featureCount": 439,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1910-01-01",
+          "requestedDate": "1911-06-29",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 2,
+          "moveAt": 1785620054842,
+          "readAt": 1785620055145,
+          "lagMs": 303,
+          "position": 0.7319788234469544,
+          "displayDate": "April 5, 1912",
+          "featureCount": 392,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1911-01-01",
+          "requestedDate": "1912-04-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 3,
+          "moveAt": 1785620055145,
+          "readAt": 1785620055540,
+          "lagMs": 395,
+          "position": 0.7337370896292313,
+          "displayDate": "December 26, 1912",
+          "featureCount": 392,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1912-01-01",
+          "requestedDate": "1912-12-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 4,
+          "moveAt": 1785620055541,
+          "readAt": 1785620056050,
+          "lagMs": 509,
+          "position": 0.7354953558115082,
+          "displayDate": "October 2, 1913",
+          "featureCount": 392,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1912-01-01",
+          "requestedDate": "1913-10-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 5,
+          "moveAt": 1785620057252,
+          "readAt": 1785620057291,
+          "lagMs": 39,
+          "position": 0.7372536219937851,
+          "displayDate": "July 9, 1914",
+          "featureCount": 400,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1914-01-01",
+          "requestedDate": "1914-07-09",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 6,
+          "moveAt": 1785620057291,
+          "readAt": 1785620057594,
+          "lagMs": 303,
+          "position": 0.7390118881760619,
+          "displayDate": "March 31, 1915",
+          "featureCount": 404,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1914-01-01",
+          "requestedDate": "1915-03-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 7,
+          "moveAt": 1785620057594,
+          "readAt": 1785620057886,
+          "lagMs": 292,
+          "position": 0.7407701543583388,
+          "displayDate": "January 6, 1916",
+          "featureCount": 407,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1915-01-01",
+          "requestedDate": "1916-01-06",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 8,
+          "moveAt": 1785620057886,
+          "readAt": 1785620058126,
+          "lagMs": 240,
+          "position": 0.7425284205406156,
+          "displayDate": "September 27, 1916",
+          "featureCount": 408,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1915-01-01",
+          "requestedDate": "1916-09-27",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 9,
+          "moveAt": 1785620058126,
+          "readAt": 1785620058360,
+          "lagMs": 234,
+          "position": 0.7442866867228926,
+          "displayDate": "July 4, 1917",
+          "featureCount": 408,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1915-01-01",
+          "requestedDate": "1917-07-04",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 10,
+          "moveAt": 1785620059262,
+          "readAt": 1785620059305,
+          "lagMs": 43,
+          "position": 0.7460449529051694,
+          "displayDate": "March 26, 1918",
+          "featureCount": 410,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1918-01-01",
+          "requestedDate": "1918-03-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 11,
+          "moveAt": 1785620059305,
+          "readAt": 1785620059489,
+          "lagMs": 184,
+          "position": 0.7478032190874462,
+          "displayDate": "December 31, 1918",
+          "featureCount": 411,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1918-01-01",
+          "requestedDate": "1918-12-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 12,
+          "moveAt": 1785620059489,
+          "readAt": 1785620059761,
+          "lagMs": 272,
+          "position": 0.7495614852697231,
+          "displayDate": "October 8, 1919",
+          "featureCount": 412,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1918-01-01",
+          "requestedDate": "1919-10-08",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 13,
+          "moveAt": 1785620059761,
+          "readAt": 1785620060028,
+          "lagMs": 267,
+          "position": 0.7513197514519999,
+          "displayDate": "June 29, 1920",
+          "featureCount": 426,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1919-01-01",
+          "requestedDate": "1920-06-29",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 14,
+          "moveAt": 1785620060028,
+          "readAt": 1785620060296,
+          "lagMs": 268,
+          "position": 0.7530780176342768,
+          "displayDate": "April 5, 1921",
+          "featureCount": 428,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1920-01-01",
+          "requestedDate": "1921-04-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 15,
+          "moveAt": 1785620061200,
+          "readAt": 1785620061462,
+          "lagMs": 262,
+          "position": 0.7548362838165537,
+          "displayDate": "December 26, 1921",
+          "featureCount": 450,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1921-01-01",
+          "requestedDate": "1921-12-26",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 16,
+          "moveAt": 1785620061462,
+          "readAt": 1785620061501,
+          "lagMs": 39,
+          "position": 0.7565945499988306,
+          "displayDate": "October 2, 1922",
+          "featureCount": 450,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1922-01-01",
+          "requestedDate": "1922-10-02",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 17,
+          "moveAt": 1785620061501,
+          "readAt": 1785620061631,
+          "lagMs": 130,
+          "position": 0.7583528161811074,
+          "displayDate": "July 10, 1923",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1922-01-01",
+          "requestedDate": "1923-07-10",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 18,
+          "moveAt": 1785620061631,
+          "readAt": 1785620061894,
+          "lagMs": 263,
+          "position": 0.7601110823633843,
+          "displayDate": "March 31, 1924",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1923-01-01",
+          "requestedDate": "1924-03-31",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        },
+        {
+          "step": 19,
+          "moveAt": 1785620061894,
+          "readAt": 1785620062151,
+          "lagMs": 257,
+          "position": 0.7618693485456611,
+          "displayDate": "January 5, 1925",
+          "featureCount": 453,
+          "displayQuality": "atlas",
+          "displayedSnapshot": "1923-01-01",
+          "requestedDate": "1925-01-05",
+          "atlasState": "ready",
+          "atlasMetrics": {
+            "state": "ready",
+            "loadedEras": [
+              "1600-1799",
+              "1800-1899",
+              "1900-1949",
+              "1950+"
+            ],
+            "totalTransferBytes": 14610827,
+            "totalParseMs": 626.7000000011176,
+            "readyAt": 1552,
+            "error": null,
+            "snapshotCount": 157
+          },
+          "sampleNames": [
+            "New Zealand",
+            "French Polynesia",
+            "Brazil",
+            "Spain",
+            "Portugal",
+            "Italy/Sardinia"
+          ]
+        }
+      ],
+      "lagStats": {
+        "p50": 262,
+        "p95": 509,
+        "max": 509
+      },
+      "beforeRelease": {
+        "step": 19,
+        "moveAt": 1785620061894,
+        "readAt": 1785620062151,
+        "lagMs": 257,
+        "position": 0.7618693485456611,
+        "displayDate": "January 5, 1925",
+        "featureCount": 453,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1923-01-01",
+        "requestedDate": "1925-01-05",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "New Zealand",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal",
+          "Italy/Sardinia"
+        ]
+      },
+      "afterRelease50": {
+        "displayDate": "January 5, 1925",
+        "featureCount": 453,
+        "displayQuality": "atlas",
+        "displayedSnapshot": "1923-01-01",
+        "requestedDate": "1925-01-05",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "New Zealand",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal",
+          "Italy/Sardinia"
+        ],
+        "ms": 50
+      },
+      "afterRelease300": {
+        "displayDate": "January 5, 1925",
+        "featureCount": 460,
+        "displayQuality": "full",
+        "displayedSnapshot": "1923-01-01",
+        "requestedDate": "1925-01-05",
+        "atlasState": "ready",
+        "atlasMetrics": {
+          "state": "ready",
+          "loadedEras": [
+            "1600-1799",
+            "1800-1899",
+            "1900-1949",
+            "1950+"
+          ],
+          "totalTransferBytes": 14610827,
+          "totalParseMs": 626.7000000011176,
+          "readyAt": 1552,
+          "error": null,
+          "snapshotCount": 157
+        },
+        "sampleNames": [
+          "New Zealand",
+          "Fiji",
+          "French Polynesia",
+          "Brazil",
+          "Spain",
+          "Portugal"
+        ],
+        "ms": 300
+      }
+    }
+  },
+  "acceptance": {
+    "warmP95Target150": false,
+    "warmMaxGapTarget300": false,
+    "minVisibleUpdates5": true
+  }
+}

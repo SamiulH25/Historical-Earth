@@ -1,0 +1,367 @@
+[warning] [.WebGL-0x34b40015be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+
+[warning] [.WebGL-0x34b40015be00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+
+[warning] performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback.
+
+[warning] Image "gb" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ua" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "tr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "es" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "kr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "za" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "sa" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ru" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "pl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "pk" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ng" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "jp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "it" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ir" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "id" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "in" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "de" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "fr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "eg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gl" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "cn" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "au" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ve" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "us" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "mx" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "cu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "co" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "br" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ar" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ca" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[error] Failed to load resource: the server responded with a status of 404 ()
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+000A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0020 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+002D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0041 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0042 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0043 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0044 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0045 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0046 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0047 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0049 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+004F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0050 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0052 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0053 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0054 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0055 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0056 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0058 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0059 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+005A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0061 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0062 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0063 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0064 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0065 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0066 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0067 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0068 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0069 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006B locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+006F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0070 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0072 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0073 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0074 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0075 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0077 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0079 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+007A locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00B7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FA locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0076 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0078 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00ED locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+011F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0028 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0029 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0051 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0057 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "et-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "es-burgundy" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "kr-joseon" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "sardinia" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "naples" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "sicily" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "venice" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ir-safavid" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "in-mughal" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "tibet" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "mm" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "th-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "cn-ming" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gb-scotland" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gb-england" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "jp-mon" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "savoy" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "tr-ottoman" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ru-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "pl-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "fr-bourbon" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+002C locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0048 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "nl-prince" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "at-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "papal-states" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00F6 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "pt-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+0110 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Unable to load glyph range 30, 7680-7935. Rendering codepoint U+1EA1 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/7680-7935.pbf
+
+[warning] Unable to load glyph range 30, 7680-7935. Rendering codepoint U+1EC7 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/7680-7935.pbf
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+0142 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Image "parma" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "tuscany" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "modena" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E3 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 32, 8192-8447. Rendering codepoint U+2013 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/8192-8447.pbf
+
+[warning] Image "prussia" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00FC locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "fr-revolution" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gb-union-1707" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "fr-consulate" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0071 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "mq" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gp" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "baden" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "hanover" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "lombardy" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "wurttemberg" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "se-union" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E9 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "oyo" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "sokoto" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ashanti" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00F3 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "saxony" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "bavaria" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 2, 512-767. Rendering codepoint U+02BB locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/512-767.pbf
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+0101 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Image "at-austria-hungary" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "it-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "de-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "gr-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "hu-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+0027 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "fr-empire" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E5 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+0161 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Image "cs" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "yu" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ro-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+002F locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00EF locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] WebGL: too many errors, no more errors will be reported to the console for this context.
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+0130 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf
+
+[warning] Image "eg-kingdom" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00C9 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "es-franco" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "de-ww2" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+00E4 locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "de-west" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "de-east" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "de-ddr" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "su" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "ir-pahlavi" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 0, 0-255. Rendering codepoint U+002E locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/0-255.pbf
+
+[warning] Image "za-apartheid" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "cn-roc" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Image "in-british" could not be loaded. Please make sure you have added the image with map.addImage() or a "sprite" property in your style. You can provide missing images by listening for the "styleimagemissing" map event.
+
+[warning] Unable to load glyph range 1, 256-511. Rendering codepoint U+014D locally instead. Error: AJAXError:  (404): https://demotiles.maplibre.org/font/Open Sans Bold/256-511.pbf

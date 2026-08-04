@@ -1,5 +1,6 @@
 import type { FeatureCollection, Geometry } from 'geojson';
 import type { GovernmentType, PolityType } from '$lib/polity/governmentTypes';
+import type { WarMetadata } from '$lib/war/types';
 
 /** ISO 8601 calendar date, e.g. "2010-06-15" */
 export type ISODate = string;
@@ -63,6 +64,10 @@ export interface RichCardContent {
 	imageUrl?: string;
 	wikidataUrl?: string;
 	relatedEntityIds?: string[];
+	war?: WarMetadata;
+	warId?: string;
+	side?: string;
+	color?: string;
 }
 
 export interface GranularityRule {
@@ -84,6 +89,8 @@ export interface DataManifest {
 		entities: string;
 		granularity: string;
 		borders: BorderFileRef[];
+		warTheaters?: WarTheaterFileRef[];
+		warTheatersV2?: WarTheaterV2FileRef[];
 	};
 	entityCounts?: Record<string, number>;
 }
@@ -98,4 +105,15 @@ export interface DataSourceRef {
 export interface BorderFileRef {
 	date: ISODate;
 	path: string;
+}
+
+export interface WarTheaterFileRef {
+	warId: string;
+	path: string;
+}
+
+export interface WarTheaterV2FileRef {
+	warId: string;
+	path: string;
+	version: 2;
 }

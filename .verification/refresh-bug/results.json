@@ -1,0 +1,339 @@
+{
+  "results": [
+    {
+      "label": "1862-01-01",
+      "displayDate": "January 3, 1862",
+      "borders": {
+        "featureCount": 0,
+        "unionGeomSample": null,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "prevFillOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0,
+        "hasCurrentLayer": true,
+        "hasPrevLayer": true
+      },
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/refresh-bug/borders-1862-01-01.png"
+    },
+    {
+      "label": "1862-03-01",
+      "displayDate": "March 6, 1862",
+      "borders": {
+        "featureCount": 0,
+        "unionGeomSample": null,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "prevFillOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0,
+        "hasCurrentLayer": true,
+        "hasPrevLayer": true
+      },
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/refresh-bug/borders-1862-03-01.png"
+    },
+    {
+      "label": "1862-09-01",
+      "displayDate": "August 24, 1862",
+      "borders": {
+        "featureCount": 0,
+        "unionGeomSample": null,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "prevFillOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0,
+        "hasCurrentLayer": true,
+        "hasPrevLayer": true
+      },
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/refresh-bug/borders-1862-09-01.png"
+    },
+    {
+      "label": "1914-01-01",
+      "displayDate": "January 3, 1914",
+      "borders": {
+        "featureCount": 0,
+        "unionGeomSample": null,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "prevFillOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0,
+        "hasCurrentLayer": true,
+        "hasPrevLayer": true
+      },
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/refresh-bug/borders-1914-01-01.png"
+    },
+    {
+      "label": "1919-01-01",
+      "displayDate": "December 31, 1918",
+      "borders": {
+        "featureCount": 0,
+        "unionGeomSample": null,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "prevFillOpacity": [
+          "*",
+          [
+            "case",
+            [
+              "boolean",
+              [
+                "feature-state",
+                "hover"
+              ],
+              false
+            ],
+            0.65,
+            0.5
+          ],
+          0
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0,
+        "hasCurrentLayer": true,
+        "hasPrevLayer": true
+      },
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/refresh-bug/borders-1919-01-01.png"
+    }
+  ],
+  "beforeStep": {
+    "featureCount": 0,
+    "unionGeomSample": null,
+    "currentFillOpacity": [
+      "case",
+      [
+        "boolean",
+        [
+          "feature-state",
+          "hover"
+        ],
+        false
+      ],
+      0.65,
+      0.5
+    ],
+    "prevFillOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0
+    ],
+    "currentLineOpacity": 1,
+    "prevLineOpacity": 0,
+    "hasCurrentLayer": true,
+    "hasPrevLayer": true
+  },
+  "midStep": {
+    "featureCount": 0,
+    "unionGeomSample": null,
+    "currentFillOpacity": [
+      "case",
+      [
+        "boolean",
+        [
+          "feature-state",
+          "hover"
+        ],
+        false
+      ],
+      0.65,
+      0.5
+    ],
+    "prevFillOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0
+    ],
+    "currentLineOpacity": 1,
+    "prevLineOpacity": 0,
+    "hasCurrentLayer": true,
+    "hasPrevLayer": true
+  },
+  "afterStep": {
+    "featureCount": 0,
+    "unionGeomSample": null,
+    "currentFillOpacity": [
+      "case",
+      [
+        "boolean",
+        [
+          "feature-state",
+          "hover"
+        ],
+        false
+      ],
+      0.65,
+      0.5
+    ],
+    "prevFillOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0
+    ],
+    "currentLineOpacity": 1,
+    "prevLineOpacity": 0,
+    "hasCurrentLayer": true,
+    "hasPrevLayer": true
+  },
+  "card1860": {
+    "visible": false
+  },
+  "card1863": {
+    "visible": false
+  }
+}

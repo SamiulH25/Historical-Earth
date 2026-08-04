@@ -20,6 +20,14 @@ export function isColonialEraYear(year: number): boolean {
 	return year >= COLONIAL_ERA_FROM && year <= COLONIAL_ERA_TO;
 }
 
+/** Early-modern window (1600–1800) — the full range of overlap/metadata rules. */
+export const EARLY_MODERN_FROM = 1600;
+export const EARLY_MODERN_TO = 1800;
+
+export function isEarlyModernYear(year: number): boolean {
+	return year >= EARLY_MODERN_FROM && year <= EARLY_MODERN_TO;
+}
+
 /**
  * Parenthetical / alliance overlays and European metropole layers.
  * Always exclude in the Americas pipeline — use regional colonial polities instead.

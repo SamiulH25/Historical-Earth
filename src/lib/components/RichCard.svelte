@@ -3,9 +3,13 @@
 	import type { Map } from 'maplibre-gl';
 	import { formatGovernmentType } from '$lib/polity/governmentTypes';
 	import { computeCardPlacement, leaderPath } from '$lib/maplibre/cardPlacement';
+	import { getPickableCard, pickableRegistryVersion } from '$lib/layers/entityRegistry';
 	import { mapStore } from '$lib/stores/mapStore';
 	import { selectionStore } from '$lib/stores/selectionStore';
+	import { activeDate, isScrubbing } from '$lib/stores/timeStore';
 	import type { GeoAnchor } from '$lib/stores/selectionStore';
+	import { getLeaderYearFromDate } from '$lib/polity/leaders';
+	import { flagHeroUrlForPolity } from '$lib/polity/flags';
 
 	const CARD_WIDTH = 300;
 	const CARD_FALLBACK_HEIGHT = 280;
@@ -13,13 +17,31 @@
 	let selection = $state({
 		entityId: null as string | null,
 		card: null as import('$lib/layers/types').RichCardContent | null,
-		anchor: null as GeoAnchor | null
+		anchor: null as GeoAnchor | null,
+		map: null as Map | null
 	});
 
-	let map: Map | null = $state(null);
+	let globeMap: Map | null = $state(null);
 	let cardEl: HTMLElement | undefined = $state();
 	let placement = $state<ReturnType<typeof computeCardPlacement> | null>(null);
 	let leaderD = $state('');
+
+	const map = $derived(selection.map ?? globeMap);
+
+	const card = $derived.by(() => {
+		$activeDate;
+		$pickableRegistryVersion;
+		if (!selection.entityId) return null;
+		return getPickableCard(selection.entityId) ?? null;
+	});
+
+	const cardUpdating = $derived($isScrubbing && selection.entityId !== null);
+
+	const flagImageUrl = $derived.by(() => {
+		if (!card) return undefined;
+		const year = getLeaderYearFromDate($activeDate);
+		return flagHeroUrlForPolity({ name: card.title, year }) ?? card.imageUrl;
+	});
 
 	$effect(() => {
 		return selectionStore.subscribe((value) => {
@@ -29,7 +51,7 @@
 
 	$effect(() => {
 		return mapStore.subscribe((value) => {
-			map = value;
+			globeMap = value;
 		});
 	});
 
@@ -52,7 +74,7 @@
 	}
 
 	function updatePlacement() {
-		if (!selection.card || !selection.anchor) {
+		if (!card || !selection.anchor) {
 			placement = null;
 			leaderD = '';
 			return;
@@ -77,7 +99,7 @@
 	}
 
 	$effect(() => {
-		selection.card;
+		card;
 		selection.anchor;
 		map;
 		cardEl;
@@ -120,7 +142,6 @@
 	});
 
 	const metaParts = $derived.by(() => {
-		const card = selection.card;
 		if (!card) return [];
 		const parts: string[] = [];
 		if (card.dateLabel) parts.push(card.dateLabel);
@@ -131,7 +152,7 @@
 
 <svelte:window onkeydown={handleKeydown} />
 
-{#if selection.card && placement}
+{#if card && placement}
 	<div class="rich-card-layer" aria-hidden="false">
 		<svg class="leader-overlay" aria-hidden="true">
 			<path class="leader-glow" d={leaderD} />
@@ -154,15 +175,15 @@
 
 			<header class="card-header">
 				<div class="flag-medallion">
-					{#if selection.card.imageUrl}
-						<img src={selection.card.imageUrl} alt="" />
+					{#if flagImageUrl}
+						<img src={flagImageUrl} alt="" />
 					{:else}
 						<span class="flag-placeholder" aria-hidden="true">⌖</span>
 					{/if}
 				</div>
 
 				<div class="title-block">
-					<h2 id="rich-card-title">{selection.card.title}</h2>
+					<h2 id="rich-card-title">{card.title}</h2>
 					{#if metaParts.length > 0}
 						<p class="meta-row">
 							{#each metaParts as part, i (part)}
@@ -179,21 +200,24 @@
 			</header>
 
 			<div class="card-body">
-				{#if selection.card.leaderName}
+				{#if cardUpdating}
+					<p class="card-updating" role="status">Updating borders…</p>
+				{/if}
+				{#if card.leaderName}
 					<div class="leader-panel">
 						<span class="leader-label">Leader</span>
 						<span class="leader-name">
-							{selection.card.leaderTitle ? `${selection.card.leaderTitle} ` : ''}{selection.card.leaderName}
+							{card.leaderTitle ? `${card.leaderTitle} ` : ''}{card.leaderName}
 						</span>
 					</div>
 				{/if}
 
-				<p class="summary">{selection.card.summary}</p>
+				<p class="summary">{card.summary}</p>
 
-				{#if selection.card.wikidataUrl}
+				{#if card.wikidataUrl}
 					<a
 						class="wikidata-link"
-						href={selection.card.wikidataUrl}
+						href={card.wikidataUrl}
 						target="_blank"
 						rel="noopener noreferrer"
 					>
@@ -399,6 +423,16 @@
 		font-weight: 550;
 		line-height: 1.35;
 		color: #e8eaed;
+	}
+
+	.card-updating {
+		margin: 0 0 0.65rem;
+		padding: 0.35rem 0.55rem;
+		border-radius: 6px;
+		font-size: 0.78rem;
+		font-weight: 600;
+		color: #c5a059;
+		background: rgba(197, 160, 89, 0.12);
 	}
 
 	.summary {

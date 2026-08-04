@@ -42,6 +42,39 @@ export const geoJsonFeatureCollectionSchema = z.object({
 	features: z.array(geoJsonFeatureSchema)
 });
 
+const theaterBBoxSchema = z.tuple([
+	z.number().min(-180).max(180),
+	z.number().min(-90).max(90),
+	z.number().min(-180).max(180),
+	z.number().min(-90).max(90)
+]);
+
+const warBelligerentSchema = z.object({
+	side: z.string().min(1),
+	name: z.string().min(1),
+	color: z.string().regex(/^#[0-9a-fA-F]{6}$/)
+});
+
+const warPhaseSchema = z.object({
+	id: z.string().min(1),
+	name: z.string().min(1),
+	start: isoDateSchema,
+	end: isoDateSchema,
+	summary: z.string().optional()
+});
+
+const warMetadataSchema = z.object({
+	theater: z.object({
+		bbox: theaterBBoxSchema,
+		label: z.string().optional()
+	}),
+	belligerents: z.array(warBelligerentSchema).min(2),
+	phases: z.array(warPhaseSchema).min(1),
+	stepDays: z.number().int().positive(),
+	battleEntityIds: z.array(z.string()).optional(),
+	frontEntityIds: z.array(z.string()).optional()
+});
+
 export const richCardContentSchema = z.object({
 	title: z.string().min(1),
 	summary: z.string().min(1),
@@ -52,7 +85,11 @@ export const richCardContentSchema = z.object({
 	leaderTitle: z.string().min(1).optional(),
 	imageUrl: z.string().url().optional(),
 	wikidataUrl: z.string().url().optional(),
-	relatedEntityIds: z.array(z.string()).optional()
+	relatedEntityIds: z.array(z.string()).optional(),
+	war: warMetadataSchema.optional(),
+	warId: z.string().min(1).optional(),
+	side: z.string().min(1).optional(),
+	color: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional()
 }) satisfies z.ZodType<RichCardContent>;
 
 export const mapEntityTypeSchema = z.enum([
@@ -61,7 +98,10 @@ export const mapEntityTypeSchema = z.enum([
 	'event',
 	'leader',
 	'route',
-	'geography'
+	'geography',
+	'war',
+	'battle',
+	'front'
 ]);
 
 export const mapEntitySchema = z.object({
@@ -106,6 +146,17 @@ const borderFileRefSchema = z.object({
 	path: z.string().min(1)
 });
 
+const warTheaterFileRefSchema = z.object({
+	warId: z.string().min(1),
+	path: z.string().min(1)
+});
+
+const warTheaterV2FileRefSchema = z.object({
+	warId: z.string().min(1),
+	path: z.string().min(1),
+	version: z.literal(2)
+});
+
 export const dataManifestSchema = z.object({
 	version: z.string().min(1),
 	generatedAt: z.string().datetime(),
@@ -118,7 +169,9 @@ export const dataManifestSchema = z.object({
 	files: z.object({
 		entities: z.string().min(1),
 		granularity: z.string().min(1),
-		borders: z.array(borderFileRefSchema)
+		borders: z.array(borderFileRefSchema),
+		warTheaters: z.array(warTheaterFileRefSchema).optional(),
+		warTheatersV2: z.array(warTheaterV2FileRefSchema).optional()
 	}),
 	entityCounts: z.record(z.string(), z.number().int().nonnegative()).optional()
 }) satisfies z.ZodType<DataManifest>;

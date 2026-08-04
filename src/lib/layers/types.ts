@@ -1,5 +1,7 @@
 /** Layer-local types aligned with docs/IMPLEMENTATION.md — Phase 2 may formalize these later. */
 
+import type { WarMetadata } from '$lib/war/types';
+
 export type ISODate = string;
 
 export interface RichCardContent {
@@ -12,11 +14,16 @@ export interface RichCardContent {
 	leaderTitle?: string;
 	imageUrl?: string;
 	wikidataUrl?: string;
+	war?: WarMetadata;
+	warId?: string;
+	side?: string;
+	color?: string;
+	relatedEntityIds?: string[];
 }
 
 export interface MapEntity {
 	id: string;
-	type: 'city' | 'conflict' | 'event' | 'leader' | 'route' | 'geography';
+	type: 'city' | 'conflict' | 'event' | 'leader' | 'route' | 'geography' | 'war' | 'battle' | 'front';
 	name: string;
 	position: { lon: number; lat: number };
 	geometry?: GeoJSON.Geometry;

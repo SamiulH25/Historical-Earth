@@ -108,7 +108,14 @@ const NA_POLITY_METADATA: Record<string, PolityMetadata> = {
 
 	// Historical polities (scenario overlays)
 	CSA: { governmentType: 'federation', polityType: 'confederacy' },
-	TX: { governmentType: 'republic', polityType: 'nation' }
+	TX: { governmentType: 'republic', polityType: 'nation' },
+	// WW2 occupation zones (scenario overlays)
+	VFR: { governmentType: 'republic', polityType: 'nation' },
+	GOF: { governmentType: 'monarchy', polityType: 'territory' },
+	GOP: { governmentType: 'monarchy', polityType: 'territory' },
+	SOP: { governmentType: 'republic', polityType: 'territory' },
+	RSI: { governmentType: 'republic', polityType: 'nation' },
+	ITK: { governmentType: 'monarchy', polityType: 'kingdom' }
 };
 
 const POLITY_METADATA: Record<string, PolityMetadata> = {

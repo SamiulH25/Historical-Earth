@@ -21,7 +21,8 @@ const CLIOPATRIA_DISPLAY_NAMES: Record<string, string> = {
 	'Commonwealth of The Bahamas': 'Bahamas',
 	'Commonwealth of Dominica': 'Dominica',
 	'Saint Vincent': 'Saint Vincent and the Grenadines',
-	'Saint Kitts': 'Saint Kitts and Nevis'
+	'Saint Kitts': 'Saint Kitts and Nevis',
+	'Kongldom of Hawaii': 'United States'
 };
 
 export function formatPolityDisplayName(name: string): string {

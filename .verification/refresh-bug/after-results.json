@@ -1,0 +1,154 @@
+{
+  "results": [
+    {
+      "label": "1862-01-01",
+      "displayDate": "January 3, 1862",
+      "borders": {
+        "featureCount": 210,
+        "hasCSA": true,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0
+      }
+    },
+    {
+      "label": "1862-09-01",
+      "displayDate": "August 24, 1862",
+      "borders": {
+        "featureCount": 210,
+        "hasCSA": true,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0
+      }
+    },
+    {
+      "label": "1914-01-01",
+      "displayDate": "January 3, 1914",
+      "borders": {
+        "featureCount": 136,
+        "hasCSA": false,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0
+      }
+    },
+    {
+      "label": "1919-01-01",
+      "displayDate": "December 31, 1918",
+      "borders": {
+        "featureCount": 139,
+        "hasCSA": false,
+        "currentFillOpacity": [
+          "case",
+          [
+            "boolean",
+            [
+              "feature-state",
+              "hover"
+            ],
+            false
+          ],
+          0.65,
+          0.5
+        ],
+        "currentLineOpacity": 1,
+        "prevLineOpacity": 0
+      }
+    }
+  ],
+  "midStep": {
+    "featureCount": 211,
+    "hasCSA": true,
+    "currentFillOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0
+    ],
+    "currentLineOpacity": 0,
+    "prevLineOpacity": 1
+  },
+  "afterStep": {
+    "featureCount": 211,
+    "hasCSA": true,
+    "currentFillOpacity": [
+      "*",
+      [
+        "case",
+        [
+          "boolean",
+          [
+            "feature-state",
+            "hover"
+          ],
+          false
+        ],
+        0.65,
+        0.5
+      ],
+      0.9515131462154052
+    ],
+    "currentLineOpacity": 0.9515131462154052,
+    "prevLineOpacity": 0.04848685378459483
+  },
+  "card1860": {
+    "visible": true,
+    "title": "United Kingdom of Great Britain and Ireland",
+    "leader": "Prime Minister Henry John Temple",
+    "meta": "Borders · 1860· Constitutional Monarchy"
+  },
+  "card1863": {
+    "visible": true,
+    "title": "United Kingdom of Great Britain and Ireland",
+    "leader": "Prime Minister Henry John Temple",
+    "meta": "Borders · 1863· Constitutional Monarchy"
+  }
+}

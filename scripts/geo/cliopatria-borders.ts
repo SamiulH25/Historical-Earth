@@ -11,13 +11,14 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import { AMERICAS_BBOX } from './americas-bbox.js';
 import { getPolityMetadata, type PolityType } from './government-types.js';
 import { getLeaderForYear } from './polity-leaders.js';
 import { getCliopatriaCacheMtime, loadCliopatriaPolities } from './fetch-cliopatria.js';
 import { filterCliopatriaFeatures } from './cliopatria-filters.js';
 import { loadLabelAnchors, resolveLabelCentroid } from './label-anchors.js';
+import { correctMislabeledHawaiiPolityName } from './hawaii-polity-correction.js';
 
 const PICK_ID_PREFIX = 'polity:';
 
@@ -251,7 +252,7 @@ function annotateCliopatriaFeature(
 	labelAnchors: Record<string, [number, number]>
 ): Feature {
 	const props = feature.properties as CliopatriaProperties;
-	const rawName = props.Name;
+	const rawName = correctMislabeledHawaiiPolityName(props.Name, feature);
 	const displayName = formatPolityDisplayName(rawName);
 	const wikidataId = props.Wikidata?.trim() || undefined;
 	const countryCode = inferCountryCode(rawName, wikidataId);
@@ -296,7 +297,7 @@ function annotateCliopatriaFeature(
 			simplified: true,
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: CLIOPATRIA_SOURCE_ID,
-			flagId: countryCode ? flagIdForCountryCode(countryCode) : undefined,
+			flagId: flagIdForPolity({ countryCode, name: rawName, year }),
 			wikidataId,
 			wikidataUrl,
 			wikipediaUrl,

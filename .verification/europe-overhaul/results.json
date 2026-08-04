@@ -1,0 +1,137 @@
+{
+  "generatedAt": "2026-08-03T02:39:48.219Z",
+  "baseUrl": "http://localhost:5173/",
+  "phase1": {
+    "data:build": { "pass": true, "note": "Full build completed; 159 snapshots, 19 wars, 2040 battles" },
+    "data:validate": { "pass": true, "note": "All static data files passed" },
+    "data:overlaps": { "pass": true, "note": "25 snapshots, 0 overlap violations" },
+    "test": { "pass": true, "tests": 211, "testFiles": 36 },
+    "check": { "pass": true, "note": "svelte-check 0 errors" }
+  },
+  "checks": {
+    "A-1600-france-bourbon": {
+      "pass": true,
+      "notes": "France label uses fr-bourbon with map image",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1600-europe.png"
+    },
+    "A-1600-ming-flag": {
+      "pass": true,
+      "notes": "cn-ming flag or Ming polity visible",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1600-china.png"
+    },
+    "A-1600-no-hre-bavaria-double": {
+      "pass": true,
+      "notes": "HRE=false, Bavaria=false (no double-render)",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1600-europe.png"
+    },
+    "A-1648-westphalia-snapshot": {
+      "pass": true,
+      "notes": "Snapshot 1648-10-24 loaded (96 borders)",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1648-10-24-westphalia.png"
+    },
+    "A-1700-france-leader": {
+      "pass": true,
+      "notes": "France label subtext: Monarchy",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1700-france-leaders.png"
+    },
+    "A-1800-single-france": {
+      "pass": false,
+      "notes": "snapshot=1800-01-01; France polities: 4",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1800-europe.png"
+    },
+    "A-1800-polity-count": {
+      "pass": false,
+      "notes": "snapshot=1800-01-01; border count: 122",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1800-europe.png"
+    },
+    "A-1800-no-tribal-noise": {
+      "pass": true,
+      "notes": "No tribal sliver labels",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/A-1800-north-america.png"
+    },
+    "B-1815-post-napoleonic": {
+      "pass": true,
+      "notes": "Snapshot loaded; central European powers present",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/B-1815-06-09-post-napoleonic.png"
+    },
+    "B-1871-unified-germany": {
+      "pass": true,
+      "notes": "Unified Germany polity visible",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/B-1871-01-18-germany.png"
+    },
+    "B-1918-1920-transitions": {
+      "pass": true,
+      "notes": "Snapshots 1918-11-11 → 1919-06-28 → 1919-06-28; counts 134 → 135 → 135; Poland all dates=true; Austria/Hungary separate=true",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/B-1920-06-04-transition.png"
+    },
+    "C-1938-vs-1939-poland": {
+      "pass": true,
+      "notes": "1938 Poland=true; 1939 Slovakia=true, partitioned=true",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/C-1939-09-01-poland-partition.png"
+    },
+    "C-1940-vichy-france": {
+      "pass": true,
+      "notes": "Vichy=true; Belgium independent=false, Netherlands independent=false",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/C-1940-06-22-vichy.png"
+    },
+    "C-1943-italy-split": {
+      "pass": true,
+      "notes": "RSI=true, ITK/Kingdom=true; snapshot=1943-09-08",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/C-1943-09-08-italy-split.png"
+    },
+    "C-1944-1945-liberation": {
+      "pass": true,
+      "notes": "1944 France=true, no Vichy=true; 1945 Germany partition/defeat=true",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/C-1945-05-08-post-war.png"
+    },
+    "D-1645-english-civil-war-prompt": {
+      "pass": true,
+      "notes": "Prompt: \"English Civil War\"",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1645-war-prompt.png"
+    },
+    "D-1645-dismiss-thirty-years-fallback": {
+      "pass": true,
+      "notes": "After dismiss: \"Thirty Years' War\"",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1645-dismiss-fallback.png"
+    },
+    "D-1705-spanish-succession": {
+      "pass": true,
+      "notes": "Prompt: \"War of the Spanish Succession\"",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1705-spanish-succession.png"
+    },
+    "D-1866-austro-prussian": {
+      "pass": false,
+      "notes": "Prompt: \"Wars of Italian Unification\"",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1866-austro-prussian.png"
+    },
+    "D-1916-ww1-enter-war-mode": {
+      "pass": true,
+      "notes": "Battles=90, fronts=4, phase ticks=4",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1916-ww1-war-mode.png"
+    },
+    "D-1916-ww1-western-front": {
+      "pass": true,
+      "notes": "Front extent lon 2.5–7.0, lat 47.5–51.0",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1916-ww1-war-mode.png"
+    },
+    "D-ww1-front-updates-on-scrub": {
+      "pass": true,
+      "notes": "1915 fronts: Western Front — 1916, Western Front — 1916; 1918: Western Front — post-Spring Offensive (Jul 1918), Western Front — post-Spring Offensive (Jul 1918)",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-ww1-front-scrub.png"
+    },
+    "D-1943-ww2-battles": {
+      "pass": false,
+      "notes": "Battles=102; Stalingrad by name: none; geo: none",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-1943-ww2-stalingrad.png"
+    },
+    "D-exit-war-global-timeline": {
+      "pass": true,
+      "notes": "War timeline=false, war panel=false",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/D-exit-war-global-timeline.png"
+    }
+  },
+  "consoleErrorCount": 184,
+  "pageErrorCount": 0,
+  "pageErrors": [],
+  "overallPass": false
+}

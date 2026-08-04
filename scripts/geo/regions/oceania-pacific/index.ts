@@ -11,6 +11,10 @@ import type { RegionalCurationBundle } from '../merge.js';
 const bundle: RegionalCurationBundle = {
 	border: {
 		nameCountryCode: {
+			// Colonial Australia (pre-1901 basemap polities)
+			'New South Wales': 'AU',
+			'New South Wales (UK)': 'AU',
+			"Van Diemen's Land": 'AU',
 			// French Pacific territories (stable overseas collectivities)
 			'New Caledonia': 'NC',
 			'New Caledonia (France)': 'NC',

@@ -290,7 +290,8 @@ export function prepareBorderFeatures(
 	features: Feature[],
 	options: PrepareBorderFeaturesOptions = {}
 ): Feature[] {
-	const sanitized = dedupeBorderFeatures(sanitizeBorderFeatures(features));
+	const merged = mergeTerritoriesByCountryCode(sanitizeBorderFeatures(features));
+	const sanitized = dedupeBorderFeatures(merged);
 	if (!options.excludeAmericasSlivers) return sanitized;
 	return sanitized.filter((feature) => !isExcludedAmericasPolity(feature));
 }

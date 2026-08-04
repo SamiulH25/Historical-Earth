@@ -1,5 +1,5 @@
 import { simplify, type Feature, type FeatureCollection } from '@turf/turf';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import { CSHAPES_FROM, CSHAPES_TO } from './border-era.js';
 import { resolveCShapesCountryCode } from './cshapes-codes.js';
@@ -40,19 +40,24 @@ export function clearCShapesBuildCache(): void {
 	cachedCollection = null;
 }
 
-function jan1Ordinal(year: number): number {
-	return year * 10_000 + 101;
-}
-
 function dateOrdinal(y: number, m: number, d: number): number {
 	return y * 10_000 + (m || 1) * 100 + (d || 1);
 }
 
 /** True when the CShapes polygon is valid on January 1 of `year`. */
 export function isCShapesActiveOnJan1(props: CShapesProperties, year: number): boolean {
+	return isCShapesActiveOnDate(props, `${year}-01-01`);
+}
+
+/** True when the CShapes polygon is valid on the given ISO date (YYYY-MM-DD). */
+export function isCShapesActiveOnDate(props: CShapesProperties, date: string): boolean {
+	const [yearStr, monthStr, dayStr] = date.split('-');
+	const year = Number.parseInt(yearStr, 10);
+	const month = Number.parseInt(monthStr, 10);
+	const day = Number.parseInt(dayStr, 10);
 	const start = dateOrdinal(props.gwsyear ?? 1886, props.gwsmonth ?? 1, props.gwsday ?? 1);
 	const end = dateOrdinal(props.gweyear ?? 9999, props.gwemonth ?? 12, props.gweday ?? 31);
-	const target = jan1Ordinal(year);
+	const target = dateOrdinal(year, month, day);
 	return start <= target && end >= target;
 }
 
@@ -112,7 +117,7 @@ function annotateCShapesFeature(
 			simplified: true,
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: CSHAPES_SOURCE_ID,
-			flagId: curated ? flagIdForCountryCode(countryCode!, year) : undefined,
+			flagId: flagIdForPolity({ countryCode, name: rawName, year }),
 			cshapesGwcode: props.gwcode,
 			cshapesStatus: props.status
 		}
@@ -121,17 +126,19 @@ function annotateCShapesFeature(
 
 export async function buildCShapesBorderFeatures(
 	year: number,
-	labelAnchors: Record<string, [number, number]>
+	labelAnchors: Record<string, [number, number]>,
+	date?: string
 ): Promise<Feature[]> {
 	const collection = await ensureCShapesCache();
 	const merged = await loadMergedRegionalData();
 	const nameCountryCode = merged.nameCountryCode;
+	const snapshotDate = date ?? `${year}-01-01`;
 
 	const features: Feature[] = [];
 	for (const raw of collection.features) {
 		const props = raw.properties as CShapesProperties | null;
 		if (!props?.cntry_name || !raw.geometry) continue;
-		if (!isCShapesActiveOnJan1(props, year)) continue;
+		if (!isCShapesActiveOnDate(props, snapshotDate)) continue;
 
 		const countryCode = resolveCShapesCountryCode(
 			props.cntry_name,

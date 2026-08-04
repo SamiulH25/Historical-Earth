@@ -1,0 +1,3108 @@
+{
+  "scenarios": [
+    {
+      "date": "1600-06-01",
+      "tag": "1600",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 20,
+          "viewportEligibleNames": [
+            "Ayutthaya",
+            "Burmese kingdoms",
+            "Cuba (Spain)",
+            "Denmark-Norway",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Habsburg Monarchy",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Poland-Llituania",
+            "Portugal",
+            "Portuguese Ceylon",
+            "Prussia",
+            "Safavid Empire",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "renderedCount": 15,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Habsburg Monarchy",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Poland-Llituania",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "rendered": [
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Poland-Llituania",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Monarchy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 16,
+          "viewportEligibleNames": [
+            "Denmark-Norway",
+            "England and Ireland",
+            "France",
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Poland-Llituania",
+            "Portugal",
+            "Prussia",
+            "Savoy",
+            "Scotland",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "renderedCount": 15,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "England and Ireland",
+            "France",
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Ottoman Empire",
+            "Papal States",
+            "Poland-Llituania",
+            "Portugal",
+            "Prussia",
+            "Savoy",
+            "Scotland",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Poland-Llituania",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Monarchy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Scotland",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Savoy",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Habsburg Netherlands",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 4,
+          "viewportEligibleNames": [
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Poland-Llituania",
+            "Swiss Confederation"
+          ],
+          "renderedCount": 3,
+          "uniqueRenderedNames": [
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Poland-Llituania"
+          ],
+          "rendered": [
+            {
+              "name": "Poland-Llituania",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Monarchy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Netherlands",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 18,
+          "viewportEligibleNames": [
+            "Burmese kingdoms",
+            "Denmark-Norway",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Habsburg Monarchy",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Poland-Llituania",
+            "Portugal",
+            "Portuguese Ceylon",
+            "Prussia",
+            "Safavid Empire",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Habsburg Monarchy",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Poland-Llituania",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "rendered": [
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Poland-Llituania",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Monarchy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 14,
+          "viewportEligibleNames": [
+            "France",
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Poland-Llituania",
+            "Portugal",
+            "Safavid Empire",
+            "Savoy",
+            "Spain",
+            "Swiss Confederation",
+            "Venice",
+            "Watassid Morocco"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "France",
+            "Habsburg Monarchy",
+            "Habsburg Netherlands",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Poland-Llituania",
+            "Portugal",
+            "Savoy",
+            "Spain",
+            "Swiss Confederation",
+            "Venice",
+            "Watassid Morocco"
+          ],
+          "rendered": [
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Poland-Llituania",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Habsburg Monarchy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Savoy",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Habsburg Netherlands",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Watassid Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 40,
+          "viewportEligibleCount": 5,
+          "viewportEligibleNames": [
+            "Naples",
+            "Papal States",
+            "Sardinia",
+            "Savoy",
+            "Venice"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Naples",
+            "Papal States",
+            "Sardinia",
+            "Savoy",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Savoy",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Sardinia",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1600-italy-z6.png"
+        }
+      ]
+    },
+    {
+      "date": "1700-06-01",
+      "tag": "1700",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 19,
+          "viewportEligibleNames": [
+            "Ayutthaya",
+            "Cuba (Spain)",
+            "Denmark-Norway",
+            "Dutch Republic",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "New France",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "renderedCount": 16,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "New France",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "rendered": [
+            {
+              "name": "New France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 14,
+          "viewportEligibleNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "England and Ireland",
+            "France",
+            "Luxembourg",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "England and Ireland",
+            "France",
+            "Luxembourg",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Luxembourg",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 4,
+          "viewportEligibleNames": [
+            "Dutch Republic",
+            "Luxembourg",
+            "Polish–Lithuanian Commonwealth",
+            "Swiss Confederation"
+          ],
+          "renderedCount": 3,
+          "uniqueRenderedNames": [
+            "Dutch Republic",
+            "Luxembourg",
+            "Polish–Lithuanian Commonwealth"
+          ],
+          "rendered": [
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Luxembourg",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 17,
+          "viewportEligibleNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "New France",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "renderedCount": 14,
+          "uniqueRenderedNames": [
+            "Dutch Republic",
+            "England and Ireland",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "New France",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy"
+          ],
+          "rendered": [
+            {
+              "name": "New France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "England and Ireland",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 13,
+          "viewportEligibleNames": [
+            "Dutch Republic",
+            "France",
+            "Luxembourg",
+            "Morocco",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Safavid Empire",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "renderedCount": 12,
+          "uniqueRenderedNames": [
+            "Dutch Republic",
+            "France",
+            "Luxembourg",
+            "Morocco",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Spain",
+            "Swiss Confederation",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Luxembourg",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 55,
+          "viewportEligibleCount": 6,
+          "viewportEligibleNames": [
+            "Naples",
+            "Papal States",
+            "Sardinia",
+            "Sardinia-Piedmont",
+            "Tuscany",
+            "Venice"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Naples",
+            "Sardinia",
+            "Sardinia-Piedmont",
+            "Tuscany",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Sardinia-Piedmont",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Tuscany",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Sardinia",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-italy-z6.png"
+        }
+      ]
+    },
+    {
+      "date": "1750-06-01",
+      "tag": "1750",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 19,
+          "viewportEligibleNames": [
+            "Ayutthaya",
+            "Cuba (Spain)",
+            "Denmark-Norway",
+            "Dutch Republic",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Santo Domingo (Spain)",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy",
+            "United Kingdom"
+          ],
+          "renderedCount": 15,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 15,
+          "viewportEligibleNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "France",
+            "Hanover",
+            "Kingdom of Ireland",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Spain",
+            "Swiss Confederation",
+            "United Kingdom",
+            "Venice"
+          ],
+          "renderedCount": 14,
+          "uniqueRenderedNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "France",
+            "Hanover",
+            "Kingdom of Ireland",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Spain",
+            "Swiss Confederation",
+            "United Kingdom",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Ireland",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 6,
+          "viewportEligibleNames": [
+            "Austrian Netherlands",
+            "Baden",
+            "Dutch Republic",
+            "Hanover",
+            "Polish–Lithuanian Commonwealth",
+            "Swiss Confederation"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Austrian Netherlands",
+            "Baden",
+            "Dutch Republic",
+            "Hanover",
+            "Polish–Lithuanian Commonwealth"
+          ],
+          "rendered": [
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Austrian Netherlands",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Baden",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 17,
+          "viewportEligibleNames": [
+            "Denmark-Norway",
+            "Dutch Republic",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Prussia",
+            "Safavid Empire",
+            "Santo Domingo (Spain)",
+            "Shan states",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy",
+            "United Kingdom"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "Dutch Republic",
+            "Ethiopian Empire",
+            "France",
+            "Mughal Empire",
+            "Ottoman Empire",
+            "Polish–Lithuanian Commonwealth",
+            "Prussia",
+            "Safavid Empire",
+            "Spain",
+            "Sweden",
+            "Tibet",
+            "Tsardom of Muscovy",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tsardom of Muscovy",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Mughal Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Safavid Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Tibet",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 17,
+          "viewportEligibleNames": [
+            "Algiers",
+            "Dutch Republic",
+            "Egypt",
+            "France",
+            "Hanover",
+            "Morocco",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Safavid Empire",
+            "Spain",
+            "Swiss Confederation",
+            "Tripolitania",
+            "Tunis",
+            "Venice"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "Dutch Republic",
+            "France",
+            "Hanover",
+            "Morocco",
+            "Naples",
+            "Ottoman Empire",
+            "Papal States",
+            "Polish–Lithuanian Commonwealth",
+            "Portugal",
+            "Spain",
+            "Swiss Confederation",
+            "Tunis",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Polish–Lithuanian Commonwealth",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch Republic",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Swiss Confederation",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Tunis",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 79,
+          "viewportEligibleCount": 6,
+          "viewportEligibleNames": [
+            "Naples",
+            "Papal States",
+            "Sardinia",
+            "Sardinia-Piedmont",
+            "Tuscany",
+            "Venice"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Naples",
+            "Sardinia",
+            "Sardinia-Piedmont",
+            "Tuscany",
+            "Venice"
+          ],
+          "rendered": [
+            {
+              "name": "Venice",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Naples",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Sardinia-Piedmont",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Tuscany",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Sardinia",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1750-italy-z6.png"
+        }
+      ]
+    },
+    {
+      "date": "1800-06-01",
+      "tag": "1800",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 22,
+          "viewportEligibleNames": [
+            "Acadian Peninsula (UK)",
+            "Denmark-Norway",
+            "Dutch settlements",
+            "Ethiopian Empire",
+            "France",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Maratha Confederacy",
+            "Nejd",
+            "Nizam's Dominions",
+            "Ottoman Empire",
+            "Oudh",
+            "Portugal",
+            "Prussia",
+            "Rajputs",
+            "Russian Empire",
+            "Siam",
+            "Sikhs",
+            "Spain",
+            "Sweden",
+            "Travancore",
+            "United Kingdom"
+          ],
+          "renderedCount": 18,
+          "uniqueRenderedNames": [
+            "Acadian Peninsula (UK)",
+            "Denmark-Norway",
+            "Dutch settlements",
+            "Ethiopian Empire",
+            "France",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Nejd",
+            "Nizam's Dominions",
+            "Ottoman Empire",
+            "Oudh",
+            "Portugal",
+            "Prussia",
+            "Rajputs",
+            "Russian Empire",
+            "Spain",
+            "Sweden",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "Acadian Peninsula (UK)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch settlements",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Russian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of the Two Sicilies",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Rajputs",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Oudh",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nizam's Dominions",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nejd",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 16,
+          "viewportEligibleNames": [
+            "Bavaria",
+            "Denmark-Norway",
+            "Dutch settlements",
+            "France",
+            "Hanover",
+            "Kingdom of Georgia",
+            "Kingdom of Ireland",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Ottoman Empire",
+            "Papal States",
+            "Portugal",
+            "Prussia",
+            "Saxony",
+            "Spain",
+            "United Kingdom"
+          ],
+          "renderedCount": 15,
+          "uniqueRenderedNames": [
+            "Bavaria",
+            "Denmark-Norway",
+            "Dutch settlements",
+            "France",
+            "Hanover",
+            "Kingdom of Georgia",
+            "Kingdom of Ireland",
+            "Kingdom of Sardinia",
+            "Ottoman Empire",
+            "Papal States",
+            "Portugal",
+            "Prussia",
+            "Saxony",
+            "Spain",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "Denmark-Norway",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch settlements",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Ireland",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Saxony",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Bavaria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Kingdom of Georgia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 9,
+          "viewportEligibleNames": [
+            "Austrian Netherlands",
+            "Baden",
+            "Bavaria",
+            "Dutch settlements",
+            "Hanover",
+            "Helvetic Republic",
+            "Prussia",
+            "Saxony",
+            "Württemberg"
+          ],
+          "renderedCount": 7,
+          "uniqueRenderedNames": [
+            "Austrian Netherlands",
+            "Baden",
+            "Bavaria",
+            "Dutch settlements",
+            "Hanover",
+            "Prussia",
+            "Saxony"
+          ],
+          "rendered": [
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch settlements",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Saxony",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Bavaria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Austrian Netherlands",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Baden",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 22,
+          "viewportEligibleNames": [
+            "Acadian Peninsula (UK)",
+            "Denmark-Norway",
+            "Dutch settlements",
+            "Ethiopian Empire",
+            "France",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Maratha Confederacy",
+            "Nejd",
+            "Nizam's Dominions",
+            "Ottoman Empire",
+            "Oudh",
+            "Portugal",
+            "Prussia",
+            "Rajputs",
+            "Russian Empire",
+            "Sikhs",
+            "Spain",
+            "Sweden",
+            "Travancore",
+            "United Kingdom",
+            "Vice-Royalty of New Granada"
+          ],
+          "renderedCount": 17,
+          "uniqueRenderedNames": [
+            "Acadian Peninsula (UK)",
+            "Dutch settlements",
+            "Ethiopian Empire",
+            "France",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Nejd",
+            "Nizam's Dominions",
+            "Ottoman Empire",
+            "Oudh",
+            "Prussia",
+            "Rajputs",
+            "Russian Empire",
+            "Spain",
+            "Sweden",
+            "Travancore",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "Acadian Peninsula (UK)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch settlements",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Russian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of the Two Sicilies",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopian Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Rajputs",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Oudh",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nizam's Dominions",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Travancore",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nejd",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 19,
+          "viewportEligibleNames": [
+            "Algiers",
+            "Bavaria",
+            "Dutch settlements",
+            "France",
+            "Hanover",
+            "Kingdom of Georgia",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Morocco",
+            "Nejd",
+            "Ottoman Empire",
+            "Papal States",
+            "Persia",
+            "Portugal",
+            "Prussia",
+            "Saxony",
+            "Spain",
+            "Tripolitania",
+            "Tunis"
+          ],
+          "renderedCount": 16,
+          "uniqueRenderedNames": [
+            "Bavaria",
+            "Dutch settlements",
+            "France",
+            "Hanover",
+            "Kingdom of Georgia",
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Morocco",
+            "Nejd",
+            "Ottoman Empire",
+            "Papal States",
+            "Portugal",
+            "Prussia",
+            "Saxony",
+            "Spain",
+            "Tunis"
+          ],
+          "rendered": [
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Dutch settlements",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Prussia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of the Two Sicilies",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ottoman Empire",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nejd",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Saxony",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Bavaria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Papal States",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Hanover",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Kingdom of Georgia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Tunis",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 84,
+          "viewportEligibleCount": 6,
+          "viewportEligibleNames": [
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Lombardy",
+            "Papal States",
+            "Tuscany",
+            "Venetia"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Kingdom of Sardinia",
+            "Kingdom of the Two Sicilies",
+            "Lombardy",
+            "Tuscany",
+            "Venetia"
+          ],
+          "rendered": [
+            {
+              "name": "Kingdom of Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Kingdom of the Two Sicilies",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Lombardy",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Venetia",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Tuscany",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1800-italy-z6.png"
+        }
+      ]
+    },
+    {
+      "date": "1914-06-28",
+      "tag": "1914",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 17,
+          "viewportEligibleNames": [
+            "Austria-Hungary",
+            "Cuba",
+            "Denmark",
+            "Ethiopia",
+            "France",
+            "Germany (Prussia)",
+            "Iran (Persia)",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Nigeria",
+            "Portugal",
+            "Russia (Soviet Union)",
+            "Spain",
+            "Sweden",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom",
+            "Venezuela"
+          ],
+          "renderedCount": 12,
+          "uniqueRenderedNames": [
+            "Austria-Hungary",
+            "Denmark",
+            "France",
+            "Iran (Persia)",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Portugal",
+            "Russia (Soviet Union)",
+            "Spain",
+            "Sweden",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Italy/Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Austria-Hungary",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Netherlands",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Russia (Soviet Union)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Iran (Persia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 15,
+          "viewportEligibleNames": [
+            "Austria-Hungary",
+            "Bulgaria",
+            "Denmark",
+            "France",
+            "Germany (Prussia)",
+            "Greece",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Portugal",
+            "Rumania",
+            "Serbia",
+            "Spain",
+            "Switzerland",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom"
+          ],
+          "renderedCount": 14,
+          "uniqueRenderedNames": [
+            "Austria-Hungary",
+            "Bulgaria",
+            "Denmark",
+            "France",
+            "Germany (Prussia)",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Portugal",
+            "Rumania",
+            "Serbia",
+            "Spain",
+            "Switzerland",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "Denmark",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Italy/Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Austria-Hungary",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Germany (Prussia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Netherlands",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Serbia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Switzerland",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Rumania",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Bulgaria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 5,
+          "viewportEligibleNames": [
+            "Austria-Hungary",
+            "Belgium",
+            "Germany (Prussia)",
+            "Netherlands",
+            "Switzerland"
+          ],
+          "renderedCount": 4,
+          "uniqueRenderedNames": [
+            "Austria-Hungary",
+            "Belgium",
+            "Germany (Prussia)",
+            "Netherlands"
+          ],
+          "rendered": [
+            {
+              "name": "Netherlands",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Germany (Prussia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Austria-Hungary",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Belgium",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 17,
+          "viewportEligibleNames": [
+            "Austria-Hungary",
+            "Colombia",
+            "Denmark",
+            "Ethiopia",
+            "France",
+            "Germany (Prussia)",
+            "Iran (Persia)",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Nigeria",
+            "Portugal",
+            "Russia (Soviet Union)",
+            "Spain",
+            "Sweden",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom",
+            "Venezuela"
+          ],
+          "renderedCount": 13,
+          "uniqueRenderedNames": [
+            "Austria-Hungary",
+            "Denmark",
+            "Ethiopia",
+            "France",
+            "Iran (Persia)",
+            "Italy/Sardinia",
+            "Netherlands",
+            "Nigeria",
+            "Russia (Soviet Union)",
+            "Spain",
+            "Sweden",
+            "Turkey (Ottoman Empire)",
+            "United Kingdom"
+          ],
+          "rendered": [
+            {
+              "name": "United Kingdom",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Denmark",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Sweden",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Italy/Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Austria-Hungary",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Netherlands",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Russia (Soviet Union)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nigeria",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Iran (Persia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 21,
+          "viewportEligibleNames": [
+            "Algeria",
+            "Austria-Hungary",
+            "Bulgaria",
+            "Egypt",
+            "France",
+            "Germany (Prussia)",
+            "Greece",
+            "Iran (Persia)",
+            "Italy/Sardinia",
+            "Libya",
+            "Morocco",
+            "Netherlands",
+            "Portugal",
+            "Rumania",
+            "Serbia",
+            "Spain",
+            "Spanish West Africa",
+            "Switzerland",
+            "Tunisia",
+            "Turkey (Ottoman Empire)",
+            "United Arab Emirates"
+          ],
+          "renderedCount": 15,
+          "uniqueRenderedNames": [
+            "Austria-Hungary",
+            "Bulgaria",
+            "France",
+            "Germany (Prussia)",
+            "Greece",
+            "Italy/Sardinia",
+            "Morocco",
+            "Netherlands",
+            "Portugal",
+            "Rumania",
+            "Serbia",
+            "Spain",
+            "Switzerland",
+            "Tunisia",
+            "Turkey (Ottoman Empire)"
+          ],
+          "rendered": [
+            {
+              "name": "Italy/Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Austria-Hungary",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Germany (Prussia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "France",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Netherlands",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Portugal",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Spain",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Serbia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Switzerland",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Rumania",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Bulgaria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Tunisia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Greece",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 136,
+          "viewportEligibleCount": 5,
+          "viewportEligibleNames": [
+            "Albania",
+            "Greece",
+            "Italy/Sardinia",
+            "Montenegro",
+            "Serbia"
+          ],
+          "renderedCount": 6,
+          "uniqueRenderedNames": [
+            "Albania",
+            "Greece",
+            "Italy/Sardinia",
+            "Montenegro",
+            "Rumania",
+            "Serbia"
+          ],
+          "rendered": [
+            {
+              "name": "Italy/Sardinia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Rumania",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Serbia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Greece",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Montenegro",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            },
+            {
+              "name": "Albania",
+              "tier": 2,
+              "layerId": "border-labels-t2"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1914-italy-z6.png"
+        }
+      ]
+    },
+    {
+      "date": "1939-09-01",
+      "tag": "1939",
+      "views": [
+        {
+          "view": "germany",
+          "zoom": 3,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 7,
+          "viewportEligibleNames": [
+            "Cuba",
+            "Ethiopia",
+            "Iran (Persia)",
+            "Nigeria",
+            "Russia (Soviet Union)",
+            "Turkey (Ottoman Empire)",
+            "Venezuela"
+          ],
+          "renderedCount": 3,
+          "uniqueRenderedNames": [
+            "Iran (Persia)",
+            "Russia (Soviet Union)",
+            "Turkey (Ottoman Empire)"
+          ],
+          "rendered": [
+            {
+              "name": "Russia (Soviet Union)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Iran (Persia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-germany-z3.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 4.5,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 2,
+          "viewportEligibleNames": [
+            "Syria",
+            "Turkey (Ottoman Empire)"
+          ],
+          "renderedCount": 2,
+          "uniqueRenderedNames": [
+            "Syria",
+            "Turkey (Ottoman Empire)"
+          ],
+          "rendered": [
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Syria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-germany-z4_5.png"
+        },
+        {
+          "view": "germany",
+          "zoom": 6,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 0,
+          "viewportEligibleNames": [],
+          "renderedCount": 0,
+          "uniqueRenderedNames": [],
+          "rendered": [],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-germany-z6.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 3,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 7,
+          "viewportEligibleNames": [
+            "Colombia",
+            "Ethiopia",
+            "Iran (Persia)",
+            "Nigeria",
+            "Russia (Soviet Union)",
+            "Turkey (Ottoman Empire)",
+            "Venezuela"
+          ],
+          "renderedCount": 5,
+          "uniqueRenderedNames": [
+            "Ethiopia",
+            "Iran (Persia)",
+            "Nigeria",
+            "Russia (Soviet Union)",
+            "Turkey (Ottoman Empire)"
+          ],
+          "rendered": [
+            {
+              "name": "Russia (Soviet Union)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Ethiopia",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Nigeria",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Iran (Persia)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-italy-z3.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 4.5,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 13,
+          "viewportEligibleNames": [
+            "Algeria",
+            "Egypt",
+            "Iran (Persia)",
+            "Iraq",
+            "Jordan",
+            "Libya",
+            "Morocco",
+            "Saudi Arabia",
+            "Spanish West Africa",
+            "Syria",
+            "Tunisia",
+            "Turkey (Ottoman Empire)",
+            "United Arab Emirates"
+          ],
+          "renderedCount": 7,
+          "uniqueRenderedNames": [
+            "Iraq",
+            "Jordan",
+            "Morocco",
+            "Saudi Arabia",
+            "Syria",
+            "Tunisia",
+            "Turkey (Ottoman Empire)"
+          ],
+          "rendered": [
+            {
+              "name": "Turkey (Ottoman Empire)",
+              "tier": 0,
+              "layerId": "border-labels-t0"
+            },
+            {
+              "name": "Morocco",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Tunisia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Jordan",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Syria",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Iraq",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            },
+            {
+              "name": "Saudi Arabia",
+              "tier": 1,
+              "layerId": "border-labels-t1"
+            }
+          ],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-italy-z4_5.png"
+        },
+        {
+          "view": "italy",
+          "zoom": 6,
+          "sourceLabelCount": 126,
+          "viewportEligibleCount": 0,
+          "viewportEligibleNames": [],
+          "renderedCount": 0,
+          "uniqueRenderedNames": [],
+          "rendered": [],
+          "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-italy-z6.png"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "1700-germany-z4.5-density": {
+      "pass": false,
+      "notes": "viewport-eligible 14 labels (max 8)",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z4_5.png"
+    },
+    "1700-germany-z4.5-majors": {
+      "pass": true,
+      "notes": "France=true, Austria/Habsburg=false",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z4_5.png"
+    },
+    "1700-germany-z3-spain": {
+      "pass": true,
+      "notes": "Spain visible at continent zoom",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z3.png"
+    },
+    "1700-germany-more-at-z6": {
+      "pass": false,
+      "notes": "z4.5=14 z6=4",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1700-germany-z6.png"
+    },
+    "1939-germany-labels-present": {
+      "pass": true,
+      "notes": "viewport-eligible 2 labels",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/label-density/1939-germany-z4_5.png"
+    }
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pass": false
+}

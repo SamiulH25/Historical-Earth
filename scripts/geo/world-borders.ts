@@ -3,7 +3,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Feature, FeatureCollection } from 'geojson';
-import { flagIdForCountryCode } from '../../src/lib/polity/flags.js';
+import { flagIdForPolity } from '../../src/lib/polity/flags.js';
 import type { BorderSnapshot } from '../../src/lib/types/data.js';
 import {
 	BORDER_SNAPSHOT_MIN_YEAR,
@@ -32,13 +32,14 @@ import {
 	filterColonialEraAreaThreshold,
 	filterColonialEraRenderFeatures
 } from './era-rules/colonial-render.js';
-import { isColonialEraYear } from './era-rules/colonial.js';
+import { isColonialEraYear, isEarlyModernYear } from './era-rules/colonial.js';
+import { resolveOverlappingPolities } from './era-rules/overlaps.js';
 import {
 	buildScenarioBorderGeoJSON,
 	CIVIL_WAR_SCENARIO_SOURCE,
-	MEXICAN_AMERICAN_WAR_SCENARIO_SOURCE
+	MEXICAN_AMERICAN_WAR_SCENARIO_SOURCE,
+	WW2_SCENARIO_SOURCE
 } from './scenarios/index.js';
-import { loadNaturalEarthAdmin0, getNaturalEarthCacheMtime } from './fetch-natural-earth.js';
 import { formatPolityDisplayName } from '../../src/lib/polity/displayNames.js';
 import {
 	mergeTerritoriesByCountryCode,
@@ -49,6 +50,12 @@ import { getLeaderForYear } from './polity-leaders.js';
 import { readNaturalEarthIso2 } from './iso-codes.js';
 import { loadMergedRegionalData } from './regions/merge.js';
 import { loadLabelAnchors, resolveLabelCentroid } from './label-anchors.js';
+import { loadNaturalEarthAdmin0, getNaturalEarthCacheMtime } from './fetch-natural-earth.js';
+import {
+	SUB_YEAR_SNAPSHOT_DATES_BY_YEAR,
+	WAR_TRANSITION_ANCHOR_YEARS
+} from './war-transition-anchors.js';
+import { WW2_SNAPSHOT_DATES } from './scenarios/ww2.js';
 
 const CIVIL_WAR_STATES_SOURCE_ID = 'historical-earth/civil-war-states';
 const PICK_ID_PREFIX = 'polity:';
@@ -64,11 +71,16 @@ export const WORLD_BORDER_ANCHOR_YEARS = [
 	...MEDIEVAL_ANCHOR_YEARS,
 	1600,
 	1648,
+	1650,
 	1700,
+	1713,
 	1715,
+	1750,
+	1763,
 	1776,
 	1783,
 	1789,
+	1800,
 	1803,
 	1815,
 	1821,
@@ -83,6 +95,9 @@ export const WORLD_BORDER_ANCHOR_YEARS = [
 	1910,
 	1914,
 	1918,
+	1919,
+	1920,
+	1923,
 	1939,
 	1945,
 	1947,
@@ -155,7 +170,7 @@ function annotateNaturalEarthFeature(
 			simplifyToleranceDeg: SIMPLIFY_TOLERANCE,
 			source: NATURAL_EARTH_SOURCE_ID,
 			curated: true,
-			flagId: code ? flagIdForCountryCode(code, year) : undefined
+			flagId: flagIdForPolity({ countryCode: code, name: rawName, year })
 		}
 	};
 }
@@ -246,9 +261,9 @@ function resolveModernBorderDuplicates(features: Feature[], year: number): Featu
 /** Merge North America scenario overrides (Civil War, Mexican–American War) into world features. */
 async function applyNorthAmericaScenarios(
 	worldFeatures: Feature[],
-	year: number
+	date: string
 ): Promise<Feature[]> {
-	const scenarioGeo = await buildScenarioBorderGeoJSON(year, worldFeatures);
+	const scenarioGeo = await buildScenarioBorderGeoJSON(date, worldFeatures);
 	if (!scenarioGeo) return worldFeatures;
 
 	const overrideCodes = new Set(
@@ -276,16 +291,33 @@ async function buildModernBorderFeatures(
 
 async function buildCshapesEraBorderFeatures(
 	year: number,
-	labelAnchors: Record<string, [number, number]>
+	labelAnchors: Record<string, [number, number]>,
+	date: string
 ): Promise<Feature[]> {
-	let features = await buildCShapesBorderFeatures(year, labelAnchors);
-	features = await applyNorthAmericaScenarios(features, year);
+	let features = await buildCShapesBorderFeatures(year, labelAnchors, date);
+	features = await applyNorthAmericaScenarios(features, date);
+	features = await applyEuropeScenarios(features, date);
 	return resolveModernBorderDuplicates(features, year);
+}
+
+/** Merge WW2 occupation scenario overrides into cshapes-era world features. */
+async function applyEuropeScenarios(
+	worldFeatures: Feature[],
+	date: string
+): Promise<Feature[]> {
+	const { buildWw2BorderGeoJSON, isWw2Date } = await import('./scenarios/ww2.js');
+	if (!isWw2Date(date)) return worldFeatures;
+
+	const scenarioGeo = await buildWw2BorderGeoJSON(date, worldFeatures);
+	if (!scenarioGeo.features.length) return worldFeatures;
+
+	return scenarioGeo.features;
 }
 
 async function buildCliopatriaEraBorderFeatures(
 	year: number,
-	labelAnchors: Record<string, [number, number]>
+	labelAnchors: Record<string, [number, number]>,
+	date: string
 ): Promise<Feature[]> {
 	const basemapFeatures = await buildHistoricalBasemapBorderFeatures(year, { scope: 'world' });
 	const basemapCoded = basemapFeatures.filter((f) => f.properties?.countryCode);
@@ -302,20 +334,22 @@ async function buildCliopatriaEraBorderFeatures(
 		return !code || !overrideCodes.has(code);
 	});
 
-	let features = isColonialEraYear(year)
-		? [...cliopatria, ...basemapMerged]
-		: [...cliopatria, ...basemapMerged, ...basemapUncoded];
+	let features = [...cliopatria, ...basemapMerged, ...basemapUncoded];
 
-	if (isColonialEraYear(year)) {
+	if (isEarlyModernYear(year)) {
+		// Overlap rules run BEFORE the uncoded drop so rule triggers (Tibet,
+		// Siam, constituent states) are still visible to the rule engine.
+		features = resolveOverlappingPolities(features, year);
 		features = filterColonialEraRenderFeatures(features, year);
 		features = filterColonialEraAreaThreshold(features, year);
 	}
 
-	features = await applyNorthAmericaScenarios(features, year);
+	features = await applyNorthAmericaScenarios(features, date);
 	return features;
 }
 
-export async function buildWorldBorderGeoJSON(year: number): Promise<FeatureCollection> {
+export async function buildWorldBorderGeoJSON(date: string): Promise<FeatureCollection> {
+	const year = Number.parseInt(date.slice(0, 4), 10) || BORDER_SNAPSHOT_MIN_YEAR;
 	const labelAnchors = await loadLabelAnchors();
 	const era = getBorderEra(year);
 
@@ -325,15 +359,15 @@ export async function buildWorldBorderGeoJSON(year: number): Promise<FeatureColl
 			features = await buildModernBorderFeatures(year, labelAnchors);
 			break;
 		case 'cshapes':
-			features = await buildCshapesEraBorderFeatures(year, labelAnchors);
+			features = await buildCshapesEraBorderFeatures(year, labelAnchors, date);
 			break;
 		case 'cliopatria':
-			features = await buildCliopatriaEraBorderFeatures(year, labelAnchors);
+			features = await buildCliopatriaEraBorderFeatures(year, labelAnchors, date);
 			break;
 	}
 
 	features = prepareBorderFeatures(features);
-	console.log(`World borders (${era}): ${features.length} polities for ${year}`);
+	console.log(`World borders (${era}): ${features.length} polities for ${date}`);
 
 	return { type: 'FeatureCollection', features };
 }
@@ -349,6 +383,16 @@ function resolveSnapshotSource(
 	const usesMexicanWarScenario = geojson.features.some(
 		(f) => String(f.properties?.source ?? '').startsWith('historical-earth/mexican-american-war')
 	);
+	const usesWw2Scenario = geojson.features.some(
+		(f) => String(f.properties?.source ?? '') === WW2_SCENARIO_SOURCE
+	);
+	const usesMapimportWw2 = geojson.features.some((f) =>
+		String(f.properties?.source ?? '').startsWith('mapimport:ww2-europe-1942-colored')
+	);
+
+	if (usesMapimportWw2) {
+		return 'mapimport:ww2-europe-1942-colored';
+	}
 
 	if (usesCivilWarScenario) {
 		return era === 'cshapes'
@@ -359,6 +403,9 @@ function resolveSnapshotSource(
 		return era === 'cshapes'
 			? `${MEXICAN_AMERICAN_WAR_SCENARIO_SOURCE}+${CSHAPES_SOURCE_ID}`
 			: MEXICAN_AMERICAN_WAR_SCENARIO_SOURCE;
+	}
+	if (usesWw2Scenario) {
+		return `${WW2_SCENARIO_SOURCE}+${CSHAPES_SOURCE_ID}`;
 	}
 
 	switch (era) {
@@ -371,12 +418,12 @@ function resolveSnapshotSource(
 	}
 }
 
-export async function buildBorderSnapshot(year: number): Promise<BorderSnapshot> {
-	const geojson = await buildWorldBorderGeoJSON(year);
+export async function buildBorderSnapshot(date: string): Promise<BorderSnapshot> {
+	const geojson = await buildWorldBorderGeoJSON(date);
 	return {
-		date: `${year}-01-01`,
+		date,
 		geojson,
-		source: resolveSnapshotSource(year, geojson)
+		source: resolveSnapshotSource(Number.parseInt(date.slice(0, 4), 10) || BORDER_SNAPSHOT_MIN_YEAR, geojson)
 	};
 }
 
@@ -395,7 +442,7 @@ async function politySetSignatureForYear(year: number): Promise<string> {
 			return cshapesPolitySetSignature(features);
 		}
 		case 'cliopatria': {
-			const features = await buildCliopatriaEraBorderFeatures(year, {});
+			const features = await buildCliopatriaEraBorderFeatures(year, {}, `${year}-01-01`);
 			return cliopatriaWorldPolitySetSignature(features);
 		}
 	}
@@ -412,6 +459,7 @@ export async function resolveBorderSnapshotYears(): Promise<number[]> {
 	const candidates = [
 		...new Set<number>([
 			...WORLD_BORDER_ANCHOR_YEARS,
+			...WAR_TRANSITION_ANCHOR_YEARS,
 			...merged.anchorYears,
 			...cliopatriaChanges,
 			...cshapesChanges,
@@ -437,14 +485,35 @@ export async function resolveBorderSnapshotYears(): Promise<number[]> {
 	return years;
 }
 
+export async function resolveBorderSnapshotDates(): Promise<string[]> {
+	const years = await resolveBorderSnapshotYears();
+
+	const dateSet = new Set<string>();
+	for (const year of years) {
+		if (year === 1861) {
+			const { CIVIL_WAR_SNAPSHOT_DATES } = await import('./scenarios/civil-war.js');
+			for (const d of CIVIL_WAR_SNAPSHOT_DATES) dateSet.add(d);
+		} else if (SUB_YEAR_SNAPSHOT_DATES_BY_YEAR[year]) {
+			for (const d of SUB_YEAR_SNAPSHOT_DATES_BY_YEAR[year]) dateSet.add(d);
+		} else {
+			dateSet.add(`${year}-01-01`);
+		}
+	}
+
+	// WW2 occupation sub-snapshots (some overlap with war-transition anchors).
+	for (const d of WW2_SNAPSHOT_DATES) dateSet.add(d);
+
+	return [...dateSet].sort();
+}
+
 export async function buildAllBorderSnapshots(
-	years?: readonly number[]
+	dates?: readonly string[]
 ): Promise<BorderSnapshot[]> {
-	const snapshotYears = years ?? (await resolveBorderSnapshotYears());
+	const snapshotDates = dates ?? (await resolveBorderSnapshotDates());
 	const snapshots: BorderSnapshot[] = [];
 
-	for (const year of snapshotYears) {
-		snapshots.push(await buildBorderSnapshot(year));
+	for (const date of snapshotDates) {
+		snapshots.push(await buildBorderSnapshot(date));
 	}
 
 	return snapshots;

@@ -19,6 +19,7 @@ const GOVERNMENT_ERA_RULES: Record<string, GovernmentEra[]> = {
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1870 },
 		{ governmentType: 'monarchy', polityType: 'empire', fromYear: 1804, toYear: 1814 },
 		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 987, toYear: 1792 },
+		{ governmentType: 'republic', polityType: 'nation', fromYear: 1792, toYear: 1803 },
 		{ governmentType: 'monarchy', polityType: 'kingdom', fromYear: 1815, toYear: 1848 },
 		{ governmentType: 'monarchy', polityType: 'empire', fromYear: 1852, toYear: 1870 }
 	],
@@ -189,10 +190,15 @@ const GOVERNMENT_ERA_RULES: Record<string, GovernmentEra[]> = {
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1994 },
 		{ governmentType: 'republic', polityType: 'nation', fromYear: 1961, toYear: 1993 },
 		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1910, toYear: 1960 },
-		{ governmentType: 'republic', polityType: 'confederacy', fromYear: 1852, toYear: 1909 }
+		{ governmentType: 'republic', polityType: 'confederacy', fromYear: 1852, toYear: 1909 },
+		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1652, toYear: 1851 }
 	],
 	CSA: [{ governmentType: 'federation', polityType: 'confederacy', fromYear: 1861, toYear: 1865 }],
 	TX: [{ governmentType: 'republic', polityType: 'nation', fromYear: 1836, toYear: 1845 }],
+	AU: [
+		{ governmentType: 'constitutional_monarchy', polityType: 'nation', fromYear: 1901 },
+		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1788, toYear: 1900 }
+	],
 	US: [
 		{ governmentType: 'federal_republic', polityType: 'nation', fromYear: 1789 },
 		{ governmentType: 'monarchy', polityType: 'colony', fromYear: 1607, toYear: 1776 }

@@ -1,0 +1,32 @@
+{
+  "paths": {
+    "01-1863-no-war-mode": "/home/bob2142/Dev/Projects/Historical Earth/.verification/war-opt-in-01-1863-prompt.png",
+    "02-war-mode-active": "/home/bob2142/Dev/Projects/Historical Earth/.verification/war-opt-in-02-war-mode.png",
+    "03-exited-war": "/home/bob2142/Dev/Projects/Historical Earth/.verification/war-opt-in-03-exited.png",
+    "04-chip-returns": "/home/bob2142/Dev/Projects/Historical Earth/.verification/war-opt-in-04-chip-returns.png"
+  },
+  "observations": {
+    "step1": {
+      "warTimeline": false,
+      "warPanel": false,
+      "warPrompt": true
+    },
+    "step2": {
+      "warTimeline": true,
+      "warPanel": true,
+      "warPrompt": false
+    },
+    "step3": {
+      "warTimeline": false,
+      "warPanel": false,
+      "warPrompt": true
+    },
+    "step4": {
+      "chipBack": true
+    }
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

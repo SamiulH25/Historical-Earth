@@ -203,7 +203,9 @@ npm run dev             # Vite + Cesium dev server
 npm run build           # Production static build
 ```
 
-Output: `static/data/borders/`, `static/data/entities.json`, `static/data/granularity.json`.
+Output: `static/data/borders/<YYYY-MM-DD>.json`, `static/data/entities.json`, `static/data/granularity.json`.
+
+Civil War scenario snapshots use sub-year ISO dates (e.g. `1862-03-01` for Tennessee recapture) so Union/CSA geometry advances within the war.
 
 ---
 

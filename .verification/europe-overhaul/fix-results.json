@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-08-03T03:02:02.741Z",
+  "baseUrl": "http://localhost:5173/",
+  "checks": {
+    "FIX-1800-polity-count": {
+      "pass": true,
+      "notes": "snapshot=1800-01-01; borders=84",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/FIX-1800-europe.png"
+    },
+    "FIX-1800-single-france": {
+      "pass": true,
+      "notes": "France polities: 1",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/FIX-1800-europe.png"
+    },
+    "FIX-neighbor-1794-01-01": {
+      "pass": true,
+      "notes": "snapshot=1794-01-01; borders=84",
+      "screenshot": null
+    },
+    "FIX-neighbor-1801-01-01": {
+      "pass": true,
+      "notes": "snapshot=1801-01-01; borders=363",
+      "screenshot": null
+    },
+    "FIX-1920-06-04-snapshot": {
+      "pass": true,
+      "notes": "displayed=1920-06-04; borders=151",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/FIX-1920-06-04-trianon.png"
+    },
+    "FIX-neighbor-1919-06-28": {
+      "pass": true,
+      "notes": "snapshot=1919-06-28",
+      "screenshot": null
+    },
+    "FIX-neighbor-1921-01-01": {
+      "pass": true,
+      "notes": "snapshot=1921-01-01",
+      "screenshot": null
+    },
+    "FIX-1700-france-leader": {
+      "pass": true,
+      "notes": "France subtext: Monarchy · King Louis XIV",
+      "screenshot": "/home/bob2142/Dev/Projects/Historical Earth/.verification/europe-overhaul/FIX-1700-france-leader.png"
+    }
+  },
+  "overallPass": true
+}

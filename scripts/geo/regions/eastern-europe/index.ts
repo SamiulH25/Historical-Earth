@@ -23,6 +23,7 @@ const bundle: RegionalCurationBundle = {
 			'Polish–Lithuanian Commonwealth': 'PL',
 			'Polish-Lithuanian Commonwealth': 'PL',
 			'Poland-Llituania': 'PL',
+			'Poland-Lithuania': 'PL',
 			'Republic of Kraków': 'PL',
 			PL: 'PL',
 

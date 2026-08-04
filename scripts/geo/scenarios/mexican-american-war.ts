@@ -1,5 +1,6 @@
 import { featureCollection, union, type Feature, type MultiPolygon, type Polygon } from '@turf/turf';
 import type { FeatureCollection } from 'geojson';
+import { flagIdForPolity } from '../../../src/lib/polity/flags.js';
 import { excludeCaliforniaRepublic } from '../cliopatria-filters.js';
 import { getPolityMetadata } from '../government-types.js';
 import { getLeaderForYear } from '../polity-leaders.js';
@@ -64,10 +65,11 @@ function annotatePolity(
 			name,
 			polity,
 			countryCode,
+			curated: true,
 			governmentType: metadata.governmentType,
 			polityType: metadata.polityType,
 			historicalEarthId: pickId,
-			flagId: countryCode.toLowerCase(),
+			flagId: flagIdForPolity({ countryCode, name: polity, year }),
 			snapshotYear: year,
 			leaderName: leader?.leaderName,
 			leaderTitle: leader?.leaderTitle,
