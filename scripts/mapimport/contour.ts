@@ -80,22 +80,138 @@ export function traceOuterRing(
 	return ring;
 }
 
+/** Shrink mask by 1px to avoid tracing along the image frame. */
+export function erodeMaskOnePx(mask: Uint8Array, w: number, h: number): Uint8Array {
+	const out = new Uint8Array(mask.length);
+	for (let y = 1; y < h - 1; y++) {
+		for (let x = 1; x < w - 1; x++) {
+			const i = y * w + x;
+			if (
+				mask[i] &&
+				mask[i - 1] &&
+				mask[i + 1] &&
+				mask[i - w] &&
+				mask[i + w]
+			) {
+				out[i] = 1;
+			}
+		}
+	}
+	return out;
+}
+
+/** Douglas-Peucker simplification on a pixel ring. */
+export function simplifyPixelRing(
+	ring: [number, number][],
+	tolerance: number
+): [number, number][] {
+	if (ring.length <= 4 || tolerance <= 0) return ring;
+
+	function perpendicularDist(
+		p: [number, number],
+		a: [number, number],
+		b: [number, number]
+	): number {
+		const dx = b[0] - a[0];
+		const dy = b[1] - a[1];
+		const lenSq = dx * dx + dy * dy;
+		if (lenSq === 0) {
+			const ex = p[0] - a[0];
+			const ey = p[1] - a[1];
+			return Math.sqrt(ex * ex + ey * ey);
+		}
+		const t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / lenSq));
+		const projX = a[0] + t * dx;
+		const projY = a[1] + t * dy;
+		const ex = p[0] - projX;
+		const ey = p[1] - projY;
+		return Math.sqrt(ex * ex + ey * ey);
+	}
+
+	function rdp(points: [number, number][], eps: number): [number, number][] {
+		if (points.length <= 2) return points;
+		let maxDist = 0;
+		let maxIdx = 0;
+		const end = points.length - 1;
+		for (let i = 1; i < end; i++) {
+			const d = perpendicularDist(points[i]!, points[0]!, points[end]!);
+			if (d > maxDist) {
+				maxDist = d;
+				maxIdx = i;
+			}
+		}
+		if (maxDist > eps) {
+			const left = rdp(points.slice(0, maxIdx + 1), eps);
+			const right = rdp(points.slice(maxIdx), eps);
+			return [...left.slice(0, -1), ...right];
+		}
+		return [points[0]!, points[end]!];
+	}
+
+	const open = ring[0]![0] === ring[ring.length - 1]![0] && ring[0]![1] === ring[ring.length - 1]![1];
+	const work = open ? ring.slice(0, -1) : ring;
+	const simplified = rdp(work, tolerance);
+	if (open && simplified.length > 0) {
+		simplified.push(simplified[0]!);
+	}
+	return simplified.length >= 4 ? simplified : ring;
+}
+
+function dist(a: [number, number], b: [number, number]): number {
+	return Math.hypot(a[0] - b[0], a[1] - b[1]);
+}
+
+/** Drop vertices that stick out in a thin spike. Closed rings stay closed. */
+export function stripPixelSpikes(
+	ring: [number, number][],
+	spikeWidthPx: number
+): [number, number][] {
+	if (spikeWidthPx <= 0 || ring.length < 5) return ring;
+	const closed =
+		ring[0]![0] === ring[ring.length - 1]![0] && ring[0]![1] === ring[ring.length - 1]![1];
+	const pts = closed ? ring.slice(0, -1) : ring.slice();
+	const minEdge = spikeWidthPx * 3;
+	let changed = true;
+	let guard = 0;
+	while (changed && pts.length >= 4 && guard < 8) {
+		changed = false;
+		guard++;
+		for (let i = 0; i < pts.length; i++) {
+			const prev = pts[(i + pts.length - 1) % pts.length]!;
+			const curr = pts[i]!;
+			const next = pts[(i + 1) % pts.length]!;
+			if (dist(prev, curr) < minEdge || dist(curr, next) < minEdge) continue;
+			if (dist(prev, next) < spikeWidthPx) {
+				pts.splice(i, 1);
+				changed = true;
+				break;
+			}
+		}
+	}
+	if (pts.length < 4) return ring;
+	if (closed) pts.push(pts[0]!);
+	return pts;
+}
+
 /** Flood each component and trace its outer ring. */
 export function extractComponentRings(
 	mask: Uint8Array,
 	w: number,
 	h: number,
-	minPixels: number
+	minPixels: number,
+	erode = true,
+	simplifyPixelRadius = 0
 ): [number, number][][] {
+	const workMask = erode ? erodeMaskOnePx(mask, w, h) : mask;
 	const globalVisited = new Set<number>();
 	const rings: [number, number][][] = [];
 
 	for (let y = 0; y < h; y++) {
 		for (let x = 0; x < w; x++) {
 			const key = packKey(x, y);
-			if (mask[y * w + x] === 0 || globalVisited.has(key)) continue;
+			if (workMask[y * w + x] === 0 || globalVisited.has(key)) continue;
 
-			const component = floodComponent(mask, w, h, x, y);
+			const component = floodComponent(workMask, w, h, x, y);
 			for (const [cx, cy] of component) {
 				globalVisited.add(packKey(cx, cy));
 			}
@@ -110,10 +226,10 @@ export function extractComponentRings(
 				}
 			}
 
-			if (!isBoundaryPixel(mask, w, h, startX, startY)) {
+			if (!isBoundaryPixel(workMask, w, h, startX, startY)) {
 				let found = false;
 				for (const [cx, cy] of component) {
-					if (isBoundaryPixel(mask, w, h, cx, cy)) {
+					if (isBoundaryPixel(workMask, w, h, cx, cy)) {
 						startX = cx;
 						startY = cy;
 						found = true;
@@ -123,9 +239,11 @@ export function extractComponentRings(
 				if (!found) continue;
 			}
 
-			const ring = traceOuterRing(mask, w, h, startX, startY);
+			const ring = traceOuterRing(workMask, w, h, startX, startY);
 			if (ring.length >= 4) {
-				rings.push(ring);
+				const simplified =
+					simplifyPixelRadius > 0 ? simplifyPixelRing(ring, simplifyPixelRadius) : ring;
+				if (simplified.length >= 4) rings.push(simplified);
 			}
 		}
 	}

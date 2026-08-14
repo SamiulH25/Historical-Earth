@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { describe, it, expect } from 'vitest';
 import { PNG } from 'pngjs';
 import { fitAffineTransform } from './affine.js';
-import { extractComponentRings, pixelRingToPolygon } from './contour.js';
+import { extractComponentRings, pixelRingToPolygon, stripPixelSpikes } from './contour.js';
 import { decodeImageFile } from './image.js';
 import { buildColorMatcher } from './trace.js';
 import {
@@ -86,5 +86,38 @@ describe('contour extraction', () => {
 		expect(actual.lonMax).toBeCloseTo(expected.lonMax, 0);
 		expect(actual.latMin).toBeCloseTo(expected.latMin, 0);
 		expect(actual.latMax).toBeCloseTo(expected.latMax, 0);
+	});
+});
+
+describe('stripPixelSpikes', () => {
+	it('removes a thin outward vertex from a square ring', () => {
+		const ring: [number, number][] = [
+			[0, 0],
+			[20, 0],
+			[20, 10],
+			[100, 10],
+			[20, 11],
+			[20, 20],
+			[0, 20],
+			[0, 0]
+		];
+		const stripped = stripPixelSpikes(ring, 3);
+		expect(stripped.some(([x, y]) => x === 100 && y === 10)).toBe(false);
+		expect(stripped.length).toBeGreaterThanOrEqual(5);
+		const first = stripped[0]!;
+		const last = stripped[stripped.length - 1]!;
+		expect(first[0]).toBe(last[0]);
+		expect(first[1]).toBe(last[1]);
+	});
+
+	it('is a no-op when spikeWidthPx is 0', () => {
+		const ring: [number, number][] = [
+			[0, 0],
+			[10, 0],
+			[10, 10],
+			[0, 10],
+			[0, 0]
+		];
+		expect(stripPixelSpikes(ring, 0)).toEqual(ring);
 	});
 });
