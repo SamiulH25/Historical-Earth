@@ -11,7 +11,12 @@ export const paletteRegionSchema = z.object({
 		z.number().int().min(0).max(255)
 	]),
 	label: z.string().optional(),
-	side: z.string().optional()
+	side: z.string().optional(),
+	countryCode: z.string().min(2).max(3).optional(),
+	/** Max RGB distance squared for this region (default 55²). */
+	maxDistSq: z.number().positive().optional(),
+	/** Max CIE Lab Delta E when pipeline colorSpace is "lab" (default 18). */
+	maxLabDist: z.number().positive().optional()
 });
 
 export const paletteFileSchema = z.object({
@@ -37,7 +42,18 @@ export const pipelineConfigSchema = z.object({
 	maxGeorefResidualKm: z.number().positive().default(80),
 	minRegionPixels: z.number().int().positive().default(1500),
 	simplifyToleranceDeg: z.number().positive().default(0.025),
-	mergeAdjacent: z.boolean().default(true)
+	mergeAdjacent: z.boolean().default(true),
+	/** Apply 3×3 majority filter to segmentation labels. */
+	segmentCleanup: z.boolean().default(true),
+	/** Douglas-Peucker tolerance in pixels before georeferencing. */
+	simplifyPixelRadius: z.number().nonnegative().default(1.5),
+	colorSpace: z.enum(['rgb', 'lab']).default('rgb'),
+	morphOpenRadius: z.number().int().min(0).max(5).default(0),
+	morphCloseRadius: z.number().int().min(0).max(5).default(0),
+	gcpOutlierKm: z.number().positive().optional(),
+	spikeWidthPx: z.number().nonnegative().default(0),
+	keepHoles: z.boolean().default(false),
+	preferMapGeometry: z.boolean().default(false)
 });
 
 export type PaletteRegion = z.infer<typeof paletteRegionSchema>;
