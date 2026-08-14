@@ -2,6 +2,20 @@
 
 Offline pipeline that turns scanned historical map images (front lines, moving borders) into georeferenced data for the globe.
 
+## Parallel upgrade ownership
+
+After the contracts merge, tracks must not edit each other's files.
+
+| Track | Owns | Frozen |
+|-------|------|--------|
+| Segmentation | `v2/segment.ts`, `v2/segment.test.ts` | `v2/types.ts`, `v2/extract.ts` |
+| Vectorization | `v2/vectorize.ts`, `contour.ts` | `geometry-repair.ts` |
+| Georef | `v2/georef.ts`, `affine.ts`, `projection.ts`, `v2/georef-bounds.ts`, fixture `points.json` | transform type `affine` |
+| Assignment | `assign-countries.ts`, `polity-sides.ts` | `integrate-snapshot.ts` |
+| MapLab | `maplab/**` | `scripts/mapimport/**` |
+
+Shared frozen: `quality-report.ts`, `run-pipeline.ts` (except the `assignCountriesForFixture` signature already updated), `geometry-repair.ts`.
+
 ## Workflow
 
 1. **Scan** — obtain a PNG/JPG of a historical map with visible front lines or borders.
@@ -25,6 +39,12 @@ Offline pipeline that turns scanned historical map images (front lines, moving b
 ```
 
 ## Commands
+
+Preferred v2 pipeline:
+
+```bash
+npm run map:import -- --fixture ww2-europe-1942-colored
+```
 
 ```bash
 npm run map:georef -- --image scan.png --points points.json --out ref.json
