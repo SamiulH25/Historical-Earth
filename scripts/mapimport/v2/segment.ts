@@ -13,6 +13,8 @@ function hexToRgb(hex: string): [number, number, number] {
 	return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
+const DEFAULT_MAX_DIST_SQ = 55 * 55;
+
 function colorDist(
 	r: number,
 	g: number,
@@ -38,15 +40,61 @@ function isIgnored(
 	return false;
 }
 
+/** 3×3 majority filter — removes salt-and-pepper noise from palette segmentation. */
+export function cleanupSegmentLabels(
+	labels: Uint16Array,
+	width: number,
+	height: number,
+	minVotes = 5
+): Uint16Array {
+	const out = new Uint16Array(labels.length);
+	for (let y = 0; y < height; y++) {
+		for (let x = 0; x < width; x++) {
+			const idx = y * width + x;
+			const center = labels[idx]!;
+			if (center === 0 || x === 0 || y === 0 || x === width - 1 || y === height - 1) {
+				out[idx] = center;
+				continue;
+			}
+
+			const counts = new Map<number, number>();
+			for (let dy = -1; dy <= 1; dy++) {
+				for (let dx = -1; dx <= 1; dx++) {
+					const v = labels[(y + dy) * width + (x + dx)]!;
+					if (v > 0) counts.set(v, (counts.get(v) ?? 0) + 1);
+				}
+			}
+
+			let best = center;
+			let bestCount = 0;
+			for (const [label, count] of counts) {
+				if (count > bestCount) {
+					bestCount = count;
+					best = label;
+				}
+			}
+			out[idx] = bestCount >= minVotes ? best : center;
+		}
+	}
+	return out;
+}
+
 export function segmentByPalette(
 	image: DecodedImage,
 	crop: { x: number; y: number; width: number; height: number },
-	palette: PaletteFile
+	palette: PaletteFile,
+	opts: {
+		cleanup?: boolean;
+		colorSpace?: 'rgb' | 'lab';
+		morphOpenRadius?: number;
+		morphCloseRadius?: number;
+	} = {}
 ): SegmentResult {
 	const { width, height } = crop;
 	const labels = new Uint16Array(width * height);
 	const regionByLabel = new Map<number, PaletteRegion>();
 	const ignore = palette.ignore.map(hexToRgb);
+	const maxDistByIndex = palette.regions.map((r) => r.maxDistSq ?? DEFAULT_MAX_DIST_SQ);
 
 	for (let i = 0; i < palette.regions.length; i++) {
 		regionByLabel.set(i + 1, palette.regions[i]!);
@@ -73,9 +121,12 @@ export function segmentByPalette(
 					best = i + 1;
 				}
 			}
-			labels[idx] = best;
+			const threshold = best > 0 ? maxDistByIndex[best - 1]! : DEFAULT_MAX_DIST_SQ;
+			labels[idx] = bestDist <= threshold ? best : 0;
 		}
 	}
 
-	return { labels, width, height, regionByLabel };
+	const finalLabels = opts.cleanup !== false ? cleanupSegmentLabels(labels, width, height) : labels;
+
+	return { labels: finalLabels, width, height, regionByLabel };
 }

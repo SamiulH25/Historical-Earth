@@ -1,6 +1,8 @@
 import type { FeatureCollection } from 'geojson';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { buildEuropeanScenarioPolities } from '../../geo/scenarios/ww2.js';
+import { assignMapBordersToCountries } from '../assign-countries.js';
 import { decodeImageFile } from '../image.js';
 import { georefRefSchema } from '../types.js';
 import { resolveGeoref } from './georef.js';
@@ -27,11 +29,19 @@ export function extractBordersFromFixture(
 		JSON.parse(readFileSync(join(fixtureDir, 'ref.json'), 'utf8'))
 	);
 	const image = decodeImageFile(join(fixtureDir, pipeline.image));
-	const segmented = segmentByPalette(image, pipeline.crop, palette);
+	const segmented = segmentByPalette(image, pipeline.crop, palette, {
+		cleanup: pipeline.segmentCleanup,
+		colorSpace: pipeline.colorSpace,
+		morphOpenRadius: pipeline.morphOpenRadius,
+		morphCloseRadius: pipeline.morphCloseRadius
+	});
 	const opts = {
 		minRegionPixels: pipeline.minRegionPixels,
 		simplifyToleranceDeg: pipeline.simplifyToleranceDeg,
-		mergeAdjacent: pipeline.mergeAdjacent
+		mergeAdjacent: pipeline.mergeAdjacent,
+		simplifyPixelRadius: pipeline.simplifyPixelRadius,
+		spikeWidthPx: pipeline.spikeWidthPx,
+		keepHoles: pipeline.keepHoles
 	};
 
 	const geoFeatures = vectorizeLabels(
@@ -58,6 +68,22 @@ export function extractBordersFromFixture(
 		geo: { type: 'FeatureCollection', features: geoFeatures },
 		pixel: { type: 'FeatureCollection', features: pixelFeatures }
 	};
+}
+
+export function assignCountriesForFixture(
+	fixtureDir: string,
+	date: string,
+	extracted: FeatureCollection,
+	pipeline: PipelineConfig
+): FeatureCollection {
+	const fixture = fixtureDir.split(/[/\\]/).pop() ?? fixtureDir;
+	const scenarioPolities = buildEuropeanScenarioPolities(date);
+	const features = assignMapBordersToCountries(extracted.features, scenarioPolities, {
+		mapSource: `mapimport:${fixture}`,
+		date,
+		preferMapGeometry: pipeline.preferMapGeometry
+	});
+	return { type: 'FeatureCollection', features };
 }
 
 export function loadPipelineConfig(fixtureDir: string): PipelineConfig {

@@ -1,5 +1,4 @@
-import type { Feature, Polygon } from 'geojson';
-import { simplify } from '@turf/turf';
+import type { Feature, MultiPolygon, Polygon } from 'geojson';
 import { extractComponentRings } from '../contour.js';
 import { repairPolygon } from '../geometry-repair.js';
 import { pixelToLonLatProjected, type MapProjection } from '../projection.js';
@@ -10,8 +9,7 @@ import type { PaletteRegion } from './types.js';
 function ringToGeoPolygon(
 	ring: [number, number][],
 	transform: AffineTransform,
-	projection: MapProjection,
-	toleranceDeg: number
+	projection: MapProjection
 ): Polygon {
 	const coords: [number, number][] = ring.map(([x, y]) =>
 		pixelToLonLatProjected(transform, projection, x, y)
@@ -21,12 +19,7 @@ function ringToGeoPolygon(
 		const l = coords[coords.length - 1]!;
 		if (f[0] !== l[0] || f[1] !== l[1]) coords.push(f);
 	}
-	const poly: Polygon = { type: 'Polygon', coordinates: [coords] };
-	const simplified = simplify(
-		{ type: 'Feature', properties: {}, geometry: poly },
-		{ tolerance: toleranceDeg, highQuality: true }
-	);
-	return simplified.geometry.type === 'Polygon' ? simplified.geometry : poly;
+	return { type: 'Polygon', coordinates: [coords] };
 }
 
 function ringToPixelPolygon(ring: [number, number][]): Polygon {
@@ -49,6 +42,9 @@ function vectorizeInternal(
 		minRegionPixels: number;
 		simplifyToleranceDeg: number;
 		mergeAdjacent: boolean;
+		simplifyPixelRadius?: number;
+		spikeWidthPx?: number;
+		keepHoles?: boolean;
 	},
 	toPolygon: (ring: [number, number][]) => Polygon | null,
 	source: string
@@ -61,7 +57,14 @@ function vectorizeInternal(
 			if (labels[i] === label) mask[i] = 1;
 		}
 
-		const rings = extractComponentRings(mask, width, height, opts.minRegionPixels);
+		const rings = extractComponentRings(
+			mask,
+			width,
+			height,
+			opts.minRegionPixels,
+			true,
+			opts.simplifyPixelRadius ?? 0
+		);
 		const polygons: Polygon[] = [];
 
 		for (const ring of rings) {
@@ -77,7 +80,7 @@ function vectorizeInternal(
 
 			if (source === 'mapimport-v2') {
 				const repaired = repairPolygon(poly, {
-					maxEdgeThresholdKm: 400,
+					maxEdgeThresholdKm: 120,
 					simplifyToleranceDeg: opts.simplifyToleranceDeg
 				});
 				if (repaired?.type === 'Polygon') polygons.push(repaired);
@@ -93,27 +96,31 @@ function vectorizeInternal(
 
 		if (polygons.length === 0) continue;
 
-		const geometry =
-			opts.mergeAdjacent && polygons.length > 1
-				? mergeGeometries(polygons)
-				: polygons.length === 1
-					? polygons[0]!
-					: { type: 'MultiPolygon' as const, coordinates: polygons.map((p) => p.coordinates) };
+		const emit = (geometry: Polygon | MultiPolygon) => {
+			features.push({
+				type: 'Feature',
+				properties: {
+					id: region.id,
+					regionId: region.id,
+					label: region.label ?? region.id,
+					side: region.side,
+					...(region.countryCode ? { countryCode: region.countryCode } : {}),
+					source,
+					fillColor: `#${region.rgb.map((v) => v.toString(16).padStart(2, '0')).join('')}`
+				},
+				geometry
+			});
+		};
 
-		if (!geometry) continue;
+		if (opts.mergeAdjacent && polygons.length > 1) {
+			const merged = mergeGeometries(polygons);
+			if (merged) emit(merged);
+			continue;
+		}
 
-		features.push({
-			type: 'Feature',
-			properties: {
-				id: region.id,
-				regionId: region.id,
-				label: region.label ?? region.id,
-				side: region.side,
-				source,
-				fillColor: `#${region.rgb.map((v) => v.toString(16).padStart(2, '0')).join('')}`
-			},
-			geometry
-		});
+		for (const poly of polygons) {
+			emit(poly);
+		}
 	}
 
 	return features;
@@ -131,11 +138,14 @@ export function vectorizeLabels(
 		minRegionPixels: number;
 		simplifyToleranceDeg: number;
 		mergeAdjacent: boolean;
+		simplifyPixelRadius?: number;
+		spikeWidthPx?: number;
+		keepHoles?: boolean;
 	}
 ): Feature[] {
 	return vectorizeInternal(labels, width, height, crop, regionByLabel, opts, (ring) => {
 		try {
-			return ringToGeoPolygon(ring, transform, projection, opts.simplifyToleranceDeg);
+			return ringToGeoPolygon(ring, transform, projection);
 		} catch {
 			return null;
 		}
