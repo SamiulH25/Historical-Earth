@@ -15,7 +15,7 @@ const AXIS_CODES = new Set([
 	'GOP'
 ]);
 
-const NEUTRAL_CODES = new Set(['ES', 'PT', 'CH', 'SE', 'GB', 'IE', 'IS']);
+const NEUTRAL_CODES = new Set(['ES', 'PT', 'CH', 'SE', 'IE', 'IS']);
 
 const LIBERATED_WESTERN_CODES = new Set(['FR', 'BE', 'NL', 'LU', 'DK', 'NO']);
 
@@ -32,7 +32,7 @@ export function classifyWw2PolitySide(code: string, date: string): PolitySide | 
 	if (date >= '1943-09-08' && upper === 'RSI') return 'axis';
 
 	if (AXIS_CODES.has(upper)) return 'axis';
-	if (upper === 'RU' || upper === 'SOP') return 'allies';
+	if (upper === 'GB' || upper === 'RU' || upper === 'SOP') return 'allies';
 	if (upper === 'IT' && date < '1943-09-08') return 'axis';
 	if (upper === 'ITK') return 'allies';
 

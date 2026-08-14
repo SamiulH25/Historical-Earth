@@ -1,0 +1,36 @@
+{
+  "fixture": "ww2-europe-1942-colored",
+  "date": "1942-06-01",
+  "georefMaxKm": 18.805188242606054,
+  "colorRegions": 8,
+  "countries": 19,
+  "mapimportCountries": [
+    "SK",
+    "CZ",
+    "VFR",
+    "DE",
+    "HR",
+    "RO",
+    "BG",
+    "FI",
+    "ES",
+    "GB",
+    "IT",
+    "RU"
+  ],
+  "scenarioCountries": [
+    "SOP",
+    "HU",
+    "PT",
+    "CH",
+    "SE",
+    "IE",
+    "TR"
+  ],
+  "maxEdgeKm": 147.08896801530085,
+  "warnings": [
+    "Georef residual 18.8 km — borders may misalign",
+    "Max country edge 147 km — check for spike artifacts",
+    "7 countries from scenario fallback: SOP, HU, PT, CH, SE, IE, TR"
+  ]
+}

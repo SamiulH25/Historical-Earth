@@ -1,41 +1,39 @@
 import maplibregl, { type Map, type StyleSpecification } from 'maplibre-gl';
-
-const CARTO_DARK =
-	'https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png';
-
 import { EUROPE_BBOX, EUROPE_VIEW } from './lib/europe';
 
+const ESRI_WORLD_IMAGERY =
+	'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
 const GLYPHS = 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf';
 
 function buildStyle(): StyleSpecification {
 	return {
 		version: 8,
-		name: 'maplab-flat',
+		name: 'maplab-satellite',
 		glyphs: GLYPHS,
 		sources: {
 			'basemap-raster': {
 				type: 'raster',
-				tiles: [CARTO_DARK],
+				tiles: [ESRI_WORLD_IMAGERY],
 				tileSize: 256,
-				attribution: '&copy; OpenStreetMap &copy; CARTO'
+				attribution: 'Esri, Maxar, Earthstar Geographics'
 			}
 		},
 		layers: [
 			{
 				id: 'background',
 				type: 'background',
-				paint: { 'background-color': '#0b0d12' }
+				paint: { 'background-color': '#05070d' }
 			},
 			{
 				id: 'basemap-raster',
 				type: 'raster',
 				source: 'basemap-raster',
 				paint: {
-					'raster-opacity': 0.55,
-					'raster-brightness-min': 0.05,
-					'raster-brightness-max': 0.45,
+					'raster-opacity': 1,
+					'raster-saturation': -0.55,
 					'raster-contrast': 0.2,
-					'raster-saturation': -0.6
+					'raster-brightness-min': 0.04,
+					'raster-brightness-max': 0.82
 				}
 			}
 		]

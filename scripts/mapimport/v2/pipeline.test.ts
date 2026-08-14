@@ -33,7 +33,7 @@ describe('mapimport v2 pipeline', () => {
 	);
 
 	it(
-		'CLI writes borders-v2.geojson',
+		'CLI writes country-assigned borders',
 		() => {
 			const result = spawnSync(TSX, [RUN_CLI, '--fixture', FIXTURE, '--force-georef'], {
 				cwd: ROOT,
@@ -41,10 +41,11 @@ describe('mapimport v2 pipeline', () => {
 				timeout: 120_000
 			});
 			expect(result.status).toBe(0);
-			const v2Path = join(FIXTURE_DIR, 'borders-v2.geojson');
-			expect(existsSync(v2Path)).toBe(true);
-			const geojson = JSON.parse(readFileSync(v2Path, 'utf8'));
-			expect(geojson.features.length).toBeGreaterThan(0);
+			const countryPath = join(FIXTURE_DIR, 'borders-by-country.geojson');
+			expect(existsSync(countryPath)).toBe(true);
+			const geojson = JSON.parse(readFileSync(countryPath, 'utf8'));
+			expect(geojson.features.length).toBeGreaterThan(10);
+			expect(geojson.features[0]?.properties?.countryCode).toBeTruthy();
 		},
 		120_000
 	);

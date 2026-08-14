@@ -31,6 +31,7 @@
 		"map:extract-boundaries": "tsx scripts/mapimport/extract-boundaries.ts",
 		"map:build-ww2-snapshot": "tsx scripts/mapimport/build-ww2-snapshot.ts",
 		"map:import": "tsx scripts/mapimport/v2/run-pipeline.ts",
+		"map:import-1942": "tsx scripts/mapimport/import-ww2-1942.ts",
 		"map:integrate": "tsx scripts/mapimport/integrate-snapshot.ts",
 		"map:emit": "tsx scripts/mapimport/emit-theater.ts",
 		"maplab:dev": "npm run dev --prefix maplab",

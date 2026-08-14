@@ -22,7 +22,15 @@ export interface PanelState {
 
 export interface PanelStatus {
 	featureCount?: number;
+	mapimportCount?: number;
 	importCount?: number;
+	colorRegionCount?: number;
+	georefMaxKm?: number;
+	maxEdgeKm?: number;
+	qualityWarnings?: string[];
+	sampleLine?: string;
+	sampleSnippet?: string;
+	scenarioCountries?: string[];
 	warnings: string[];
 	loading?: boolean;
 	error?: string;
@@ -73,8 +81,9 @@ export function createPanel(
 			<label><input type="checkbox" id="toggle-labels" /> Labels</label>
 		</div>
 		<p class="help" id="help-text">
-			<strong>Image view</strong> overlays extracted regions on the source map in pixel space — use this to validate extraction.
-			Switch to <strong>Geographic</strong> to check alignment with the OSM basemap.
+			<strong>Image view</strong> overlays extracted regions on the source map.
+			Click the image to sample a pixel color and see the nearest palette region.
+			Switch to <strong>Geographic</strong> to check alignment with the Esri satellite basemap.
 		</p>
 		<div id="status">Ready.</div>
 	`;
@@ -154,10 +163,36 @@ export function createPanel(
 			parts.push('Image view — pixel overlay');
 		}
 		if (status.featureCount != null) {
-			parts.push(`Snapshot: ${status.featureCount} features`);
+			const scan =
+				status.mapimportCount != null
+					? ` (${status.mapimportCount} from map scan)`
+					: '';
+			parts.push(`Snapshot: ${status.featureCount} features${scan}`);
 		}
 		if (status.importCount != null) {
-			parts.push(`Import: ${status.importCount} regions`);
+			parts.push(`Import: ${status.importCount} countries`);
+		}
+		if (status.colorRegionCount != null) {
+			parts.push(`${status.colorRegionCount} color regions`);
+		}
+		if (status.georefMaxKm != null) {
+			parts.push(`Georef: ${status.georefMaxKm.toFixed(1)} km`);
+		}
+		if (status.maxEdgeKm != null) {
+			parts.push(`Max edge: ${status.maxEdgeKm.toFixed(0)} km`);
+		}
+		if (status.sampleLine) {
+			parts.push(escapeHtml(status.sampleLine));
+		}
+		if (status.scenarioCountries && status.scenarioCountries.length > 0) {
+			parts.push(
+				`<span class="warn">Scenario fallback: ${escapeHtml(status.scenarioCountries.join(', '))}</span>`
+			);
+		}
+		if (status.qualityWarnings && status.qualityWarnings.length > 0) {
+			parts.push(
+				`<span class="warn">${status.qualityWarnings.map(escapeHtml).join(' · ')}</span>`
+			);
 		}
 		if (status.warnings.length > 0) {
 			parts.push(
@@ -165,6 +200,9 @@ export function createPanel(
 			);
 		}
 		statusEl.innerHTML = parts.length > 0 ? parts.join(' · ') : 'Ready.';
+		if (status.sampleSnippet) {
+			statusEl.innerHTML += `<pre class="snippet">${escapeHtml(status.sampleSnippet)}</pre>`;
+		}
 	}
 
 	return { setStatus };

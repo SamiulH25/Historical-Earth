@@ -59,6 +59,13 @@ function repairFragment(geometry: Polygon | MultiPolygon): Polygon | MultiPolygo
 	return repaired;
 }
 
+function repairPreferred(geometry: Polygon | MultiPolygon): Polygon | MultiPolygon | null {
+	return repairPolygon(geometry, {
+		maxEdgeThresholdKm: 500,
+		simplifyToleranceDeg: 0.015
+	});
+}
+
 export interface AssignCountriesOptions {
 	minFragmentKm2?: number;
 	minCoverageRatio?: number;
@@ -104,9 +111,13 @@ export function assignMapBordersToCountries(
 			const polity = polityByCode.get(directCode)!;
 			if (!isPoly(polity.geometry)) continue;
 			for (const poly of toPolygons(ext.geometry)) {
-				const clipped = safeIntersect(poly, polity.geometry);
-				if (!clipped) continue;
-				const repaired = repairFragment(clipped);
+				const candidate = opts.preferMapGeometry
+					? poly
+					: safeIntersect(poly, polity.geometry);
+				if (!candidate) continue;
+				const repaired = opts.preferMapGeometry
+					? repairPreferred(candidate)
+					: repairFragment(candidate);
 				if (!repaired) continue;
 				const list = fragmentsByCode.get(directCode) ?? [];
 				list.push(repaired);
@@ -159,13 +170,16 @@ export function assignMapBordersToCountries(
 		if (fragments.length > 0) {
 			const merged = mergeGeometries(fragments);
 			if (merged) {
-				const candidate = sanitizeGeometry(merged, MAX_MAP_EDGE_KM);
+				const edgeLimit =
+					opts.preferMapGeometry && directCodes.has(code) ? 500 : MAX_MAP_EDGE_KM;
+				const candidate = sanitizeGeometry(merged, edgeLimit);
 				const mapArea = geometryAreaKm2(candidate);
 				const passesCoverage =
 					directCodes.has(code) ||
 					mapArea >= referenceArea * minCoverage ||
 					mapArea >= MIN_MAP_AREA_KM2;
-				if (passesCoverage && maxGeometryEdgeKm(candidate) <= MAX_MAP_EDGE_KM) {
+				const passesEdge = maxGeometryEdgeKm(candidate) <= edgeLimit;
+				if (passesCoverage && passesEdge) {
 					geometry = candidate;
 					usedMap = true;
 				}

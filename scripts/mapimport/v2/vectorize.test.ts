@@ -66,4 +66,27 @@ describe('vectorizeLabels', () => {
 		const cleanCoords = (cleaned[0]!.geometry as { coordinates: number[][][] }).coordinates[0]!;
 		expect(cleanCoords.length).toBeLessThan(spikeCoords.length);
 	});
+
+	it('keeps an enclosed hole when keepHoles is true', () => {
+		const w = 30;
+		const h = 30;
+		const labels = new Uint16Array(w * h);
+		const region: PaletteRegion = { id: 'donut', rgb: [0, 200, 0] };
+		const regionByLabel = new Map<number, PaletteRegion>([[1, region]]);
+		for (let y = 5; y < 25; y++) {
+			for (let x = 5; x < 25; x++) labels[y * w + x] = 1;
+		}
+		for (let y = 12; y < 18; y++) {
+			for (let x = 12; x < 18; x++) labels[y * w + x] = 0;
+		}
+
+		const features = vectorizeLabels(
+			labels, w, h, { x: 0, y: 0 }, identityTransform, 'equirectangular', regionByLabel,
+			{ minRegionPixels: 20, simplifyToleranceDeg: 0.0001, mergeAdjacent: true, keepHoles: true }
+		);
+		expect(features.length).toBe(1);
+		expect(features[0]!.geometry?.type).toBe('Polygon');
+		const poly = features[0]!.geometry as { coordinates: number[][][] };
+		expect(poly.coordinates.length).toBeGreaterThanOrEqual(2);
+	});
 });

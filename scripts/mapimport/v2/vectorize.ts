@@ -1,5 +1,5 @@
 import type { Feature, MultiPolygon, Polygon } from 'geojson';
-import { extractComponentRings } from '../contour.js';
+import { extractComponentRings, findInteriorHoles, pointInRing } from '../contour.js';
 import { repairPolygon } from '../geometry-repair.js';
 import { pixelToLonLatProjected, type MapProjection } from '../projection.js';
 import { mergeGeometries } from '../../war/v2/overlap.js';
@@ -57,27 +57,40 @@ function vectorizeInternal(
 			if (labels[i] === label) mask[i] = 1;
 		}
 
-		const rings = extractComponentRings(
-			mask,
-			width,
-			height,
-			opts.minRegionPixels,
-			true,
-			opts.simplifyPixelRadius ?? 0,
-			opts.spikeWidthPx ?? 0
+		const outers = extractComponentRings(
+			mask, width, height, opts.minRegionPixels, true,
+			opts.simplifyPixelRadius ?? 0, opts.spikeWidthPx ?? 0
 		);
-		const polygons: Polygon[] = [];
+		const holes = opts.keepHoles
+			? findInteriorHoles(mask, width, height, Math.max(16, Math.floor(opts.minRegionPixels / 8)))
+			: [];
 
-		for (const ring of rings) {
+		const polygons: Polygon[] = [];
+		for (const ring of outers) {
 			if (ring.length < 4) continue;
-			const offsetRing = ring.map(([x, y]) => [x + crop.x, y + crop.y] as [number, number]);
-			let poly: Polygon;
+			const offsetOuter = ring.map(([x, y]) => [x + crop.x, y + crop.y] as [number, number]);
+			let poly: Polygon | null;
 			try {
-				poly = toPolygon(offsetRing);
+				poly = toPolygon(offsetOuter);
 			} catch {
 				continue;
 			}
 			if (!poly) continue;
+			if (opts.keepHoles && poly.type === 'Polygon') {
+				const holeRings: [number, number][][] = [];
+				for (const hole of holes) {
+					const sample = hole[0]!;
+					if (!pointInRing(sample, ring)) continue;
+					const offsetHole = hole.map(([x, y]) => [x + crop.x, y + crop.y] as [number, number]);
+					const holePoly = toPolygon(offsetHole);
+					if (holePoly?.type === 'Polygon' && holePoly.coordinates[0]) {
+						holeRings.push(holePoly.coordinates[0] as [number, number][]);
+					}
+				}
+				if (holeRings.length > 0) {
+					poly = { type: 'Polygon', coordinates: [poly.coordinates[0]!, ...holeRings] };
+				}
+			}
 
 			if (source === 'mapimport-v2') {
 				const repaired = repairPolygon(poly, {

@@ -193,6 +193,38 @@ export function stripPixelSpikes(
 	return pts;
 }
 
+export function pointInRing(pt: [number, number], ring: [number, number][]): boolean {
+	let inside = false;
+	for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+		const xi = ring[i]![0];
+		const yi = ring[i]![1];
+		const xj = ring[j]![0];
+		const yj = ring[j]![1];
+		const intersect =
+			yi > pt[1] !== yj > pt[1] &&
+			pt[0] < ((xj - xi) * (pt[1] - yi)) / (yj - yi + 1e-12) + xi;
+		if (intersect) inside = !inside;
+	}
+	return inside;
+}
+
+export function findInteriorHoles(
+	mask: Uint8Array,
+	w: number,
+	h: number,
+	minPixels: number
+): [number, number][][] {
+	const inverse = new Uint8Array(mask.length);
+	for (let i = 0; i < mask.length; i++) inverse[i] = mask[i] ? 0 : 1;
+	const rings = extractComponentRings(inverse, w, h, minPixels, false, 0, 0);
+	const holes: [number, number][][] = [];
+	for (const ring of rings) {
+		const touchesEdge = ring.some(([x, y]) => x <= 1 || y <= 1 || x >= w - 2 || y >= h - 2);
+		if (!touchesEdge && ring.length >= 4) holes.push(ring);
+	}
+	return holes;
+}
+
 /** Flood each component and trace its outer ring. */
 export function extractComponentRings(
 	mask: Uint8Array,

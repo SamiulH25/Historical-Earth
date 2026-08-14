@@ -2,8 +2,10 @@ import { createMap, frameEurope, setBasemapVisible } from './map';
 import { loadBorders, removeBorders, addBorderLabels, removeBorderLabels, setBordersVisible, setLabelsVisible } from './layers/borders';
 import { loadImport, removeImport, setImportVisible } from './layers/import';
 import { loadReference, removeReference, setReferenceVisible } from './layers/reference';
-import { createPanel, defaultPanelState, type PanelState } from './ui/panel';
+import { createPanel, defaultPanelState, type PanelStatus } from './ui/panel';
 import { clearImageView, loadImageView } from './views/image-view';
+import { loadFixtureQuality, loadGeorefResidual } from './lib/quality';
+import { formatSampleLine } from './lib/sample-color';
 
 const mapEl = document.getElementById('map')!;
 const imageWrap = document.getElementById('image-view')!;
@@ -12,6 +14,13 @@ const map = createMap(mapEl);
 const panelRoot = document.getElementById('panel')!;
 let state = defaultPanelState();
 let reloadToken = 0;
+let lastStatus: PanelStatus = { warnings: [] };
+let disposeImage: (() => void) | undefined;
+
+function publish(partial: PanelStatus): void {
+	lastStatus = { ...lastStatus, ...partial, warnings: partial.warnings ?? lastStatus.warnings };
+	panel.setStatus(lastStatus);
+}
 
 const panel = createPanel(panelRoot, state, (next) => {
 	const fixtureChanged = next.fixture !== state.fixture;
@@ -66,12 +75,36 @@ async function reloadLayers(): Promise<void> {
 
 	try {
 		if (state.viewMode === 'image') {
+			disposeImage?.();
 			clearImageView(imageCanvas);
-			const imageView = await loadImageView(imageCanvas, state.fixture);
+			const [imageView, quality] = await Promise.all([
+				loadImageView(imageCanvas, state.fixture, ({ hex, regionId, snippet }) => {
+					publish({
+						sampleLine: formatSampleLine(hex, regionId),
+						sampleSnippet: snippet,
+						warnings: lastStatus.warnings
+					});
+				}),
+				loadFixtureQuality(state.fixture)
+			]);
 			if (token !== reloadToken) return;
-			panel.setStatus({ importCount: imageView.featureCount, warnings: [] });
+			disposeImage = imageView.dispose;
+			publish({
+				importCount: imageView.featureCount,
+				colorRegionCount: quality?.colorRegions,
+				georefMaxKm: quality?.georefMaxKm ?? undefined,
+				maxEdgeKm: quality?.maxEdgeKm,
+				qualityWarnings: quality?.warnings,
+				scenarioCountries: quality?.scenarioCountries,
+				sampleLine: undefined,
+				sampleSnippet: undefined,
+				warnings: []
+			});
 			return;
 		}
+
+		disposeImage?.();
+		disposeImage = undefined;
 
 		removeBorders(map);
 		removeImport(map);
@@ -80,13 +113,21 @@ async function reloadLayers(): Promise<void> {
 
 		const warnings: string[] = [];
 		let featureCount: number | undefined;
+		let mapimportCount: number | undefined;
 		let importCount: number | undefined;
+		let colorRegionCount: number | undefined;
+		let georefMaxKm: number | undefined;
+		let maxEdgeKm: number | undefined;
+		let qualityWarnings: string[] | undefined;
 		let labelData: import('./layers/borders').BorderLayerHandles['labels'] | undefined;
+
+		const qualityPromise = loadFixtureQuality(state.fixture);
 
 		if (state.showBorders) {
 			const borders = await loadBorders(map, state.snapshotDate);
 			if (token !== reloadToken) return;
 			featureCount = borders.validation.featureCount;
+			mapimportCount = borders.validation.mapimportCount;
 			warnings.push(...borders.validation.warnings);
 			labelData = borders.labels;
 		}
@@ -108,8 +149,27 @@ async function reloadLayers(): Promise<void> {
 			if (token !== reloadToken) return;
 			warnings.push(...ref.validation.warnings);
 			if (ref.validation.maxResidualKm != null) {
-				warnings.unshift(`Projection: webMercator · residual ${ref.validation.maxResidualKm.toFixed(1)} km`);
+				georefMaxKm = ref.validation.maxResidualKm;
+				warnings.unshift(
+					`Georef residual ${ref.validation.maxResidualKm.toFixed(1)} km (${ref.validation.projection ?? 'equirectangular'})`
+				);
 			}
+		}
+
+		const quality = await qualityPromise;
+		if (token !== reloadToken) return;
+		let scenarioCountries: string[] | undefined;
+		if (quality) {
+			colorRegionCount = quality.colorRegions;
+			maxEdgeKm = quality.maxEdgeKm;
+			qualityWarnings = quality.warnings;
+			scenarioCountries = quality.scenarioCountries;
+			if (georefMaxKm == null && quality.georefMaxKm != null) {
+				georefMaxKm = quality.georefMaxKm;
+			}
+		} else {
+			const residual = await loadGeorefResidual(state.fixture);
+			if (residual != null) georefMaxKm = residual;
 		}
 
 		if (state.showLabels && labelData) {
@@ -119,7 +179,17 @@ async function reloadLayers(): Promise<void> {
 		applyGeoVisibility();
 		frameEurope(map);
 
-		panel.setStatus({ featureCount, importCount, warnings });
+		panel.setStatus({
+			featureCount,
+			mapimportCount,
+			importCount,
+			colorRegionCount,
+			georefMaxKm,
+			maxEdgeKm,
+			qualityWarnings,
+			scenarioCountries,
+			warnings
+		});
 	} catch (err) {
 		if (token !== reloadToken) return;
 		const message = err instanceof Error ? err.message : String(err);

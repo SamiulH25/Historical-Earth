@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { buildGeorefRef, fitAffineTransform } from '../affine.js';
+import { buildGeorefRef, fitAffineRejectOutliers, fitAffineTransform } from '../affine.js';
 import { decodeImageFile } from '../image.js';
 import { buildSeparableTransform, pixelToLonLatProjected } from '../projection.js';
 import { haversineKm } from '../../war/v2/geometry.js';
@@ -34,7 +34,12 @@ export function resolveGeoref(
 	} else {
 		const pointsPath = join(fixtureDir, pipeline.points);
 		points = controlPointsFileSchema.parse(JSON.parse(readFileSync(pointsPath, 'utf8'))).points;
-		transform = fitAffineTransform(points);
+		transform = pipeline.gcpOutlierKm
+			? fitAffineRejectOutliers(points, pipeline.gcpOutlierKm, (t, p) => {
+					const fitted = pixelToLonLatProjected(t, projection, p.pixel[0], p.pixel[1]);
+					return haversineKm(p.lonlat, fitted);
+				})
+			: fitAffineTransform(points);
 	}
 
 	const refBase = buildGeorefRef(imagePath, image.width, image.height, points, transform);
@@ -48,11 +53,13 @@ export function resolveGeoref(
 		};
 	});
 	const errors = residualPoints.map((r) => r.errorKm);
-	const maxKm = Math.max(...errors, 0);
-	const meanKm = errors.length ? errors.reduce((s, e) => s + e, 0) / errors.length : 0;
-	const rmsKm = errors.length
-		? Math.sqrt(errors.reduce((s, e) => s + e * e, 0) / errors.length)
-		: 0;
+	const inlierErrors = pipeline.gcpOutlierKm
+		? errors.filter((e) => e <= pipeline.gcpOutlierKm!)
+		: errors;
+	const stats = inlierErrors.length ? inlierErrors : errors;
+	const maxKm = Math.max(...stats, 0);
+	const meanKm = stats.length ? stats.reduce((s, e) => s + e, 0) / stats.length : 0;
+	const rmsKm = stats.length ? Math.sqrt(stats.reduce((s, e) => s + e * e, 0) / stats.length) : 0;
 
 	return georefRefSchema.parse({
 		image: refBase.image,

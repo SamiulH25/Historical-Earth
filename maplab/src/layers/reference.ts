@@ -58,22 +58,20 @@ function imageCoordinates(ref: GeorefRef): [
 	[number, number],
 	[number, number]
 ] {
-	const content = ref.contentBounds ?? { x: 0, y: 0, width: ref.width, height: ref.height };
-	const left = content.x;
-	const right = content.x + content.width - 1;
-	const top = content.y;
-	const bottom = content.y + content.height - 1;
+	const w = ref.width - 1;
+	const h = ref.height - 1;
 	return [
-		pixelToLonLat(ref, left, top),
-		pixelToLonLat(ref, right, top),
-		pixelToLonLat(ref, right, bottom),
-		pixelToLonLat(ref, left, bottom)
+		pixelToLonLat(ref, 0, 0),
+		pixelToLonLat(ref, w, 0),
+		pixelToLonLat(ref, w, h),
+		pixelToLonLat(ref, 0, h)
 	];
 }
 
 export interface ReferenceValidation {
 	warnings: string[];
 	maxResidualKm?: number;
+	projection?: GeorefRef['projection'];
 }
 
 export interface ReferenceLayerHandles {
@@ -120,7 +118,8 @@ export async function loadReference(map: Map, fixture: string): Promise<Referenc
 	return {
 		validation: {
 			warnings,
-			maxResidualKm: ref.residuals?.maxKm
+			maxResidualKm: ref.residuals?.maxKm,
+			projection: ref.projection ?? 'equirectangular'
 		}
 	};
 }

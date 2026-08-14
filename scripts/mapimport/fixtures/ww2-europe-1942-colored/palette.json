@@ -23,25 +23,30 @@
 			"id": "germany-reich",
 			"rgb": [0, 0, 0],
 			"label": "Germany",
-			"side": "axis"
+			"side": "axis",
+			"countryCode": "DE",
+			"maxDistSq": 900
 		},
 		{
 			"id": "vichy",
 			"rgb": [248, 200, 196],
 			"label": "Vichy France",
-			"side": "axis"
+			"side": "axis",
+			"countryCode": "VFR"
 		},
 		{
 			"id": "ussr",
 			"rgb": [232, 72, 56],
 			"label": "USSR",
-			"side": "allies"
+			"side": "allies",
+			"countryCode": "RU"
 		},
 		{
 			"id": "uk-allies",
 			"rgb": [64, 196, 56],
 			"label": "UK / Allies",
-			"side": "allies"
+			"side": "allies",
+			"countryCode": "GB"
 		},
 		{
 			"id": "neutral",

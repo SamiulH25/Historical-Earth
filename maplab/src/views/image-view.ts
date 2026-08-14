@@ -1,9 +1,11 @@
 import type { Feature, FeatureCollection } from 'geojson';
 import { fixtureUrl } from '../lib/paths';
 import { colorForFeature } from '../lib/colors';
+import { nearestPaletteRegion, paletteSnippet, rgbToHex } from '../lib/sample-color';
 
 export interface ImageViewHandles {
 	featureCount: number;
+	dispose: () => void;
 }
 
 function drawRing(
@@ -42,11 +44,13 @@ function walkRings(geometry: Feature['geometry'], fn: (ring: [number, number][])
 
 export async function loadImageView(
 	canvas: HTMLCanvasElement,
-	fixture: string
+	fixture: string,
+	onSample?: (payload: { hex: string; regionId: string | null; snippet: string }) => void
 ): Promise<ImageViewHandles> {
-	const [imgRes, geoRes] = await Promise.all([
+	const [imgRes, geoRes, palRes] = await Promise.all([
 		fetch(fixtureUrl(fixture, 'map.png')),
-		fetch(fixtureUrl(fixture, 'borders-pixel.geojson'))
+		fetch(fixtureUrl(fixture, 'borders-pixel.geojson')),
+		fetch(fixtureUrl(fixture, 'palette.json'))
 	]);
 	if (!imgRes.ok) throw new Error(`Failed to load map.png: ${imgRes.status}`);
 	if (!geoRes.ok) throw new Error(`Failed to load borders-pixel.geojson: ${geoRes.status}`);
@@ -54,6 +58,9 @@ export async function loadImageView(
 	const blob = await imgRes.blob();
 	const img = await createImageBitmap(blob);
 	const geojson = (await geoRes.json()) as FeatureCollection;
+	const palette = palRes.ok
+		? ((await palRes.json()) as { regions: { id: string; rgb: [number, number, number] }[] })
+		: { regions: [] };
 
 	canvas.width = img.width;
 	canvas.height = img.height;
@@ -68,7 +75,31 @@ export async function loadImageView(
 		walkRings(feature.geometry, (ring) => drawRing(ctx, ring, fill));
 	}
 
-	return { featureCount: geojson.features.length };
+	const onClick = (ev: MouseEvent) => {
+		const rect = canvas.getBoundingClientRect();
+		const scaleX = canvas.width / rect.width;
+		const scaleY = canvas.height / rect.height;
+		const x = Math.floor((ev.clientX - rect.left) * scaleX);
+		const y = Math.floor((ev.clientY - rect.top) * scaleY);
+		if (x < 0 || y < 0 || x >= canvas.width || y >= canvas.height) return;
+		const pixel = ctx.getImageData(x, y, 1, 1).data;
+		const r = pixel[0]!;
+		const g = pixel[1]!;
+		const b = pixel[2]!;
+		const hex = rgbToHex(r, g, b);
+		const nearest = nearestPaletteRegion(r, g, b, palette.regions ?? []);
+		onSample?.({
+			hex,
+			regionId: nearest?.id ?? null,
+			snippet: paletteSnippet(nearest?.id ?? 'new-region', [r, g, b])
+		});
+	};
+	canvas.addEventListener('click', onClick);
+
+	return {
+		featureCount: geojson.features.length,
+		dispose: () => canvas.removeEventListener('click', onClick)
+	};
 }
 
 export function clearImageView(canvas: HTMLCanvasElement): void {

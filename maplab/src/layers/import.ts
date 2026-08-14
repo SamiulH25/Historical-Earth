@@ -20,17 +20,18 @@ function enrichImportFeatures(features: Feature[]): Feature[] {
 	return features.map((f) => {
 		const props = { ...(f.properties ?? {}) };
 		props._fillColor = colorForFeature(props);
-		props._regionLabel = props.label ?? props.regionId ?? props.id ?? 'region';
+		props._regionLabel =
+			props.countryCode ?? props.label ?? props.regionId ?? props.id ?? 'region';
 		return { ...f, properties: props };
 	});
 }
 
 async function fetchImportGeojson(fixture: string): Promise<FeatureCollection> {
-	const v2 = await fetch(fixtureUrl(fixture, 'borders-v2.geojson'));
-	if (v2.ok) return (await v2.json()) as FeatureCollection;
-	const res = await fetch(fixtureUrl(fixture, 'borders.geojson'));
-	if (!res.ok) throw new Error(`Failed to load borders for ${fixture}: ${res.status}`);
-	return (await res.json()) as FeatureCollection;
+	for (const file of ['borders-by-country.geojson', 'borders.geojson', 'borders-v2.geojson']) {
+		const res = await fetch(fixtureUrl(fixture, file));
+		if (res.ok) return (await res.json()) as FeatureCollection;
+	}
+	throw new Error(`Failed to load import borders for ${fixture}`);
 }
 
 export async function loadImport(map: Map, fixture: string): Promise<ImportLayerHandles> {

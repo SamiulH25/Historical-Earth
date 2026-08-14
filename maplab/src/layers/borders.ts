@@ -16,6 +16,7 @@ export interface BorderSnapshot {
 
 export interface BorderValidation {
 	featureCount: number;
+	mapimportCount: number;
 	warnings: string[];
 }
 
@@ -42,7 +43,11 @@ function validateFeatures(features: Feature[]): BorderValidation {
 		warnings.push(`${missingName} feature(s) missing name/label`);
 	}
 
-	return { featureCount: features.length, warnings };
+	const mapimportCount = features.filter((f) =>
+		String(f.properties?.source ?? '').includes('mapimport')
+	).length;
+
+	return { featureCount: features.length, mapimportCount, warnings };
 }
 
 function enrichFeatures(features: Feature[]): Feature[] {

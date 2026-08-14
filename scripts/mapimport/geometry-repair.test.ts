@@ -49,7 +49,7 @@ describe('geometry-repair', () => {
 			coordinates: [spike.coordinates, good.coordinates]
 		});
 		expect(repaired).not.toBeNull();
-		expect(maxGeometryEdgeKm(repaired!)).toBeLessThan(400);
+		expect(maxGeometryEdgeKm(repaired!)).toBeLessThan(150);
 	});
 
 	it('validateSnapshotFeatures reports missing codes and spike edges', () => {

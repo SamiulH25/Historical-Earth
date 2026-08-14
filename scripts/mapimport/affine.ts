@@ -104,6 +104,27 @@ export function fitAffineTransform(points: ControlPoint[]): AffineTransform {
 	return { type: 'affine', forward, inverse };
 }
 
+export function fitAffineRejectOutliers(
+	points: ControlPoint[],
+	outlierKm: number,
+	residualKm: (transform: AffineTransform, point: ControlPoint) => number
+): AffineTransform {
+	let current = points;
+	for (let iter = 0; iter < 4; iter++) {
+		if (current.length < 3) {
+			throw new Error('Not enough control points after outlier rejection');
+		}
+		const transform = fitAffineTransform(current);
+		const kept = current.filter((p) => residualKm(transform, p) <= outlierKm);
+		if (kept.length === current.length) return transform;
+		if (kept.length < 3) {
+			throw new Error('Not enough control points after outlier rejection');
+		}
+		current = kept;
+	}
+	return fitAffineTransform(current);
+}
+
 export function pixelToLonLat(transform: AffineTransform, x: number, y: number): LonLat {
 	const [row0, row1] = transform.forward;
 	return [row0[0] * x + row0[1] * y + row0[2], row1[0] * x + row1[1] * y + row1[2]];

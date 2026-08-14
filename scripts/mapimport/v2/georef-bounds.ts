@@ -8,10 +8,11 @@ export interface GeographicBounds {
 	south: number;
 }
 
-/** Detect colored map panel pixels, excluding white margins and black text. */
+/** Detect colored map panel, excluding white margins, black text, and top legend band. */
 export function detectContentBounds(
 	image: DecodedImage,
-	maxX = image.width - 1
+	maxX = image.width - 1,
+	minMapY = 120
 ): { x: number; y: number; width: number; height: number } {
 	const { width, height, data } = image;
 	let minX = width;
@@ -42,6 +43,8 @@ export function detectContentBounds(
 	if (minX > maxXFound || minY > maxY) {
 		return { x: 0, y: 0, width: image.width, height: image.height };
 	}
+
+	minY = Math.max(minY, minMapY);
 
 	return {
 		x: minX,

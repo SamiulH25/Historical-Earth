@@ -13,7 +13,8 @@ export type SnapshotDate = (typeof SNAPSHOT_DATES)[number];
 export const FIXTURES = [
 	'ww2-europe-1942-colored',
 	'ww2-eastern-1942',
-	'ww2-western-1944'
+	'ww2-europe-1942-political',
+	'ww2-europe-1942-nazi'
 ] as const;
 
 export type FixtureName = (typeof FIXTURES)[number];

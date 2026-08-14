@@ -66,7 +66,9 @@ function filterSpikeVertices(ring: LonLat[], maxEdgeKmThreshold: number): LonLat
 		const prev = filtered[filtered.length - 1]!;
 		const curr = sanitized[i]!;
 		const next = sanitized[i + 1]!;
-		if (haversineKm(prev, curr) > maxEdgeKmThreshold && haversineKm(curr, next) > maxEdgeKmThreshold) {
+		const edgeIn = haversineKm(prev, curr);
+		const edgeOut = haversineKm(curr, next);
+		if (edgeIn > maxEdgeKmThreshold || edgeOut > maxEdgeKmThreshold) {
 			continue;
 		}
 		filtered.push(curr);
@@ -116,7 +118,7 @@ export function repairPolygon(
 	opts: RepairPolygonOptions = {}
 ): Polygon | MultiPolygon | null {
 	const options: Required<RepairPolygonOptions> = {
-		maxEdgeThresholdKm: opts.maxEdgeThresholdKm ?? 400,
+		maxEdgeThresholdKm: opts.maxEdgeThresholdKm ?? 120,
 		minRingAreaKm2: opts.minRingAreaKm2 ?? 1,
 		simplifyToleranceDeg: opts.simplifyToleranceDeg ?? 0.01
 	};
@@ -154,7 +156,7 @@ export function repairPolygon(
 /** Remove degenerate long edges from rings without dropping whole polygons. */
 export function sanitizeGeometry(
 	geometry: Polygon | MultiPolygon,
-	maxEdgeKmThreshold = 500
+	maxEdgeKmThreshold = 150
 ): Polygon | MultiPolygon {
 	const polygons =
 		geometry.type === 'Polygon' ? [geometry] : geometry.coordinates.map((c) => ({
