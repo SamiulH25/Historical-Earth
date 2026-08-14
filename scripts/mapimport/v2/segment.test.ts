@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { decodeImageFile } from '../image.js';
 import { segmentByPalette, rgbToLab, deltaE, morphOpenClose } from './segment.js';
-import { paletteFileSchema } from './types.js';
+import { paletteFileSchema, pipelineConfigSchema } from './types.js';
 
 const FIXTURE = join(
 	import.meta.dirname,
@@ -84,6 +84,28 @@ describe('segmentByPalette', () => {
 		});
 		expect(rgb.labels[0]).toBe(1);
 		expect(lab.labels[0]).toBe(0);
+	});
+
+	it('labels the colored fixture crop when using pipeline colorSpace and morph opts', () => {
+		const palette = paletteFileSchema.parse(
+			JSON.parse(readFileSync(join(FIXTURE, 'palette.json'), 'utf8'))
+		);
+		const pipeline = pipelineConfigSchema.parse(
+			JSON.parse(readFileSync(join(FIXTURE, 'pipeline.json'), 'utf8'))
+		);
+		const image = decodeImageFile(join(FIXTURE, 'map.png'));
+		const result = segmentByPalette(image, { x: 400, y: 400, width: 200, height: 200 }, palette, {
+			cleanup: pipeline.segmentCleanup,
+			colorSpace: pipeline.colorSpace,
+			morphOpenRadius: pipeline.morphOpenRadius,
+			morphCloseRadius: pipeline.morphCloseRadius
+		});
+		let labeled = 0;
+		for (let i = 0; i < result.labels.length; i++) {
+			if (result.labels[i]! > 0) labeled++;
+		}
+		expect(pipeline.colorSpace).toBe('lab');
+		expect(labeled).toBeGreaterThan(100);
 	});
 });
 
