@@ -1,13 +1,21 @@
 {
 	"image": "map.png",
-	"crop": { "x": 0, "y": 0, "width": 2500, "height": 3400 },
+	"crop": { "x": 0, "y": 0, "width": 3000, "height": 3400 },
 	"points": "points.json",
 	"palette": "palette.json",
-	"useContentBounds": true,
-	"geographicBounds": { "west": -25, "east": 45, "north": 71, "south": 20 },
-	"projection": "webMercator",
+	"useContentBounds": false,
+	"projection": "equirectangular",
 	"maxGeorefResidualKm": 80,
-	"minRegionPixels": 1500,
-	"simplifyToleranceDeg": 0.025,
-	"mergeAdjacent": true
+	"minRegionPixels": 800,
+	"simplifyToleranceDeg": 0.018,
+	"mergeAdjacent": true,
+	"segmentCleanup": true,
+	"simplifyPixelRadius": 1.5,
+	"colorSpace": "lab",
+	"morphOpenRadius": 1,
+	"morphCloseRadius": 1,
+	"gcpOutlierKm": 25,
+	"spikeWidthPx": 3,
+	"keepHoles": true,
+	"preferMapGeometry": true
 }

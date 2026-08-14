@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadPipelineConfig } from './extract.js';
 import { paletteFileSchema, pipelineConfigSchema } from './types.js';
@@ -23,8 +24,37 @@ describe('pipelineConfigSchema defaults', () => {
 		const pipeline = loadPipelineConfig(
 			join(import.meta.dirname, '../fixtures/ww2-europe-1942-colored')
 		);
-		expect(pipeline.colorSpace).toBe('rgb');
-		expect(pipeline.preferMapGeometry).toBe(false);
+		expect(pipeline.colorSpace).toBe('lab');
+		expect(pipeline.preferMapGeometry).toBe(true);
+	});
+
+	it('colored fixture opts into every new pipeline flag', () => {
+		const raw = JSON.parse(
+			readFileSync(
+				join(import.meta.dirname, '../fixtures/ww2-europe-1942-colored/pipeline.json'),
+				'utf8'
+			)
+		);
+		const parsed = pipelineConfigSchema.parse(raw);
+		expect(parsed.colorSpace).toBe('lab');
+		expect(parsed.morphOpenRadius).toBe(1);
+		expect(parsed.morphCloseRadius).toBe(1);
+		expect(parsed.gcpOutlierKm).toBe(25);
+		expect(parsed.spikeWidthPx).toBe(3);
+		expect(parsed.keepHoles).toBe(true);
+		expect(parsed.preferMapGeometry).toBe(true);
+	});
+
+	it('political fixture opts into spike stripping and holes', () => {
+		const raw = JSON.parse(
+			readFileSync(
+				join(import.meta.dirname, '../fixtures/ww2-europe-1942-political/pipeline.json'),
+				'utf8'
+			)
+		);
+		const parsed = pipelineConfigSchema.parse(raw);
+		expect(parsed.spikeWidthPx).toBe(3);
+		expect(parsed.keepHoles).toBe(true);
 	});
 });
 

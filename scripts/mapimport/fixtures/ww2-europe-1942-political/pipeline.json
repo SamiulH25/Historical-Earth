@@ -1,0 +1,16 @@
+{
+	"image": "map.png",
+	"crop": { "x": 0, "y": 0, "width": 3840, "height": 3615 },
+	"points": "points.json",
+	"palette": "palette.json",
+	"useContentBounds": false,
+	"projection": "equirectangular",
+	"maxGeorefResidualKm": 200,
+	"minRegionPixels": 800,
+	"simplifyToleranceDeg": 0.018,
+	"mergeAdjacent": true,
+	"segmentCleanup": true,
+	"simplifyPixelRadius": 1.5,
+	"spikeWidthPx": 3,
+	"keepHoles": true
+}
