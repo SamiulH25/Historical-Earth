@@ -125,6 +125,7 @@ export function segmentByPalette(
 	const regionByLabel = new Map<number, PaletteRegion>();
 	const ignore = palette.ignore.map(hexToRgb);
 	const maxDistByIndex = palette.regions.map((r) => r.maxDistSq ?? DEFAULT_MAX_DIST_SQ);
+	const labByIndex = palette.regions.map((r) => rgbToLab(...r.rgb));
 
 	for (let i = 0; i < palette.regions.length; i++) {
 		regionByLabel.set(i + 1, palette.regions[i]!);
@@ -142,17 +143,32 @@ export function segmentByPalette(
 				continue;
 			}
 
-			let best = 0;
-			let bestDist = Infinity;
-			for (let i = 0; i < palette.regions.length; i++) {
-				const d = colorDist(r, g, b, palette.regions[i]!.rgb);
-				if (d < bestDist) {
-					bestDist = d;
-					best = i + 1;
+			if (opts.colorSpace === 'lab') {
+				const lab = rgbToLab(r, g, b);
+				let best = 0;
+				let bestDist = Infinity;
+				for (let i = 0; i < palette.regions.length; i++) {
+					const d = deltaE(lab, labByIndex[i]!);
+					if (d < bestDist) {
+						bestDist = d;
+						best = i + 1;
+					}
 				}
+				const threshold = best > 0 ? (palette.regions[best - 1]!.maxLabDist ?? 18) : 18;
+				labels[idx] = bestDist <= threshold ? best : 0;
+			} else {
+				let best = 0;
+				let bestDist = Infinity;
+				for (let i = 0; i < palette.regions.length; i++) {
+					const d = colorDist(r, g, b, palette.regions[i]!.rgb);
+					if (d < bestDist) {
+						bestDist = d;
+						best = i + 1;
+					}
+				}
+				const threshold = best > 0 ? maxDistByIndex[best - 1]! : DEFAULT_MAX_DIST_SQ;
+				labels[idx] = bestDist <= threshold ? best : 0;
 			}
-			const threshold = best > 0 ? maxDistByIndex[best - 1]! : DEFAULT_MAX_DIST_SQ;
-			labels[idx] = bestDist <= threshold ? best : 0;
 		}
 	}
 

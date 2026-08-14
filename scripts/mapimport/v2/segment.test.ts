@@ -47,6 +47,44 @@ describe('segmentByPalette', () => {
 		const result = segmentByPalette(image, { x: 0, y: 0, width: 4, height: 4 }, palette);
 		expect(result.labels.every((l) => l === 0)).toBe(true);
 	});
+
+	it('lab mode does not assign vichy pink to the axis palette entry', () => {
+		const png = new PNG({ width: 2, height: 1 });
+		png.data[0] = 100; png.data[1] = 132; png.data[2] = 200; png.data[3] = 255;
+		png.data[4] = 248; png.data[5] = 200; png.data[6] = 196; png.data[7] = 255;
+		const image = { width: 2, height: 1, data: png.data };
+		const palette = paletteFileSchema.parse({
+			regions: [
+				{ id: 'axis', rgb: [100, 132, 200], maxLabDist: 18 },
+				{ id: 'vichy', rgb: [248, 200, 196], maxLabDist: 18 }
+			]
+		});
+		const result = segmentByPalette(image, { x: 0, y: 0, width: 2, height: 1 }, palette, {
+			cleanup: false,
+			colorSpace: 'lab'
+		});
+		expect(result.labels[0]).toBe(1);
+		expect(result.labels[1]).toBe(2);
+	});
+
+	it('lab mode can reject a pixel that RGB mode would accept', () => {
+		const png = new PNG({ width: 1, height: 1 });
+		png.data[0] = 180; png.data[1] = 80; png.data[2] = 80; png.data[3] = 255;
+		const image = { width: 1, height: 1, data: png.data };
+		const palette = paletteFileSchema.parse({
+			regions: [{ id: 'ussr', rgb: [232, 72, 56], maxDistSq: 40000, maxLabDist: 12 }]
+		});
+		const rgb = segmentByPalette(image, { x: 0, y: 0, width: 1, height: 1 }, palette, {
+			cleanup: false,
+			colorSpace: 'rgb'
+		});
+		const lab = segmentByPalette(image, { x: 0, y: 0, width: 1, height: 1 }, palette, {
+			cleanup: false,
+			colorSpace: 'lab'
+		});
+		expect(rgb.labels[0]).toBe(1);
+		expect(lab.labels[0]).toBe(0);
+	});
 });
 
 describe('rgbToLab', () => {
