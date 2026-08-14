@@ -2,52 +2,11 @@ import type { FeatureCollection } from 'geojson';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { decodeImageFile } from '../image.js';
-import { buildSeparableTransform } from '../projection.js';
-import { georefRefSchema, type ControlPoint } from '../types.js';
+import { georefRefSchema } from '../types.js';
+import { resolveGeoref } from './georef.js';
 import { segmentByPalette } from './segment.js';
-import { boundsToCornerPoints, detectContentBounds } from './georef-bounds.js';
 import { paletteFileSchema, pipelineConfigSchema, type PipelineConfig } from './types.js';
 import { vectorizeLabels, vectorizeLabelsPixel } from './vectorize.js';
-
-function resolveGeoref(
-	fixtureDir: string,
-	imagePath: string,
-	image: ReturnType<typeof decodeImageFile>,
-	pipeline: PipelineConfig
-): ReturnType<typeof georefRefSchema.parse> {
-	const cropRight = pipeline.crop.x + pipeline.crop.width - 1;
-	const content = detectContentBounds(image, cropRight);
-	const projection = pipeline.projection;
-
-	if (!pipeline.geographicBounds) {
-		throw new Error('pipeline.json must define geographicBounds');
-	}
-
-	const transform = buildSeparableTransform(content, pipeline.geographicBounds, projection);
-	const points = pipeline.useContentBounds
-		? boundsToCornerPoints(content, pipeline.geographicBounds)
-		: JSON.parse(readFileSync(join(fixtureDir, pipeline.points), 'utf8')).points;
-
-	return georefRefSchema.parse({
-		image: imagePath,
-		width: image.width,
-		height: image.height,
-		transform,
-		projection,
-		contentBounds: content,
-		residuals: {
-			maxKm: 0,
-			meanKm: 0,
-			rmsKm: 0,
-			points: points.map((p: ControlPoint) => ({
-				pixel: p.pixel,
-				expected: p.lonlat,
-				fitted: p.lonlat,
-				errorKm: 0
-			}))
-		}
-	});
-}
 
 export function georefFixture(fixtureDir: string, pipeline: PipelineConfig): { maxKm: number } {
 	const imagePath = join(fixtureDir, pipeline.image);
