@@ -38,4 +38,32 @@ describe('vectorizeLabels', () => {
 		expect(features[0]!.properties?.regionId).toBe('box');
 		expect(features[0]!.geometry?.type).toMatch(/Polygon|MultiPolygon/);
 	});
+
+	it('drops a pixel spike when spikeWidthPx is set', () => {
+		const w = 56;
+		const h = 40;
+		const labels = new Uint16Array(w * h);
+		const region: PaletteRegion = { id: 'box', rgb: [200, 0, 0] };
+		const regionByLabel = new Map<number, PaletteRegion>([[1, region]]);
+		for (let y = 8; y <= 32; y++) {
+			for (let x = 8; x <= 32; x++) labels[y * w + x] = 1;
+		}
+		for (let y = 18; y <= 21; y++) {
+			for (let x = 32; x <= 50; x++) labels[y * w + x] = 1;
+		}
+
+		const spiked = vectorizeLabels(
+			labels, w, h, { x: 0, y: 0 }, identityTransform, 'equirectangular', regionByLabel,
+			{ minRegionPixels: 50, simplifyToleranceDeg: 0.0001, mergeAdjacent: true, simplifyPixelRadius: 1.5, spikeWidthPx: 0 }
+		);
+		const cleaned = vectorizeLabels(
+			labels, w, h, { x: 0, y: 0 }, identityTransform, 'equirectangular', regionByLabel,
+			{ minRegionPixels: 50, simplifyToleranceDeg: 0.0001, mergeAdjacent: true, simplifyPixelRadius: 1.5, spikeWidthPx: 3 }
+		);
+		expect(spiked.length).toBe(1);
+		expect(cleaned.length).toBe(1);
+		const spikeCoords = (spiked[0]!.geometry as { coordinates: number[][][] }).coordinates[0]!;
+		const cleanCoords = (cleaned[0]!.geometry as { coordinates: number[][][] }).coordinates[0]!;
+		expect(cleanCoords.length).toBeLessThan(spikeCoords.length);
+	});
 });

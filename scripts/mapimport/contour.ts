@@ -200,7 +200,8 @@ export function extractComponentRings(
 	h: number,
 	minPixels: number,
 	erode = true,
-	simplifyPixelRadius = 0
+	simplifyPixelRadius = 0,
+	spikeWidthPx = 0
 ): [number, number][][] {
 	const workMask = erode ? erodeMaskOnePx(mask, w, h) : mask;
 	const globalVisited = new Set<number>();
@@ -243,7 +244,8 @@ export function extractComponentRings(
 			if (ring.length >= 4) {
 				const simplified =
 					simplifyPixelRadius > 0 ? simplifyPixelRing(ring, simplifyPixelRadius) : ring;
-				if (simplified.length >= 4) rings.push(simplified);
+				const stripped = stripPixelSpikes(simplified, spikeWidthPx);
+				if (stripped.length >= 4) rings.push(stripped);
 			}
 		}
 	}

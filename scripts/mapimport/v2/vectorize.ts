@@ -63,7 +63,8 @@ function vectorizeInternal(
 			height,
 			opts.minRegionPixels,
 			true,
-			opts.simplifyPixelRadius ?? 0
+			opts.simplifyPixelRadius ?? 0,
+			opts.spikeWidthPx ?? 0
 		);
 		const polygons: Polygon[] = [];
 
