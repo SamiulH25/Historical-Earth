@@ -109,6 +109,73 @@ export function cleanupSegmentLabels(
 	return out;
 }
 
+function erodeLabels(labels: Uint16Array, width: number, height: number, radius: number): Uint16Array {
+	if (radius <= 0) return labels;
+	const out = new Uint16Array(labels.length);
+	for (let y = 0; y < height; y++) {
+		for (let x = 0; x < width; x++) {
+			const idx = y * width + x;
+			const center = labels[idx]!;
+			if (center === 0) continue;
+			let keep = true;
+			for (let dy = -radius; dy <= radius && keep; dy++) {
+				for (let dx = -radius; dx <= radius; dx++) {
+					const nx = x + dx;
+					const ny = y + dy;
+					if (nx < 0 || ny < 0 || nx >= width || ny >= height) {
+						keep = false;
+						break;
+					}
+					if (labels[ny * width + nx] !== center) {
+						keep = false;
+						break;
+					}
+				}
+			}
+			if (keep) out[idx] = center;
+		}
+	}
+	return out;
+}
+
+function dilateLabels(labels: Uint16Array, width: number, height: number, radius: number): Uint16Array {
+	if (radius <= 0) return labels;
+	const out = labels.slice();
+	for (let y = 0; y < height; y++) {
+		for (let x = 0; x < width; x++) {
+			const center = labels[y * width + x]!;
+			if (center === 0) continue;
+			for (let dy = -radius; dy <= radius; dy++) {
+				for (let dx = -radius; dx <= radius; dx++) {
+					const nx = x + dx;
+					const ny = y + dy;
+					if (nx < 0 || ny < 0 || nx >= width || ny >= height) continue;
+					const nidx = ny * width + nx;
+					if (out[nidx] === 0) out[nidx] = center;
+				}
+			}
+		}
+	}
+	return out;
+}
+
+export function morphOpenClose(
+	labels: Uint16Array,
+	width: number,
+	height: number,
+	openRadius: number,
+	closeRadius: number
+): Uint16Array {
+	let out = labels;
+	if (openRadius > 0) {
+		out = dilateLabels(erodeLabels(out, width, height, openRadius), width, height, openRadius);
+	}
+	if (closeRadius > 0) {
+		out = erodeLabels(dilateLabels(out, width, height, closeRadius), width, height, closeRadius);
+	}
+	return out;
+}
+
 export function segmentByPalette(
 	image: DecodedImage,
 	crop: { x: number; y: number; width: number; height: number },
@@ -172,7 +239,14 @@ export function segmentByPalette(
 		}
 	}
 
-	const finalLabels = opts.cleanup !== false ? cleanupSegmentLabels(labels, width, height) : labels;
+	const opened = morphOpenClose(
+		labels,
+		width,
+		height,
+		opts.morphOpenRadius ?? 0,
+		opts.morphCloseRadius ?? 0
+	);
+	const finalLabels = opts.cleanup !== false ? cleanupSegmentLabels(opened, width, height) : opened;
 
 	return { labels: finalLabels, width, height, regionByLabel };
 }

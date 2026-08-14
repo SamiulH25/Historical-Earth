@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { decodeImageFile } from '../image.js';
-import { segmentByPalette, rgbToLab, deltaE } from './segment.js';
+import { segmentByPalette, rgbToLab, deltaE, morphOpenClose } from './segment.js';
 import { paletteFileSchema } from './types.js';
 
 const FIXTURE = join(
@@ -84,6 +84,29 @@ describe('segmentByPalette', () => {
 		});
 		expect(rgb.labels[0]).toBe(1);
 		expect(lab.labels[0]).toBe(0);
+	});
+});
+
+describe('morphOpenClose', () => {
+	it('open radius 1 removes a 1-pixel speckle', () => {
+		const w = 5;
+		const h = 5;
+		const labels = new Uint16Array(w * h);
+		labels[2 * w + 2] = 1;
+		const out = morphOpenClose(labels, w, h, 1, 0);
+		expect(out[2 * w + 2]).toBe(0);
+	});
+
+	it('close radius 1 fills a 1-pixel hole', () => {
+		const w = 5;
+		const h = 5;
+		const labels = new Uint16Array(w * h);
+		for (let y = 1; y <= 3; y++) {
+			for (let x = 1; x <= 3; x++) labels[y * w + x] = 1;
+		}
+		labels[2 * w + 2] = 0;
+		const out = morphOpenClose(labels, w, h, 0, 1);
+		expect(out[2 * w + 2]).toBe(1);
 	});
 });
 
