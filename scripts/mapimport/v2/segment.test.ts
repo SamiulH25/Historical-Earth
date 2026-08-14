@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { decodeImageFile } from '../image.js';
-import { segmentByPalette } from './segment.js';
+import { segmentByPalette, rgbToLab, deltaE } from './segment.js';
 import { paletteFileSchema } from './types.js';
 
 const FIXTURE = join(
@@ -46,5 +46,21 @@ describe('segmentByPalette', () => {
 		});
 		const result = segmentByPalette(image, { x: 0, y: 0, width: 4, height: 4 }, palette);
 		expect(result.labels.every((l) => l === 0)).toBe(true);
+	});
+});
+
+describe('rgbToLab', () => {
+	it('maps white to L near 100 and black to L near 0', () => {
+		const white = rgbToLab(255, 255, 255);
+		const black = rgbToLab(0, 0, 0);
+		expect(white[0]).toBeGreaterThan(95);
+		expect(black[0]).toBeLessThan(5);
+	});
+
+	it('treats similar blues as farther in Lab than RGB implies', () => {
+		const axis = rgbToLab(100, 132, 200);
+		const vichy = rgbToLab(248, 200, 196);
+		const axisDark = rgbToLab(64, 104, 184);
+		expect(deltaE(axis, vichy)).toBeGreaterThan(deltaE(axis, axisDark));
 	});
 });

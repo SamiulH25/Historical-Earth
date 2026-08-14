@@ -13,6 +13,36 @@ function hexToRgb(hex: string): [number, number, number] {
 	return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
+function srgbToLinear(c: number): number {
+	const s = c / 255;
+	return s <= 0.04045 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+}
+
+/** sRGB 0–255 → CIE Lab D65. */
+export function rgbToLab(r: number, g: number, b: number): [number, number, number] {
+	const rl = srgbToLinear(r);
+	const gl = srgbToLinear(g);
+	const bl = srgbToLinear(b);
+	const x = rl * 0.4124564 + gl * 0.3575761 + bl * 0.1804375;
+	const y = rl * 0.2126729 + gl * 0.7151522 + bl * 0.072175;
+	const z = rl * 0.0193339 + gl * 0.119192 + bl * 0.9503041;
+	const xn = x / 0.95047;
+	const yn = y / 1;
+	const zn = z / 1.08883;
+	const f = (t: number) => (t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116);
+	const fx = f(xn);
+	const fy = f(yn);
+	const fz = f(zn);
+	return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
+}
+
+export function deltaE(a: [number, number, number], b: [number, number, number]): number {
+	const dL = a[0] - b[0];
+	const da = a[1] - b[1];
+	const db = a[2] - b[2];
+	return Math.sqrt(dL * dL + da * da + db * db);
+}
+
 const DEFAULT_MAX_DIST_SQ = 55 * 55;
 
 function colorDist(
