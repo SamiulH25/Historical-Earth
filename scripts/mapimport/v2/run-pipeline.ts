@@ -43,7 +43,7 @@ function main(): void {
 		console.log(`Using existing ref.json (max residual ${georefMaxKm?.toFixed(1) ?? '?'} km)`);
 	}
 
-	const { geo, pixel } = extractBordersFromFixture(fixtureDir, pipeline);
+	const { geo, pixel, stats } = extractBordersFromFixture(fixtureDir, pipeline);
 	const byCountry = assignCountriesForFixture(fixture, date, geo, pipeline);
 	const v2Path = join(fixtureDir, 'borders-v2.geojson');
 	const pixelPath = join(fixtureDir, 'borders-pixel.geojson');
@@ -57,7 +57,7 @@ function main(): void {
 	writeFileSync(countryPath, countryJson, 'utf8');
 	writeFileSync(pixelPath, pixelJson, 'utf8');
 
-	const quality = buildPipelineQualityReport(fixture, date, geo, byCountry, georefMaxKm);
+	const quality = buildPipelineQualityReport(fixture, date, geo, byCountry, georefMaxKm, stats);
 	const qualityPath = join(fixtureDir, 'quality.json');
 	writeFileSync(qualityPath, `${JSON.stringify(quality, null, 2)}\n`, 'utf8');
 

@@ -90,24 +90,26 @@ export const warPrompt = derived(
 	}
 );
 
-async function syncWarStepOverride(war: MapEntity | null): Promise<void> {
-	if (!war) {
-		setWarStepOverride(null);
-		return;
-	}
+/**
+ * Resolve (but do not apply) the step override for a war. Applying is left to the
+ * caller so a stale in-flight resolution can be dropped when war mode changed
+ * while the artifact was loading.
+ */
+async function resolveWarStepOverride(war: MapEntity | null): Promise<() => void> {
+	if (!war) return () => setWarStepOverride(null);
 
 	const artifactIds = peekRegisteredArtifactWarIds();
 	if (artifactIds.has(war.id)) {
 		try {
 			const artifact = await loadWarTheaterArtifact(war.id);
-			setWarStepOverride(resolveWarStepDays(war, artifact));
-			return;
+			return () => setWarStepOverride(resolveWarStepDays(war, artifact));
 		} catch {
 			// Fall back to card metadata when artifact load fails.
 		}
 	}
 
-	setWarStepOverride(war.card.war?.stepDays ?? null);
+	const fallback = war.card.war?.stepDays ?? null;
+	return () => setWarStepOverride(fallback);
 }
 
 /** Keep the time-engine's fine-step override in sync with war mode. */
@@ -121,8 +123,10 @@ export function initWarStore(): Unsubscriber {
 		if (id === lastWarId) return;
 		lastWarId = id;
 		const generation = ++stepSyncGeneration;
-		void syncWarStepOverride(war).then(() => {
+		void resolveWarStepOverride(war).then((apply) => {
+			// Drop stale resolutions: war mode changed while the artifact loaded.
 			if (generation !== stepSyncGeneration) return;
+			apply();
 		});
 	};
 

@@ -1,0 +1,57 @@
+{
+	"ignore": ["#ffffff", "#f0f0f0"],
+	"regions": [
+		{
+			"id": "axis-occupied",
+			"rgb": [100, 132, 200],
+			"label": "Axis occupied",
+			"side": "axis"
+		},
+		{
+			"id": "axis-occupied-dark",
+			"rgb": [64, 104, 184],
+			"label": "Axis occupied (dark)",
+			"side": "axis"
+		},
+		{
+			"id": "axis-allies",
+			"rgb": [156, 184, 244],
+			"label": "Axis allies",
+			"side": "axis"
+		},
+		{
+			"id": "germany-reich",
+			"rgb": [0, 0, 0],
+			"label": "Germany",
+			"side": "axis",
+			"countryCode": "DE"
+		},
+		{
+			"id": "vichy",
+			"rgb": [248, 200, 196],
+			"label": "Vichy France",
+			"side": "axis",
+			"countryCode": "VFR"
+		},
+		{
+			"id": "ussr",
+			"rgb": [232, 72, 56],
+			"label": "USSR",
+			"side": "allies",
+			"countryCode": "RU"
+		},
+		{
+			"id": "uk-allies",
+			"rgb": [64, 196, 56],
+			"label": "UK / Allies",
+			"side": "allies",
+			"countryCode": "GB"
+		},
+		{
+			"id": "neutral",
+			"rgb": [192, 192, 192],
+			"label": "Neutral",
+			"side": "neutral"
+		}
+	]
+}

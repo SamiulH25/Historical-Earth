@@ -1213,13 +1213,15 @@ export function createBorderLayer(map: MapLibreMap): LayerHandle {
 		map.on('mouseleave', LAYER_BORDERS_FILL, onMouseLeave);
 	};
 
-	if (map.isStyleLoaded()) {
-		setupInteractions();
-	} else {
-		map.once('load', setupInteractions);
-	}
+	// createBorderLayer runs from the map's own 'load' handler, so a deferred
+	// once('load') here would wait forever — hover would never bind.
+	// Delegated layer events query lazily, so binding unconditionally is safe.
+	setupInteractions();
 
-	const init = applySnapshot(get(activeDate), new AbortController().signal);
+	// Abortable so destroy() can cancel the initial fetch; otherwise a late
+	// resolve re-adds layers/sources to a torn-down map.
+	const initAbort = new AbortController();
+	const init = applySnapshot(get(activeDate), initAbort.signal);
 
 	void startBorderScrubSourceLoad(map);
 
@@ -1304,6 +1306,7 @@ export function createBorderLayer(map: MapLibreMap): LayerHandle {
 				dateScheduler.schedule(date);
 			})
 			.catch((error) => {
+				if (error instanceof DOMException && error.name === 'AbortError') return;
 				console.error('Border layer failed to load initial snapshot:', error);
 			});
 	});
@@ -1315,6 +1318,7 @@ export function createBorderLayer(map: MapLibreMap): LayerHandle {
 			unsubscribeScrub();
 			dateScheduler.destroy();
 			transition.destroy();
+			initAbort.abort();
 			fullLoadAbort?.abort();
 			if (hoverRaf !== null) cancelAnimationFrame(hoverRaf);
 			if (throttleRaf !== null) cancelAnimationFrame(throttleRaf);

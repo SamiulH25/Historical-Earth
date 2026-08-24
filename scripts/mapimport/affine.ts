@@ -163,6 +163,8 @@ export function buildGeorefRef(
 		width,
 		height,
 		transform,
+		// Schema default made explicit; callers override via georefRefSchema.parse input.
+		projection: 'equirectangular' as const,
 		residuals: { maxKm, meanKm, rmsKm, points: residualPoints }
 	};
 }

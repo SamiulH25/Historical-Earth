@@ -1,0 +1,37 @@
+{
+	"ignore": ["#ffffff", "#f0f0f0", "#bfdcff"],
+	"regions": [
+		{
+			"id": "axis-advance",
+			"rgb": [204, 255, 205],
+			"label": "Axis advance",
+			"side": "axis"
+		},
+		{
+			"id": "axis-held",
+			"rgb": [0, 0, 0],
+			"label": "Axis held",
+			"side": "axis",
+			"countryCode": "DE"
+		},
+		{
+			"id": "soviet-held",
+			"rgb": [255, 210, 185],
+			"label": "Soviet held",
+			"side": "allies",
+			"countryCode": "RU"
+		},
+		{
+			"id": "neutral-land",
+			"rgb": [255, 248, 213],
+			"label": "Neutral / background",
+			"side": "neutral"
+		},
+		{
+			"id": "neutral-zone",
+			"rgb": [235, 215, 255],
+			"label": "Neutral zone",
+			"side": "neutral"
+		}
+	]
+}

@@ -83,6 +83,24 @@ export function pixelToLonLatProjected(
 	return [lon, yVal];
 }
 
+/** Projector over any fitted model: homography when present, else affine. */
+export function buildProjector(
+	transform: AffineTransform,
+	projection: MapProjection,
+	projective?: [[number, number, number], [number, number, number], [number, number, number]]
+): (x: number, y: number) => [number, number] {
+	if (projective) {
+		return (x, y) => {
+			const a = projective[0][0]! * x + projective[0][1]! * y + projective[0][2]!;
+			const b = projective[1][0]! * x + projective[1][1]! * y + projective[1][2]!;
+			const w = projective[2][0]! * x + projective[2][1]! * y + projective[2][2]!;
+			if (Math.abs(w) < 1e-12) throw new Error('Projective transform degenerate');
+			return [a / w, b / w];
+		};
+	}
+	return (x, y) => pixelToLonLatProjected(transform, projection, x, y);
+}
+
 export function imageCornerCoordinates(
 	content: ContentBounds,
 	geo: GeographicBounds,

@@ -5,6 +5,7 @@ import { buildEuropeanScenarioPolities } from '../../geo/scenarios/ww2.js';
 import { assignMapBordersToCountries } from '../assign-countries.js';
 import { decodeImageFile } from '../image.js';
 import { georefRefSchema } from '../types.js';
+import { buildProjector } from '../projection.js';
 import { resolveGeoref } from './georef.js';
 import { segmentByPalette } from './segment.js';
 import { paletteFileSchema, pipelineConfigSchema, type PipelineConfig } from './types.js';
@@ -21,7 +22,11 @@ export function georefFixture(fixtureDir: string, pipeline: PipelineConfig): { m
 export function extractBordersFromFixture(
 	fixtureDir: string,
 	pipeline: PipelineConfig
-): { geo: FeatureCollection; pixel: FeatureCollection } {
+): {
+	geo: FeatureCollection;
+	pixel: FeatureCollection;
+	stats: ReturnType<typeof segmentByPalette>['stats'];
+} {
 	const palette = paletteFileSchema.parse(
 		JSON.parse(readFileSync(join(fixtureDir, pipeline.palette), 'utf8'))
 	);
@@ -33,11 +38,14 @@ export function extractBordersFromFixture(
 		cleanup: pipeline.segmentCleanup,
 		colorSpace: pipeline.colorSpace,
 		morphOpenRadius: pipeline.morphOpenRadius,
-		morphCloseRadius: pipeline.morphCloseRadius
+		morphCloseRadius: pipeline.morphCloseRadius,
+		seedDist: pipeline.seedDist,
+		growDist: pipeline.growDist,
+		flowDist: pipeline.flowDist
 	});
+	const projector = buildProjector(ref.transform, ref.projection, ref.projective);
 	const opts = {
 		minRegionPixels: pipeline.minRegionPixels,
-		simplifyToleranceDeg: pipeline.simplifyToleranceDeg,
 		mergeAdjacent: pipeline.mergeAdjacent,
 		simplifyPixelRadius: pipeline.simplifyPixelRadius,
 		spikeWidthPx: pipeline.spikeWidthPx,
@@ -49,8 +57,7 @@ export function extractBordersFromFixture(
 		segmented.width,
 		segmented.height,
 		pipeline.crop,
-		ref.transform,
-		ref.projection,
+		projector,
 		segmented.regionByLabel,
 		opts
 	);
@@ -66,7 +73,8 @@ export function extractBordersFromFixture(
 
 	return {
 		geo: { type: 'FeatureCollection', features: geoFeatures },
-		pixel: { type: 'FeatureCollection', features: pixelFeatures }
+		pixel: { type: 'FeatureCollection', features: pixelFeatures },
+		stats: segmented.stats
 	};
 }
 

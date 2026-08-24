@@ -1,4 +1,4 @@
-import { area, featureCollection, intersect } from '@turf/turf';
+import { area, bbox, featureCollection, intersect } from '@turf/turf';
 import type { Feature, MultiPolygon, Polygon } from 'geojson';
 import { isEmptyGeometry, mergeGeometries } from '../war/v2/overlap.js';
 import { maxGeometryEdgeKm, repairPolygon, sanitizeGeometry } from './geometry-repair.js';
@@ -8,6 +8,8 @@ const MIN_FRAGMENT_KM2 = 500;
 const MIN_COVERAGE_RATIO = 0.05;
 const MIN_MAP_AREA_KM2 = 3000;
 const MAX_MAP_EDGE_KM = 150;
+/** Component assigned whole to one polity when its best overlap covers this share. */
+const DOMINANT_COVERAGE = 0.6;
 
 function isPoly(geometry: unknown): geometry is Polygon | MultiPolygon {
 	if (!geometry || typeof geometry !== 'object') return false;
@@ -18,6 +20,16 @@ function isPoly(geometry: unknown): geometry is Polygon | MultiPolygon {
 function toPolygons(geometry: Polygon | MultiPolygon): Polygon[] {
 	if (geometry.type === 'Polygon') return [geometry];
 	return geometry.coordinates.map((coordinates) => ({ type: 'Polygon', coordinates }));
+}
+
+/** Cheap bbox rejection before turf intersect (intersect dominates runtime). */
+function bboxOverlaps(
+	a: Polygon | MultiPolygon,
+	b: Polygon | MultiPolygon
+): boolean {
+	const ba = bbox(a);
+	const bb = bbox(b);
+	return ba[0]! <= bb[2]! && ba[2]! >= bb[0]! && ba[1]! <= bb[3]! && ba[3]! >= bb[1]!;
 }
 
 function safeIntersect(
@@ -100,6 +112,41 @@ export function assignMapBordersToCountries(
 		}
 	}
 
+	// Pre-split each polity into bbox-tagged polygon parts: turf intersect cost
+	// scales with vertex counts of every part pair, so skipping far-away parts
+	// (e.g. Asian polygons of RU when clipping a French component) dominates.
+	const preparedByCode = new Map<string, { parts: { polygon: Polygon; bbox: number[] }[] }>();
+	for (const [code, polity] of polityByCode) {
+		if (!isPoly(polity.geometry)) continue;
+		preparedByCode.set(code, {
+			parts: toPolygons(polity.geometry).map((polygon) => ({
+				polygon,
+				bbox: bbox(polygon) as number[]
+			}))
+		});
+	}
+
+	function intersectWithPrepared(
+		poly: Polygon,
+		code: string
+	): Polygon | MultiPolygon | null {
+		const prepared = preparedByCode.get(code);
+		if (!prepared) return null;
+		const polyBbox = bbox(poly);
+		const relevant = prepared.parts.filter(
+			(part) =>
+				polyBbox[0]! <= part.bbox[2]! &&
+				polyBbox[2]! >= part.bbox[0]! &&
+				polyBbox[1]! <= part.bbox[3]! &&
+				polyBbox[3]! >= part.bbox[1]!
+		);
+		if (relevant.length === 0) return null;
+		return safeIntersect(poly, {
+			type: 'MultiPolygon',
+			coordinates: relevant.map((part) => part.polygon.coordinates)
+		});
+	}
+
 	const mapExtent = mergeGeometries(
 		extracted.filter((f) => isPoly(f.geometry)).map((f) => f.geometry as Polygon | MultiPolygon)
 	);
@@ -128,23 +175,71 @@ export function assignMapBordersToCountries(
 		}
 
 		const regionSide = String(ext.properties?.side ?? '');
+		const featureAreaKm2 = geometryAreaKm2(ext.geometry);
 
-		for (const poly of toPolygons(ext.geometry)) {
-			for (const [code, polity] of polityByCode) {
-				if (directCodes.has(code)) continue;
-				if (!isPoly(polity.geometry)) continue;
-				const politySide = classifyWw2PolitySide(code, date);
-				if (!sidesCompatible(regionSide, politySide)) continue;
-				const clipped = safeIntersect(poly, polity.geometry);
+		// Candidate fragments per polity, prefiltered by bbox and side compatibility.
+		interface Candidate {
+			code: string;
+			clipped: Polygon | MultiPolygon;
+		}
+		const candidates: Candidate[] = [];
+		const clippedAreaByCode = new Map<string, number>();
+		for (const [code, polity] of polityByCode) {
+			if (directCodes.has(code)) continue;
+			if (!isPoly(polity.geometry)) continue;
+			if (!sidesCompatible(regionSide, classifyWw2PolitySide(code, date))) continue;
+			if (!bboxOverlaps(ext.geometry as Polygon | MultiPolygon, polity.geometry)) continue;
+			for (const poly of toPolygons(ext.geometry)) {
+				const clipped = intersectWithPrepared(poly, code);
 				if (!clipped) continue;
 				const clippedArea = geometryAreaKm2(clipped);
 				if (clippedArea < minFragment) continue;
-				const repaired = repairFragment(clipped);
-				if (!repaired) continue;
-				const list = fragmentsByCode.get(code) ?? [];
-				list.push(repaired);
-				fragmentsByCode.set(code, list);
+				candidates.push({ code, clipped });
+				clippedAreaByCode.set(code, (clippedAreaByCode.get(code) ?? 0) + clippedArea);
 			}
+		}
+		if (process.env.MAPIMPORT_DEBUG) {
+			const dbg: string[] = [];
+			for (const [code, polity] of polityByCode) {
+				if (directCodes.has(code)) { dbg.push(`${code}:direct`); continue; }
+				if (!isPoly(polity.geometry)) { dbg.push(`${code}:!poly`); continue; }
+				if (!sidesCompatible(regionSide, classifyWw2PolitySide(code, date))) { dbg.push(`${code}:side(${regionSide}|${classifyWw2PolitySide(code, date)})`); continue; }
+				if (!bboxOverlaps(ext.geometry as Polygon | MultiPolygon, polity.geometry)) { dbg.push(`${code}:bbox`); continue; }
+				dbg.push(`${code}:cand(${clippedAreaByCode.get(code) ?? 0})`);
+			}
+			console.error(`[cand] ${String(ext.properties?.id)} area=${featureAreaKm2.toFixed(0)} ${dbg.join(' ')}`);
+		}
+
+		// Dominant match: one polity covers most of this component — the image border
+		// wins outright instead of clipping the component into every same-side polity.
+		let bestCode: string | null = null;
+		let bestArea = 0;
+		for (const [code, areaSum] of clippedAreaByCode) {
+			if (areaSum > bestArea) {
+				bestArea = areaSum;
+				bestCode = code;
+			}
+		}
+		if (bestCode && bestArea >= DOMINANT_COVERAGE * featureAreaKm2) {
+			for (const poly of toPolygons(ext.geometry)) {
+				const repaired = opts.preferMapGeometry
+					? repairPreferred(poly)
+					: repairFragment(poly);
+				if (!repaired) continue;
+				const list = fragmentsByCode.get(bestCode) ?? [];
+				list.push(repaired);
+				fragmentsByCode.set(bestCode, list);
+			}
+			directCodes.add(bestCode);
+			continue;
+		}
+
+		for (const candidate of candidates) {
+			const repaired = repairFragment(candidate.clipped);
+			if (!repaired) continue;
+			const list = fragmentsByCode.get(candidate.code) ?? [];
+			list.push(repaired);
+			fragmentsByCode.set(candidate.code, list);
 		}
 	}
 
@@ -179,6 +274,11 @@ export function assignMapBordersToCountries(
 					mapArea >= referenceArea * minCoverage ||
 					mapArea >= MIN_MAP_AREA_KM2;
 				const passesEdge = maxGeometryEdgeKm(candidate) <= edgeLimit;
+				if (process.env.MAPIMPORT_DEBUG) {
+					console.error(
+						`[assign] ${code}: frags ${fragments.length} mapArea ${mapArea.toFixed(0)} ref ${referenceArea.toFixed(0)} cov ${passesCoverage} edge ${maxGeometryEdgeKm(candidate).toFixed(0)}/${edgeLimit} ${passesEdge}`
+					);
+				}
 				if (passesCoverage && passesEdge) {
 					geometry = candidate;
 					usedMap = true;

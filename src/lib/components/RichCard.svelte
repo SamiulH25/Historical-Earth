@@ -32,7 +32,9 @@
 		$activeDate;
 		$pickableRegistryVersion;
 		if (!selection.entityId) return null;
-		return getPickableCard(selection.entityId) ?? null;
+		// Live registry data first; the pick-time snapshot keeps the card readable
+		// when a scrub unregisters the entity while the user is reading it.
+		return getPickableCard(selection.entityId) ?? selection.card;
 	});
 
 	const cardUpdating = $derived($isScrubbing && selection.entityId !== null);
@@ -249,21 +251,21 @@
 
 	.leader-glow {
 		fill: none;
-		stroke: rgba(232, 184, 74, 0.18);
+		stroke: rgba(224, 189, 125, 0.16);
 		stroke-width: 4;
 		stroke-linecap: round;
 	}
 
 	.leader-line {
 		fill: none;
-		stroke: rgba(232, 184, 74, 0.65);
+		stroke: rgba(224, 189, 125, 0.6);
 		stroke-width: 1.5;
 		stroke-dasharray: 3 5;
 		stroke-linecap: round;
 	}
 
 	.leader-dot {
-		fill: #e8b84a;
+		fill: var(--brass-bright);
 		stroke: rgba(10, 14, 23, 0.9);
 		stroke-width: 1.5;
 	}
@@ -276,8 +278,8 @@
 		display: flex;
 		flex-direction: column;
 		border-radius: 0.75rem;
-		background: #141820;
-		border: 1px solid rgba(255, 255, 255, 0.09);
+		background: var(--ink-850);
+		border: 1px solid var(--line);
 		box-shadow:
 			0 1px 0 rgba(255, 255, 255, 0.04) inset,
 			0 12px 40px rgba(0, 0, 0, 0.5),
@@ -294,10 +296,10 @@
 		flex-shrink: 0;
 		background: linear-gradient(
 			90deg,
-			rgba(232, 184, 74, 0.15) 0%,
-			rgba(232, 184, 74, 0.85) 35%,
-			rgba(232, 184, 74, 0.85) 65%,
-			rgba(232, 184, 74, 0.15) 100%
+			var(--brass-dim) 0%,
+			var(--brass) 35%,
+			var(--brass) 65%,
+			var(--brass-dim) 100%
 		);
 	}
 
@@ -316,8 +318,8 @@
 		flex-shrink: 0;
 		border-radius: 0.5rem;
 		overflow: hidden;
-		background: #1c2333;
-		border: 1px solid rgba(255, 255, 255, 0.12);
+		background: var(--ink-800);
+		border: 1px solid var(--line-strong);
 		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 		display: grid;
 		place-items: center;
@@ -332,7 +334,7 @@
 
 	.flag-placeholder {
 		font-size: 1.35rem;
-		color: rgba(232, 184, 74, 0.4);
+		color: var(--brass-dim);
 		line-height: 1;
 	}
 
@@ -356,7 +358,7 @@
 		font-size: 0.72rem;
 		font-weight: 500;
 		line-height: 1.35;
-		color: #8b95a8;
+		color: var(--text-mid);
 		letter-spacing: 0.02em;
 	}
 
@@ -373,7 +375,7 @@
 		border: none;
 		border-radius: 0.375rem;
 		background: transparent;
-		color: #8b95a8;
+		color: var(--text-dim);
 		font-size: 1.2rem;
 		line-height: 1;
 		cursor: pointer;
@@ -386,11 +388,11 @@
 
 	.dismiss:hover {
 		background: rgba(255, 255, 255, 0.06);
-		color: #e8eaed;
+		color: var(--text-hi);
 	}
 
 	.dismiss:focus-visible {
-		outline: 2px solid rgba(232, 184, 74, 0.7);
+		outline: 2px solid rgba(201, 163, 92, 0.7);
 		outline-offset: 2px;
 	}
 
@@ -403,8 +405,8 @@
 		margin-bottom: 0.85rem;
 		padding: 0.65rem 0.75rem;
 		border-radius: 0.5rem;
-		background: #1a2030;
-		border: 1px solid rgba(255, 255, 255, 0.06);
+		background: var(--ink-800);
+		border: 1px solid var(--line);
 		display: flex;
 		flex-direction: column;
 		gap: 0.2rem;
@@ -415,14 +417,14 @@
 		font-weight: 600;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: #6eb5d9;
+		color: var(--steel);
 	}
 
 	.leader-name {
 		font-size: 0.9rem;
 		font-weight: 550;
 		line-height: 1.35;
-		color: #e8eaed;
+		color: var(--text-hi);
 	}
 
 	.card-updating {
@@ -431,15 +433,15 @@
 		border-radius: 6px;
 		font-size: 0.78rem;
 		font-weight: 600;
-		color: #c5a059;
-		background: rgba(197, 160, 89, 0.12);
+		color: var(--brass-bright);
+		background: rgba(201, 163, 92, 0.1);
 	}
 
 	.summary {
 		margin: 0 0 0.85rem;
 		font-size: 0.875rem;
 		line-height: 1.55;
-		color: #a8b0be;
+		color: var(--text-mid);
 	}
 
 	.wikidata-link {
@@ -448,17 +450,17 @@
 		gap: 0.3rem;
 		font-size: 0.78rem;
 		font-weight: 600;
-		color: #6eb5d9;
+		color: var(--steel);
 		text-decoration: none;
 		transition: color 0.15s ease;
 	}
 
 	.wikidata-link:hover {
-		color: #9ed4f0;
+		color: #bcd6f0;
 	}
 
 	.wikidata-link:focus-visible {
-		outline: 2px solid rgba(110, 181, 217, 0.7);
+		outline: 2px solid rgba(143, 179, 217, 0.7);
 		outline-offset: 2px;
 		border-radius: 2px;
 	}

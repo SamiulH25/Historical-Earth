@@ -98,7 +98,7 @@
 
 | ID | Requirement | Priority |
 |----|-------------|----------|
-| NFR-PERF-01 | Initial globe load target: under 5 seconds on typical broadband (excluding first-time Cesium asset cache). | Should |
+| NFR-PERF-01 | Initial globe load target: under 5 seconds on typical broadband (excluding first-time tile cache). | Should |
 | NFR-PERF-02 | Time scrub response: visual update within 200ms for cached geometry where possible. | Should |
 | NFR-PERF-03 | Bundle and tile strategy to limit mobile data use. | Should |
 
@@ -117,7 +117,7 @@
 |----|-------------|----------|
 | NFR-OPS-01 | Static or edge-deployable frontend; no required user auth backend for v1. | Must |
 | NFR-OPS-02 | Data build pipeline documented and repeatable (regenerate from Wikidata/GIS). | Must |
-| NFR-OPS-03 | Environment config for Cesium ion token (`PUBLIC_CESIUM_ION_TOKEN`) and API keys (not committed to repo). | Must |
+| NFR-OPS-03 | Environment config for optional API keys (not committed to repo). Basemap uses Esri World Imagery tiles (no token required). | Must |
 
 ### 3.4 Legal & Attribution
 
@@ -199,12 +199,12 @@
 **Assumptions:**
 
 - Wikidata coverage for North America 2000–today is sufficient for a credible v1 with selective curation.
-- Cesium ion (or equivalent) terrain/imagery is available under acceptable terms for a donation-funded project.
+- Esri World Imagery (or equivalent raster tiles) is available under acceptable terms for a donation-funded project.
 - Border changes in North America 2000–today are limited but non-zero (e.g., status changes, overseas territories, administrative shifts, conflict-related control)—enough to demonstrate the time mechanic.
 
 **Dependencies:**
 
-- CesiumJS ecosystem and hosting
+- MapLibre GL JS (globe projection) and static hosting
 - Wikidata Query Service or preprocessed Wikidata extracts
 - Supplemental GeoJSON/vector border datasets where Wikidata geometry is incomplete
 - CDN/static hosting (e.g., Cloudflare Pages, Vercel, Netlify)

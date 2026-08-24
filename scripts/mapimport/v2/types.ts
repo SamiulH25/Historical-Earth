@@ -25,6 +25,8 @@ export const paletteFileSchema = z.object({
 });
 
 export const pipelineConfigSchema = z.object({
+	/** Georef model fitted from GCPs: affine (6-dof) or projective homography (8-dof). */
+	transform: z.enum(['affine', 'projective']).default('projective'),
 	image: z.string().default('map.png'),
 	crop: cropRegionSchema,
 	points: z.string().default('points.json'),
@@ -41,13 +43,18 @@ export const pipelineConfigSchema = z.object({
 	projection: mapProjectionSchema.default('webMercator'),
 	maxGeorefResidualKm: z.number().positive().default(80),
 	minRegionPixels: z.number().int().positive().default(1500),
-	simplifyToleranceDeg: z.number().positive().default(0.025),
+	/** Legacy global simplify tolerance in degrees — superseded by pixel-space DP. */
+	simplifyToleranceDeg: z.number().nonnegative().default(0.025),
 	mergeAdjacent: z.boolean().default(true),
-	/** Apply 3×3 majority filter to segmentation labels. */
-	segmentCleanup: z.boolean().default(true),
+	/** Apply 3×3 majority filter to segmentation labels (off — it erases thin borders). */
+	segmentCleanup: z.boolean().default(false),
 	/** Douglas-Peucker tolerance in pixels before georeferencing. */
 	simplifyPixelRadius: z.number().nonnegative().default(1.5),
-	colorSpace: z.enum(['rgb', 'lab']).default('rgb'),
+	colorSpace: z.enum(['rgb', 'lab']).default('lab'),
+	/** Seeded-region-growing radii (palette seed, region mean gate, neighbor step gate). */
+	seedDist: z.number().positive().default(12),
+	growDist: z.number().positive().default(26),
+	flowDist: z.number().positive().default(14),
 	morphOpenRadius: z.number().int().min(0).max(5).default(0),
 	morphCloseRadius: z.number().int().min(0).max(5).default(0),
 	gcpOutlierKm: z.number().positive().optional(),

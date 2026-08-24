@@ -6,19 +6,19 @@ When multiple agents work on Historical Earth, **stay inside your module** and d
 
 | Owns | Do not modify |
 |------|----------------|
-| `vite.config.ts` (cesium plugin) | `src/lib/time/*`, `scripts/*` |
-| `src/lib/cesium/viewer.ts` | `src/lib/layers/*` |
+| `vite.config.ts` | `src/lib/time/*`, `scripts/*` |
+| `src/lib/maplibre/map.ts`, `imagery.ts`, `layerIds.ts` | `src/lib/layers/*` |
 | `src/lib/components/GlobeViewer.svelte` (lifecycle only) | `TimelineUI.svelte`, `RichCard.svelte` |
 | `src/routes/+layout.ts`, `+layout.svelte`, `layout.css` | |
 | `src/routes/+page.svelte` (shell only — import slots) | |
 
-**Integration:** GlobeViewer may import layer attach functions from `src/lib/layers/index.ts` — call them from `onMount` after viewer creation.
+**Integration:** GlobeViewer may import layer attach functions from `src/lib/layers/index.ts` — call them from `onMount` after map creation.
 
 ## Phase 1 — Time system
 
 | Owns | Do not modify |
 |------|----------------|
-| `src/lib/time/timeEngine.ts` | `viewer.ts`, `scripts/*` |
+| `src/lib/time/timeEngine.ts` | `map.ts`, `scripts/*` |
 | `src/lib/time/granularity.ts` | `GlobeViewer.svelte` internals |
 | `src/lib/stores/timeStore.ts` | `pickController.ts` |
 | `src/lib/components/TimelineUI.svelte` | `RichCard.svelte` |
@@ -30,7 +30,7 @@ When multiple agents work on Historical Earth, **stay inside your module** and d
 
 | Owns | Do not modify |
 |------|----------------|
-| `scripts/**` | `src/lib/cesium/*` |
+| `scripts/**` | `src/lib/maplibre/*` |
 | `static/data/**` | Svelte routes except data imports |
 | `src/lib/types/data.ts` | UI components |
 | `src/lib/schemas/**` | `timeStore.ts` |
@@ -42,7 +42,7 @@ When multiple agents work on Historical Earth, **stay inside your module** and d
 | Owns | Do not modify |
 |------|----------------|
 | `src/lib/layers/**` | `timeEngine.ts`, `granularity.ts` |
-| `src/lib/cesium/pickController.ts` | `viewer.ts` (extend via exports) |
+| `src/lib/maplibre/pickController.ts` | `map.ts` (extend via exports) |
 | `src/lib/components/RichCard.svelte` | `TimelineUI.svelte` |
 | `src/lib/stores/selectionStore.ts` | `scripts/*` |
 

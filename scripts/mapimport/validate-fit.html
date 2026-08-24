@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Puller fit check — MapLibre</title>
+		<style>
+			html,
+			body {
+				margin: 0;
+				height: 100%;
+			}
+			#map {
+				position: absolute;
+				inset: 0;
+			}
+			#status {
+				position: fixed;
+				top: 8px;
+				left: 8px;
+				z-index: 10;
+				background: rgba(10, 12, 16, 0.85);
+				color: #e8eaed;
+				font: 12px/1.5 ui-monospace, monospace;
+				padding: 8px 12px;
+				border-radius: 8px;
+				max-width: 420px;
+				pointer-events: none;
+			}
+			#basemap-toggle {
+				position: fixed;
+				bottom: 12px;
+				left: 12px;
+				z-index: 10;
+				background: #1b1f27;
+				color: #e8eaed;
+				border: 1px solid #3a4150;
+				border-radius: 6px;
+				padding: 6px 12px;
+				cursor: pointer;
+				font: 12px ui-monospace, monospace;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="map"></div>
+		<div id="status">loading…</div>
+		<button id="basemap-toggle">toggle basemap</button>
+		<script type="module" src="./validate-fit.ts"></script>
+	</body>
+</html>

@@ -1,10 +1,16 @@
 #!/usr/bin/env node
-import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { borderSnapshotSchema } from '../../src/lib/schemas/data.js';
-import { buildMapimportWw2BorderSnapshot, WW2_1942_REQUIRED_CODES } from './build-ww2-snapshot.js';
+import {
+	bordersPathForFixture,
+	bordersPathsForFixtures,
+	buildMapimportWw2BorderSnapshot,
+	summarizeMapimportCoverage,
+	WW2_1942_FIXTURES,
+	WW2_1942_REQUIRED_CODES
+} from './build-ww2-snapshot.js';
 import { parseCliArgs, requireArg } from './cli.js';
 import { validateSnapshotFeatures } from './geometry-repair.js';
 
@@ -12,40 +18,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(__dirname, '../..');
 const MANIFEST_PATH = join(REPO_ROOT, 'static/data/manifest.json');
 const BORDERS_DIR = join(REPO_ROOT, 'static/data/borders');
-
-function runNpm(script: string, extraArgs: string[] = [], timeoutMs = 120_000): void {
-	const result = spawnSync('npm', ['run', script, '--', ...extraArgs], {
-		cwd: REPO_ROOT,
-		stdio: 'inherit',
-		timeout: timeoutMs,
-		encoding: 'utf8'
-	});
-	if (result.error) throw result.error;
-	if (result.status !== 0) {
-		throw new Error(`npm run ${script} failed with exit code ${result.status}`);
-	}
-}
-
-function runExtractBoundaries(fixtureDir: string, force: boolean): string {
-	const bordersPath = join(fixtureDir, 'borders.geojson');
-	if (!force && existsSync(bordersPath)) return bordersPath;
-
-	const refPath = join(fixtureDir, 'ref.json');
-	const configPath = join(fixtureDir, 'boundaries.json');
-	if (!existsSync(refPath) || !existsSync(configPath)) {
-		throw new Error(`Missing ref.json or boundaries.json in ${fixtureDir}`);
-	}
-
-	runNpm('map:extract-boundaries', [
-		'--ref',
-		refPath,
-		'--config',
-		configPath,
-		'--out',
-		bordersPath
-	]);
-	return bordersPath;
-}
 
 function patchManifest(date: string, relativePath: string): void {
 	const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8')) as {
@@ -67,25 +39,52 @@ function patchManifest(date: string, relativePath: string): void {
 }
 
 export interface IntegrateSnapshotOptions {
-	fixture: string;
+	fixture?: string;
+	fixtures?: string | string[];
 	date: string;
 	war?: string;
 	force?: boolean;
+}
+
+function resolveFixtureList(opts: IntegrateSnapshotOptions): string[] {
+	if (opts.fixtures) {
+		const raw = Array.isArray(opts.fixtures) ? opts.fixtures : opts.fixtures.split(',');
+		return raw.map((s) => s.trim()).filter(Boolean);
+	}
+	if (opts.fixture) return [opts.fixture];
+	return [...WW2_1942_FIXTURES];
+}
+
+function resolveExtractedPaths(fixtureNames: string[]): string[] {
+	const paths: string[] = [];
+	for (const fixture of fixtureNames) {
+		const fixtureDir = join(__dirname, 'fixtures', fixture);
+		if (!existsSync(fixtureDir)) {
+			throw new Error(`Fixture directory not found: ${fixtureDir}`);
+		}
+		const bordersPath = bordersPathForFixture(fixture);
+		if (!existsSync(bordersPath)) {
+			throw new Error(
+				`No borders-v2.geojson in ${fixtureDir}. Run: npm run map:import -- --fixture ${fixture} --force-georef`
+			);
+		}
+		paths.push(bordersPath);
+	}
+	return paths;
 }
 
 export function integrateSnapshot(opts: IntegrateSnapshotOptions): {
 	snapshotPath: string;
 	featureCount: number;
 	codes: string[];
+	fixtures: string[];
+	coverage: { mapimport: string[]; scenario: string[] };
 	validation: { ok: boolean; errors: string[] };
 } {
-	const fixtureDir = join(__dirname, 'fixtures', opts.fixture);
-	if (!existsSync(fixtureDir)) {
-		throw new Error(`Fixture directory not found: ${fixtureDir}`);
-	}
-
-	const bordersPath = runExtractBoundaries(fixtureDir, Boolean(opts.force));
-	const snapshot = buildMapimportWw2BorderSnapshot(opts.date, bordersPath);
+	const fixtures = resolveFixtureList(opts);
+	const bordersPaths = resolveExtractedPaths(fixtures);
+	const snapshot = buildMapimportWw2BorderSnapshot(opts.date, bordersPaths);
+	const coverage = summarizeMapimportCoverage(snapshot.geojson.features);
 
 	const validation = validateSnapshotFeatures(snapshot.geojson.features, {
 		requiredCodes: [...WW2_1942_REQUIRED_CODES],
@@ -102,10 +101,6 @@ export function integrateSnapshot(opts: IntegrateSnapshotOptions): {
 	writeFileSync(outPath, `${JSON.stringify(parsed, null, 2)}\n`, 'utf8');
 	patchManifest(opts.date, relativePath);
 
-	if (opts.war) {
-		runNpm('data:wars:build', [], 120_000);
-	}
-
 	const codes = parsed.geojson.features
 		.map((f) => String(f.properties?.countryCode ?? '').toUpperCase())
 		.filter(Boolean)
@@ -115,27 +110,32 @@ export function integrateSnapshot(opts: IntegrateSnapshotOptions): {
 		snapshotPath: outPath,
 		featureCount: parsed.geojson.features.length,
 		codes,
+		fixtures,
+		coverage,
 		validation
 	};
 }
 
 function main(): void {
 	const args = parseCliArgs(process.argv.slice(2));
-	const fixture = requireArg(args, 'fixture');
-	const date = requireArg(args, 'date');
-	const war = typeof args.war === 'string' ? args.war : undefined;
-	const force = Boolean(args.force);
+	const date = typeof args.date === 'string' ? args.date : requireArg(args, 'date');
+	const fixtures =
+		typeof args.fixtures === 'string'
+			? args.fixtures
+			: typeof args.fixture === 'string'
+				? args.fixture
+				: WW2_1942_FIXTURES.join(',');
 
-	const result = integrateSnapshot({ fixture, date, war, force });
+	const result = integrateSnapshot({ fixtures, date, force: Boolean(args.force) });
 
 	console.log('\n=== Mapimport integration summary ===');
 	console.log(`Date:       ${date}`);
-	console.log(`Fixture:    ${fixture}`);
+	console.log(`Fixtures:   ${result.fixtures.join(' + ')}`);
 	console.log(`Features:   ${result.featureCount}`);
-	console.log(`Countries:  ${result.codes.join(', ')}`);
+	console.log(`Map scan:   ${result.coverage.mapimport.join(', ') || '(none)'}`);
+	console.log(`Scenario:   ${result.coverage.scenario.join(', ') || '(none)'}`);
 	console.log(`Validation: ${result.validation.ok ? 'OK' : 'FAILED'}`);
 	console.log(`Output:     ${result.snapshotPath}`);
-	if (war) console.log(`War build:  ${war}`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url))) {

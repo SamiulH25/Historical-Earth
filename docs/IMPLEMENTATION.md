@@ -8,7 +8,7 @@
 
 ## 1. Technical Strategy
 
-Build a **static-first responsive web app**: a Cesium-powered 3D globe with UI overlays, driven by **preprocessed geospatial and Wikidata bundles** shipped with the site (or loaded from a CDN). Avoid a heavy runtime dependency on live Wikidata queries for v1—use a **data build pipeline** that extracts, validates, and packs entities for fast client load.
+Build a **static-first responsive web app**: a MapLibre GL globe with UI overlays, driven by **preprocessed geospatial and Wikidata bundles** shipped with the site (or loaded from a CDN). Avoid a heavy runtime dependency on live Wikidata queries for v1—use a **data build pipeline** that extracts, validates, and packs entities for fast client load.
 
 **Why static-first:**
 
@@ -27,12 +27,12 @@ Live Wikidata can be added later for freshness; v1 optimizes for reliability and
 
 | Layer | Choice | Rationale |
 |-------|--------|-----------|
-| Language | **TypeScript** | Type safety for geo/time models and Cesium APIs |
+| Language | **TypeScript** | Type safety for geo/time models and MapLibre APIs |
 | App framework | **SvelteKit** (Svelte 5) | Lean runtime, excellent performance for overlay UI + frequent timeline updates; static export via adapter-static |
 | Build tool | **Vite** (via SvelteKit) | Fast dev, simple static deploy |
 | Static deploy | **@sveltejs/adapter-static** | SPA/SSG output for Cloudflare Pages / Vercel |
-| Globe | **CesiumJS** | Best-in-class 3D globe; Google Earth–like UX |
-| Svelte ↔ Cesium | **Direct integration** (`onMount` / `onDestroy` + container element) | No mature Svelte-Cesium wrapper needed; full control over viewer lifecycle |
+| Globe | **MapLibre GL JS** (globe projection) | Google Earth–style globe with GeoJSON layers and raster basemap |
+| Svelte ↔ MapLibre | **Direct integration** (`onMount` / `onDestroy` + container element) | Full control over map lifecycle in `GlobeViewer.svelte` |
 | Styling | **Tailwind CSS** | Fast overlay UI; minimal CSS overhead on fullscreen globe |
 | State | **Svelte 5 runes** (`$state`, `$derived`) + **writable stores** where shared across non-component modules | Global date, selection, playback; layers read from stores without React-style re-render overhead |
 | Date/time | **Temporal polyfill** or **date-fns** | ISO date handling for timeline |
@@ -42,26 +42,26 @@ Live Wikidata can be added later for freshness; v1 optimizes for reliability and
 | Unit tests | **Vitest** + **@testing-library/svelte** | Aligns with Vite/SvelteKit toolchain |
 | Deploy | **Cloudflare Pages** or **Vercel** | Static hosting, CDN, env vars for tokens |
 
-### 2.2 Cesium-Specific
+### 2.2 MapLibre-Specific
 
 | Item | Detail |
 |------|--------|
-| Imagery | Cesium ion world imagery/terrain (free tier with token) or Bing/OSM alternatives per license review |
-| Vector data | `GeoJsonDataSource`, custom `Primitive`/`GroundPrimitive` for borders |
-| Entities | `Entity` API for cities, events, routes (billboards, polylines, polygons) |
-| Time | `Cesium.Clock` + `Timeline` (optional) synced with app timeline state |
-| Picking | `viewer.scene.drillPick` / `pickPosition` for click targets |
+| Imagery | Esri World Imagery raster tiles (no API key); configured in `src/lib/maplibre/imagery.ts` |
+| Vector data | GeoJSON sources with `fill`, `line`, and `symbol` layers for borders, labels, and flags |
+| Entities | GeoJSON point/line layers for cities, events, routes |
+| Time | App `timeStore` drives layer visibility; border scrub and snapshot transitions in `borderLayer.ts` |
+| Picking | `map.queryRenderedFeatures` via `src/lib/maplibre/pickController.ts` |
 
-**Environment variable:** `PUBLIC_CESIUM_ION_TOKEN` (SvelteKit public env; never commit).
+No globe API token is required for the default basemap.
 
 ### 2.3 Why Svelte over React for this project
 
 | Factor | Svelte advantage here |
 |--------|------------------------|
 | Timeline scrubbing | Fine-grained UI updates without virtual DOM reconciliation on every frame |
-| Bundle size | Smaller client runtime; budget matters when Cesium is already heavy |
+| Bundle size | Smaller client runtime than full 3D engines; MapLibre + data JSON is the main weight |
 | Overlay UI | Cards, timeline, and date display are mostly local state + light bindings |
-| Cesium boundary | Globe lives outside Svelte’s DOM tree; a thin integration layer (`GlobeViewer.svelte`) is enough |
+| MapLibre boundary | Globe lives in a stable container; mount once in `GlobeViewer.svelte`, layers attach via `src/lib/layers/` |
 | Static site | SvelteKit + adapter-static is a clean fit for a data-driven SPA with no server in v1 |
 
 ### 2.4 Alternatives Considered
@@ -70,8 +70,8 @@ Live Wikidata can be added later for freshness; v1 optimizes for reliability and
 |--------|---------|
 | React + resium | Strong ecosystem; passed over for leaner runtime and preferred authoring model |
 | Vite + Svelte (no Kit) | Lighter; SvelteKit adds routing, adapters, and conventions worth keeping for growth |
-| Three.js custom globe | More control but high effort to match Cesium geospatial tooling |
-| Mapbox GL 2D | Good for flat maps; weaker for Google Earth–style 3D globe hero |
+| Three.js custom globe | More control but high effort to match MapLibre’s map + globe tooling |
+| Mapbox GL 2D only | We use MapLibre with **globe projection** for the hero experience |
 | Deck.gl | Strong for layers; less complete as a globe product shell |
 | Godot export | Better for game-like sim; worse for web map data iteration and Wikidata pipelines |
 
@@ -83,7 +83,7 @@ Live Wikidata can be added later for freshness; v1 optimizes for reliability and
 ┌─────────────────────────────────────────────────────────────┐
 │                     Browser (SPA)                           │
 │  ┌──────────────┐  ┌──────────────┐  ┌────────────────────┐ │
-│  │ Svelte UI    │  │ Time Engine  │  │ Cesium Viewer      │ │
+│  │ Svelte UI    │  │ Time Engine  │  │ MapLibre Map       │ │
 │  │ (cards,      │◄─┤ date, speed, │◄─┤ borders, cities,   │ │
 │  │  timeline)   │  │ granularity) │  │ routes, picking)   │ │
 │  └──────────────┘  └──────────────┘  └────────────────────┘ │
@@ -107,7 +107,7 @@ Live Wikidata can be added later for freshness; v1 optimizes for reliability and
 
 | Module | Responsibility |
 |--------|----------------|
-| `GlobeViewer.svelte` | Cesium viewer init/destroy, camera, base imagery |
+| `GlobeViewer.svelte` | MapLibre map init/destroy, resize, base imagery |
 | `borderLayer.ts` | Load date-keyed border GeoJSON; show/hide or morph by active date |
 | `entityLayer.ts` | Cities, events, leaders—visibility filtered by date |
 | `relationLayer.ts` | Trade routes, conflict overlays, neighbor links |
@@ -199,7 +199,7 @@ Wikidata geometry coverage varies. Plan for a **merged pipeline**:
 npm run data:fetch      # Wikidata + GIS download
 npm run data:build      # Normalize, merge, snapshot by date
 npm run data:validate   # Zod validation, report gaps
-npm run dev             # Vite + Cesium dev server
+npm run dev             # Vite + MapLibre dev server
 npm run build           # Production static build
 ```
 
@@ -235,10 +235,10 @@ Rules are **data-driven** so curators can tighten granularity without code chang
 
 **v1 realism:** Prefer **correct stepped snapshots** over flawed morphing. Smooth scrubbing applies to timeline UI and camera; borders snap at data resolution.
 
-### 5.3 Cesium Clock Sync
+### 5.3 Time sync with layers
 
-- App `activeDate` drives which layers are visible.
-- Optional: bind `viewer.clock` for Cesium-native time-dynamic entities later.
+- App `activeDate` drives which border snapshots and entities are visible.
+- Border scrub uses prebuilt low-res geometry (`borderScrubSource.ts`) during timeline drag.
 - v1: filter static layers by date in application logic (simpler, easier to debug).
 
 ---
@@ -249,7 +249,7 @@ Rules are **data-driven** so curators can tighten granularity without code chang
 ┌────────────────────────────────────────────────────────────┐
 │  [Logo/name?]                    [Current date: 2015-03-01] │
 │                                                            │
-│                     CESIUM GLOBE (full viewport)           │
+│                     MAPLIBRE GLOBE (full viewport)         │
 │                                                            │
 │   ┌─────────────────────┐                                  │
 │   │ Rich Card (floating) │  ← appears on pick, dismissible │
@@ -271,10 +271,10 @@ Rules are **data-driven** so curators can tighten granularity without code chang
 
 ### Phase 0 — Project Scaffold (Week 1)
 
-- [ ] Init SvelteKit + TypeScript + Tailwind + adapter-static
-- [ ] Integrate CesiumJS (vite-plugin-cesium or manual static copy)
-- [ ] Cesium ion token via env
-- [ ] Basic `GlobeViewer` with navigation
+- [x] Init SvelteKit + TypeScript + Tailwind + adapter-static
+- [x] Integrate MapLibre GL JS with globe projection
+- [x] Esri World Imagery basemap (no token)
+- [x] Basic `GlobeViewer` with navigation
 - [ ] Deploy empty shell to staging CDN
 
 **Exit:** Globe spins in production URL on desktop and mobile.
@@ -312,7 +312,7 @@ Rules are **data-driven** so curators can tighten granularity without code chang
 - [ ] Adaptive granularity rules for at least one curated conflict window
 - [ ] Performance pass (layer culling, mobile tuning)
 - [ ] Accessibility baseline (keyboard, contrast)
-- [ ] Attribution footer (Wikidata, Cesium, data sources)
+- [ ] Attribution footer (Wikidata, Esri, MapLibre, data sources)
 
 **Exit:** v1 acceptance criteria met (see REQUIREMENTS.md).
 
@@ -351,9 +351,11 @@ historical-earth/
 │   │   │   └── relationLayer.ts
 │   │   ├── stores/
 │   │   │   └── timeStore.ts
-│   │   ├── cesium/
-│   │   │   ├── viewer.ts       # init, destroy, token
-│   │   │   └── pickController.ts
+│   │   ├── maplibre/
+│   │   │   ├── map.ts            # createMap, destroyMap, framing
+│   │   │   ├── pickController.ts
+│   │   │   ├── imagery.ts
+│   │   │   └── layerIds.ts
 │   │   ├── time/
 │   │   │   ├── timeEngine.ts
 │   │   │   └── granularity.ts
@@ -368,7 +370,7 @@ historical-earth/
 ├── package.json
 ├── tsconfig.json
 ├── vite.config.ts
-└── .env.example                # PUBLIC_CESIUM_ION_TOKEN=
+└── .env.example                # Optional API keys (basemap needs none)
 ```
 
 ---
@@ -379,46 +381,40 @@ historical-earth/
 
 - Node.js 20+
 - npm or pnpm
-- Cesium ion account (free tier) for default terrain/imagery
 
-### Local Setup (once scaffold exists)
+### Local Setup
 
 ```bash
-cp .env.example .env
-# Add PUBLIC_CESIUM_ION_TOKEN
-
 npm install
 npm run dev
 ```
 
-### Cesium + SvelteKit Notes
+### MapLibre + SvelteKit Notes
 
-- Use `vite-plugin-cesium` or copy `Cesium/Workers` and assets to `static/cesium`
-- Set `CESIUM_BASE_URL` for worker paths (e.g. in `app.html` or viewer init)
-- **Do not** put the Cesium viewer inside Svelte-controlled DOM that re-renders frequently; mount once in `GlobeViewer.svelte` with a stable container `div`
-- Subscribe layer modules to `timeStore` with `$effect` or explicit store subscriptions; avoid re-creating the viewer on date changes
+- Import `maplibre-gl/dist/maplibre-gl.css` in `GlobeViewer.svelte`
+- **Do not** re-create the map on every Svelte re-render; mount once in `GlobeViewer.svelte` with a stable container `div`
+- Subscribe layer modules to `timeStore` with store subscriptions; call `requestMapRender(map)` after layer data changes
 - Watch bundle size; lazy-load non-critical data JSON by region if needed later
 
-### Svelte ↔ Cesium integration pattern
+### Svelte ↔ MapLibre integration pattern
 
 ```svelte
 <!-- GlobeViewer.svelte (illustrative) -->
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte';
-  import { createViewer, destroyViewer } from '$lib/cesium/viewer';
-  import { activeDate } from '$lib/stores/timeStore';
+  import { createMap, destroyMap } from '$lib/maplibre/map';
+  import { attachLayers, detachLayers } from '$lib/layers/index';
 
   let container: HTMLDivElement;
-  let viewer: import('cesium').Viewer | undefined;
+  let map: import('$lib/maplibre/map').GlobeMap | undefined;
 
   onMount(() => {
-    viewer = createViewer(container);
-    // layers attach here; subscribe to activeDate outside hot paths
-    return () => destroyViewer(viewer);
-  });
-
-  onDestroy(() => {
-    if (viewer) destroyViewer(viewer);
+    map = createMap(container);
+    attachLayers(map);
+    return () => {
+      detachLayers(map!);
+      destroyMap(map!);
+    };
   });
 </script>
 
@@ -447,9 +443,9 @@ Automated E2E (Playwright) recommended for: load globe, scrub date, click known 
 |------|--------|------------|
 | Wikidata geometry gaps | Missing/wrong borders | Natural Earth baseline + manual patches; show confidence in dev |
 | Sparse 2000–today border changes in North America | Weak demo of time mechanic | Curate conflict overlays, territorial status stories (Puerto Rico context, Arctic claims, Haiti, etc.) + relational layers |
-| Cesium bundle size / mobile perf | Poor mobile UX | Limit entities in v1; simplify overlays; test early on mid-tier phones |
+| MapLibre bundle size / mobile perf | Poor mobile UX on low-end devices | Limit entities in v1; simplify overlays; test early on mid-tier phones |
 | License/attribution complexity | Legal issues | Track per-source licenses in data manifest; footer attribution |
-| Ion token abuse / cost | Service disruption | Domain-restrict token; static imagery fallback |
+| Tile CDN / imagery terms | Service disruption | Esri World Imagery with documented attribution; static fallback message on load failure |
 | Over-scoping click types | Delayed launch | Ship cities + conflicts + 3 relation types; defer leaders/geography where thin |
 
 ---
@@ -467,7 +463,7 @@ Automated E2E (Playwright) recommended for: load globe, scrub date, click known 
 
 ## 13. Immediate Next Steps
 
-1. Confirm stack: **SvelteKit + TypeScript + CesiumJS + Tailwind + Svelte stores/runes**.
+1. Stack: **SvelteKit + TypeScript + MapLibre GL JS + Tailwind + Svelte stores/runes**.
 2. Scaffold repository and deploy Phase 0 shell.
 3. Define v1 **content manifest**: which cities, events, and border dates ship in first release.
 4. Write first Wikidata SPARQL queries and validate coverage for North America 2000+.

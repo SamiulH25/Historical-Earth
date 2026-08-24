@@ -1,0 +1,20 @@
+{
+	"image": "map.png",
+	"crop": { "x": 20, "y": 60, "width": 860, "height": 820 },
+	"points": "points.json",
+	"palette": "palette.json",
+	"useContentBounds": true,
+	"geographicBounds": { "west": 15, "east": 53, "north": 61, "south": 40 },
+	"projection": "equirectangular",
+	"maxGeorefResidualKm": 80,
+	"minRegionPixels": 500,
+	"simplifyToleranceDeg": 0.04,
+	"mergeAdjacent": true,
+	"segmentCleanup": false,
+	"simplifyPixelRadius": 1.5,
+	"colorSpace": "lab",
+	"seedDist": 30,
+	"growDist": 34,
+	"morphOpenRadius": 0,
+	"morphCloseRadius": 0
+}

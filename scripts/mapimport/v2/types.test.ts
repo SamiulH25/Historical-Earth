@@ -5,19 +5,23 @@ import { loadPipelineConfig } from './extract.js';
 import { paletteFileSchema, pipelineConfigSchema } from './types.js';
 
 describe('pipelineConfigSchema defaults', () => {
-	it('keeps current behavior when new fields are omitted', () => {
+	it('defaults to lab color space and border-preserving cleanup', () => {
 		const parsed = pipelineConfigSchema.parse({
 			crop: { x: 0, y: 0, width: 10, height: 10 }
 		});
-		expect(parsed.colorSpace).toBe('rgb');
+		expect(parsed.transform).toBe('projective');
+		expect(parsed.colorSpace).toBe('lab');
 		expect(parsed.morphOpenRadius).toBe(0);
 		expect(parsed.morphCloseRadius).toBe(0);
+		expect(parsed.segmentCleanup).toBe(false);
+		expect(parsed.simplifyPixelRadius).toBe(1.5);
+		expect(parsed.seedDist).toBe(12);
+		expect(parsed.growDist).toBe(26);
+		expect(parsed.flowDist).toBe(14);
 		expect(parsed.gcpOutlierKm).toBeUndefined();
 		expect(parsed.spikeWidthPx).toBe(0);
 		expect(parsed.keepHoles).toBe(false);
 		expect(parsed.preferMapGeometry).toBe(false);
-		expect(parsed.segmentCleanup).toBe(true);
-		expect(parsed.simplifyPixelRadius).toBe(1.5);
 	});
 
 	it('europe fixture config parses new optional fields', () => {
@@ -37,8 +41,9 @@ describe('pipelineConfigSchema defaults', () => {
 		);
 		const parsed = pipelineConfigSchema.parse(raw);
 		expect(parsed.colorSpace).toBe('lab');
-		expect(parsed.morphOpenRadius).toBe(1);
-		expect(parsed.morphCloseRadius).toBe(1);
+		expect(parsed.segmentCleanup).toBe(false);
+		expect(parsed.morphOpenRadius).toBe(0);
+		expect(parsed.morphCloseRadius).toBe(0);
 		expect(parsed.gcpOutlierKm).toBe(25);
 		expect(parsed.spikeWidthPx).toBe(3);
 		expect(parsed.keepHoles).toBe(true);

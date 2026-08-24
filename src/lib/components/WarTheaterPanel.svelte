@@ -146,12 +146,9 @@
 		flex-direction: column;
 		border-radius: 0.75rem;
 		overflow: hidden;
-		background: linear-gradient(165deg, rgba(10, 16, 28, 0.94), rgba(6, 10, 18, 0.97));
-		border: 1px solid rgba(100, 140, 200, 0.28);
-		box-shadow:
-			0 12px 40px rgba(0, 0, 0, 0.55),
-			0 4px 12px rgba(0, 0, 0, 0.35);
-		backdrop-filter: blur(14px);
+		background: var(--glass);
+		border: 1px solid var(--line);
+		box-shadow: var(--shadow-panel);
 	}
 
 	.war-panel__header {
@@ -159,7 +156,7 @@
 		align-items: flex-start;
 		gap: 0.55rem;
 		padding: 0.7rem 0.75rem 0.55rem;
-		border-bottom: 1px solid rgba(100, 140, 200, 0.16);
+		border-bottom: 1px solid var(--line);
 	}
 
 	.war-panel__icon {
@@ -169,9 +166,9 @@
 		display: grid;
 		place-items: center;
 		border-radius: 50%;
-		background: rgba(20, 30, 50, 0.8);
-		border: 1px solid rgba(197, 160, 89, 0.35);
-		color: rgba(197, 160, 89, 0.9);
+		background: var(--ink-800);
+		border: 1px solid var(--brass-dim);
+		color: var(--brass);
 	}
 
 	.war-panel__title-block {
@@ -184,7 +181,7 @@
 		font-size: 0.82rem;
 		font-weight: 650;
 		line-height: 1.25;
-		color: #f0f4fa;
+		color: var(--text-hi);
 	}
 
 	.war-panel__range {
@@ -192,17 +189,17 @@
 		margin-top: 0.12rem;
 		font-size: 0.64rem;
 		font-variant-numeric: tabular-nums;
-		color: rgba(140, 165, 200, 0.7);
+		color: var(--text-dim);
 	}
 
 	.war-panel__close {
 		flex-shrink: 0;
 		width: 1.6rem;
 		height: 1.6rem;
-		border: 1px solid rgba(100, 140, 200, 0.25);
-		border-radius: 0.4rem;
-		background: rgba(12, 20, 36, 0.8);
-		color: #9eb8d8;
+		border: 1px solid var(--line-strong);
+		border-radius: var(--radius-s);
+		background: transparent;
+		color: var(--text-dim);
 		font-size: 1.05rem;
 		line-height: 1;
 		cursor: pointer;
@@ -214,8 +211,8 @@
 	}
 
 	.war-panel__close:hover {
-		background: rgba(30, 45, 70, 0.9);
-		color: #e8eaed;
+		background: rgba(255, 255, 255, 0.06);
+		color: var(--text-hi);
 	}
 
 	.war-panel__body {
@@ -236,13 +233,13 @@
 		font-weight: 600;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: rgba(130, 155, 190, 0.6);
+		color: var(--text-dim);
 	}
 
 	.war-panel__phase-name {
 		font-size: 0.72rem;
 		font-weight: 600;
-		color: #f0c674;
+		color: var(--brass-bright);
 	}
 
 	.war-panel__legend-heading {
@@ -252,7 +249,7 @@
 		font-weight: 600;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: rgba(130, 155, 190, 0.6);
+		color: var(--text-dim);
 	}
 
 	.war-panel__chips {
@@ -267,10 +264,10 @@
 		gap: 0.35rem;
 		padding: 0.2rem 0.5rem 0.2rem 0.35rem;
 		border-radius: 999px;
-		background: rgba(12, 20, 36, 0.7);
-		border: 1px solid rgba(100, 140, 200, 0.2);
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--line);
 		font-size: 0.64rem;
-		color: rgba(200, 215, 235, 0.9);
+		color: var(--text-mid);
 	}
 
 	.war-panel__swatch {
@@ -285,7 +282,7 @@
 		flex-direction: column;
 		gap: 0.35rem;
 		padding-top: 0.25rem;
-		border-top: 1px solid rgba(100, 140, 200, 0.12);
+		border-top: 1px solid var(--line);
 	}
 
 	.war-panel__stat {
@@ -298,22 +295,22 @@
 		font-size: 1.1rem;
 		font-weight: 700;
 		font-variant-numeric: tabular-nums;
-		color: rgba(197, 160, 89, 0.95);
+		color: var(--brass-bright);
 	}
 
 	.war-panel__stat-label {
 		font-size: 0.64rem;
-		color: rgba(140, 165, 200, 0.7);
+		color: var(--text-dim);
 	}
 
 	.war-panel__exit {
 		margin-top: 0.15rem;
 		width: 100%;
 		padding: 0.45rem 0.65rem;
-		border: 1px solid rgba(197, 160, 89, 0.35);
-		border-radius: 0.45rem;
-		background: rgba(40, 28, 22, 0.75);
-		color: rgba(232, 210, 170, 0.95);
+		border: 1px solid var(--brass-dim);
+		border-radius: var(--radius-s);
+		background: rgba(201, 163, 92, 0.08);
+		color: var(--brass-bright);
 		font-size: 0.68rem;
 		font-weight: 600;
 		letter-spacing: 0.04em;
@@ -324,7 +321,7 @@
 	}
 
 	.war-panel__exit:hover {
-		background: rgba(55, 38, 28, 0.9);
-		border-color: rgba(220, 190, 140, 0.5);
+		background: rgba(201, 163, 92, 0.16);
+		border-color: var(--brass);
 	}
 </style>

@@ -1,7 +1,7 @@
 {
   "fixture": "ww2-europe-1942-colored",
   "date": "1942-06-01",
-  "georefMaxKm": 18.805188242606054,
+  "georefMaxKm": 24.16528115113936,
   "colorRegions": 8,
   "countries": 19,
   "mapimportCountries": [
@@ -27,10 +27,11 @@
     "IE",
     "TR"
   ],
-  "maxEdgeKm": 147.08896801530085,
+  "maxEdgeKm": 321.86073965901414,
   "warnings": [
-    "Georef residual 18.8 km — borders may misalign",
-    "Max country edge 147 km — check for spike artifacts",
-    "7 countries from scenario fallback: SOP, HU, PT, CH, SE, IE, TR"
+    "Georef residual 24.2 km — borders may misalign",
+    "Max country edge 322 km — check for spike artifacts",
+    "7 countries from scenario fallback: SOP, HU, PT, CH, SE, IE, TR",
+    "Unlabeled 53% of crop — palette may miss major fills"
   ]
 }

@@ -25,7 +25,12 @@ export function buildPipelineQualityReport(
 	date: string,
 	extracted: FeatureCollection,
 	assigned: FeatureCollection,
-	georefMaxKm: number | null
+	georefMaxKm: number | null,
+	segmentStats?: {
+		unlabeled: number;
+		total: number;
+		unmappedFills: { rgb: [number, number, number]; pixels: number }[];
+	}
 ): PipelineQualityReport {
 	const coverage = summarizeMapimportCoverage(assigned.features);
 	const warnings: string[] = [];
@@ -49,6 +54,19 @@ export function buildPipelineQualityReport(
 		warnings.push(
 			`${coverage.scenario.length} countries from scenario fallback: ${coverage.scenario.join(', ')}`
 		);
+	}
+	if (segmentStats) {
+		const unlabeledPct = (100 * segmentStats.unlabeled) / Math.max(segmentStats.total, 1);
+		if (unlabeledPct > 45) {
+			warnings.push(`Unlabeled ${unlabeledPct.toFixed(0)}% of crop — palette may miss major fills`);
+		}
+		if (segmentStats.unmappedFills.length > 0) {
+			const swatches = segmentStats.unmappedFills
+				.slice(0, 5)
+				.map((f) => `#${f.rgb.map((v) => v.toString(16).padStart(2, '0')).join('')}(${f.pixels}px)`)
+				.join(', ');
+			warnings.push(`Unmapped fills — consider palette entries: ${swatches}`);
+		}
 	}
 
 	return {

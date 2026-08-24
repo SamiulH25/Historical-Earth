@@ -133,7 +133,7 @@
 			class:era-card--selected={$selectedEra === null}
 			onclick={handleAllHistory}
 		>
-			<span class="era-card__accent" style:background="#6aa8f0"></span>
+			<span class="era-card__accent" style:background="var(--brass)"></span>
 			<div class="era-card__body">
 				<span class="era-card__name">All history</span>
 				<span class="era-card__range">{formatEraRange(TIME_RANGE_START, TIME_RANGE_END)}</span>
@@ -185,55 +185,53 @@
 <style>
 	.era-toggle {
 		position: absolute;
-		top: 1.25rem;
-		left: 1.25rem;
+		top: 1.35rem;
+		left: 1.5rem;
 		z-index: 25;
 		display: flex;
 		align-items: center;
 		gap: 0.5rem;
-		padding: 0.6rem 0.9rem;
-		border: 1px solid rgba(120, 160, 220, 0.28);
-		border-radius: 0.65rem;
-		background: linear-gradient(145deg, rgba(12, 18, 32, 0.92), rgba(8, 12, 22, 0.82));
-		color: #c8daf0;
+		padding: 0.55rem 0.85rem;
+		border: 1px solid var(--line-strong);
+		border-radius: var(--radius-s);
+		background: rgba(10, 14, 22, 0.9);
 		cursor: pointer;
-		backdrop-filter: blur(12px);
-		box-shadow:
-			0 0 20px rgba(56, 120, 200, 0.1),
-			0 4px 16px rgba(0, 0, 0, 0.35);
 		transition:
+			color 0.15s ease,
 			border-color 0.15s ease,
-			background 0.15s ease,
-			box-shadow 0.15s ease;
+			background 0.15s ease;
 	}
 
 	.era-toggle svg {
-		width: 1.1rem;
-		height: 1.1rem;
+		width: 1.05rem;
+		height: 1.05rem;
 		fill: currentColor;
 	}
 
 	.era-toggle__label {
-		font-size: 0.72rem;
+		font-size: 0.66rem;
 		font-weight: 600;
-		letter-spacing: 0.08em;
+		letter-spacing: 0.12em;
 		text-transform: uppercase;
 	}
 
 	.era-toggle:hover,
 	.era-toggle--open {
-		border-color: rgba(120, 170, 230, 0.5);
-		background: linear-gradient(145deg, rgba(18, 28, 48, 0.95), rgba(10, 16, 28, 0.88));
-		box-shadow:
-			0 0 24px rgba(80, 150, 255, 0.18),
-			0 4px 16px rgba(0, 0, 0, 0.4);
+		color: var(--text-hi);
+		border-color: rgba(255, 255, 255, 0.28);
+		background: rgba(22, 28, 42, 0.85);
+	}
+
+	.era-toggle:focus-visible {
+		outline: 2px solid var(--brass-dim);
+		outline-offset: 2px;
 	}
 
 	.era-backdrop {
 		position: absolute;
 		inset: 0;
 		z-index: 26;
-		background: rgba(4, 8, 16, 0.45);
+		background: rgba(3, 5, 9, 0.45);
 	}
 
 	.era-nav {
@@ -245,73 +243,81 @@
 		display: flex;
 		flex-direction: column;
 		width: min(20rem, calc(100vw - 2rem));
-		padding: 1rem 0.85rem max(1rem, env(safe-area-inset-bottom));
-		background: linear-gradient(
-			165deg,
-			rgba(10, 16, 28, 0.97) 0%,
-			rgba(6, 10, 18, 0.98) 100%
-		);
-		border-right: 1px solid rgba(100, 140, 200, 0.2);
-		box-shadow: 8px 0 40px rgba(0, 0, 0, 0.45);
-		backdrop-filter: blur(16px);
+		padding: 1.1rem 0.9rem max(1.1rem, env(safe-area-inset-bottom));
+		/* Near-opaque instead of backdrop-blur: blurring the animating globe
+		   every frame costs more than the effect is worth on this dark theme. */
+		background: rgba(8, 11, 18, 0.97);
+		border-right: 1px solid var(--line);
+		box-shadow: 8px 0 40px rgba(0, 0, 0, 0.4);
 	}
 
 	.era-nav__header {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		margin-bottom: 0.85rem;
+		margin-bottom: 0.9rem;
 		padding-inline: 0.15rem;
 	}
 
 	.era-nav__title {
 		margin: 0;
-		font-size: 0.72rem;
-		font-weight: 700;
-		letter-spacing: 0.12em;
-		text-transform: uppercase;
-		color: rgba(148, 175, 210, 0.85);
+		font-family: var(--font-display);
+		font-size: 1rem;
+		font-weight: 400;
+		letter-spacing: 0.02em;
+		color: var(--text-hi);
 	}
 
 	.era-nav__close {
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		width: 1.75rem;
-		height: 1.75rem;
+		width: 1.7rem;
+		height: 1.7rem;
 		padding: 0;
-		border: 1px solid rgba(100, 140, 200, 0.2);
-		border-radius: 0.4rem;
-		background: rgba(12, 20, 36, 0.8);
-		color: #9eb8d8;
-		font-size: 1.1rem;
+		border: 1px solid transparent;
+		border-radius: var(--radius-s);
+		background: transparent;
+		color: var(--text-dim);
+		font-size: 1.05rem;
 		line-height: 1;
 		cursor: pointer;
+		transition:
+			color 0.15s ease,
+			background 0.15s ease;
+	}
+
+	.era-nav__close:hover {
+		color: var(--text-hi);
+		background: rgba(255, 255, 255, 0.06);
 	}
 
 	.era-nav__search-wrap {
-		margin-bottom: 0.75rem;
+		margin-bottom: 0.8rem;
 		padding-inline: 0.15rem;
 	}
 
 	.era-nav__search {
 		width: 100%;
 		padding: 0.55rem 0.75rem;
-		border: 1px solid rgba(100, 140, 200, 0.22);
-		border-radius: 0.5rem;
-		background: rgba(8, 14, 26, 0.9);
-		color: #e8f0fa;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-s);
+		background: rgba(255, 255, 255, 0.03);
+		color: var(--text-hi);
 		font-size: 0.82rem;
 		outline: none;
+		transition:
+			border-color 0.15s ease,
+			background 0.15s ease;
 	}
 
 	.era-nav__search::placeholder {
-		color: rgba(130, 155, 190, 0.55);
+		color: var(--text-dim);
 	}
 
 	.era-nav__search:focus {
-		border-color: rgba(120, 170, 230, 0.5);
-		box-shadow: 0 0 0 2px rgba(80, 150, 255, 0.15);
+		border-color: var(--brass-dim);
+		background: rgba(255, 255, 255, 0.05);
 	}
 
 	.era-nav__list {
@@ -321,53 +327,61 @@
 		list-style: none;
 		overflow-y: auto;
 		scrollbar-width: thin;
-		scrollbar-color: rgba(100, 140, 200, 0.35) transparent;
+		scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
 	}
 
 	.era-card {
 		display: flex;
 		width: 100%;
-		margin-bottom: 0.45rem;
+		margin-bottom: 0.4rem;
 		padding: 0;
-		border: 1px solid rgba(100, 140, 200, 0.14);
-		border-radius: 0.55rem;
-		background: rgba(10, 18, 32, 0.65);
+		border: 1px solid var(--line);
+		border-radius: var(--radius-s);
+		background: rgba(255, 255, 255, 0.02);
 		color: inherit;
 		text-align: left;
 		cursor: pointer;
 		overflow: hidden;
 		transition:
 			border-color 0.15s ease,
-			background 0.15s ease,
-			box-shadow 0.15s ease;
+			background 0.15s ease;
 	}
 
 	.era-card--all {
-		margin-bottom: 0.65rem;
+		margin-bottom: 0.7rem;
 	}
 
 	.era-card:hover {
-		border-color: rgba(120, 170, 230, 0.35);
-		background: rgba(14, 24, 42, 0.85);
+		border-color: var(--line-strong);
+		background: rgba(255, 255, 255, 0.045);
+	}
+
+	.era-card:focus-visible {
+		outline: 2px solid var(--brass-dim);
+		outline-offset: 2px;
 	}
 
 	.era-card--selected {
-		border-color: rgba(106, 168, 240, 0.55);
-		background: rgba(16, 32, 56, 0.9);
-		box-shadow:
-			0 0 20px rgba(80, 150, 255, 0.15),
-			inset 0 0 0 1px rgba(106, 168, 240, 0.12);
+		border-color: var(--brass-dim);
+		background: rgba(201, 163, 92, 0.07);
 	}
 
 	.era-card__accent {
 		flex-shrink: 0;
 		width: 3px;
+		opacity: 0.65;
+		transition: opacity 0.15s ease;
+	}
+
+	.era-card:hover .era-card__accent,
+	.era-card--selected .era-card__accent {
+		opacity: 1;
 	}
 
 	.era-card__body {
 		flex: 1;
 		min-width: 0;
-		padding: 0.55rem 0.65rem 0.6rem;
+		padding: 0.55rem 0.7rem 0.6rem;
 	}
 
 	.era-card__name {
@@ -375,7 +389,7 @@
 		font-size: 0.8rem;
 		font-weight: 600;
 		line-height: 1.35;
-		color: #e8f0fa;
+		color: var(--text-hi);
 	}
 
 	.era-card__range {
@@ -383,7 +397,7 @@
 		margin-top: 0.1rem;
 		font-size: 0.68rem;
 		font-variant-numeric: tabular-nums;
-		color: rgba(140, 165, 200, 0.7);
+		color: var(--text-dim);
 	}
 
 	.era-card__preview {
@@ -394,9 +408,9 @@
 	.era-card__preview-track {
 		position: relative;
 		display: block;
-		height: 3px;
+		height: 2px;
 		border-radius: 999px;
-		background: rgba(40, 60, 90, 0.55);
+		background: rgba(255, 255, 255, 0.08);
 	}
 
 	.era-card__preview-fill {
@@ -404,20 +418,20 @@
 		top: 0;
 		height: 100%;
 		border-radius: 999px;
-		opacity: 0.85;
+		opacity: 0.9;
 	}
 
 	.era-card__preview-fill--full {
 		position: static;
 		display: block;
 		width: 100%;
-		background: linear-gradient(90deg, rgba(60, 100, 160, 0.5), #6aa8f0);
+		background: linear-gradient(90deg, var(--brass-dim), var(--brass));
 	}
 
 	.era-nav__empty {
 		margin: 1rem 0.25rem 0;
 		font-size: 0.8rem;
-		color: rgba(140, 165, 200, 0.65);
+		color: var(--text-dim);
 		text-align: center;
 	}
 
@@ -427,7 +441,7 @@
 		}
 
 		.era-toggle {
-			padding: 0.6rem;
+			padding: 0.55rem;
 		}
 	}
 </style>

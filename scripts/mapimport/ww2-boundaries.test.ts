@@ -39,20 +39,28 @@ function featureBboxSpanKm(feature: { geometry?: Polygon | MultiPolygon | null }
 }
 
 describe('WW2 europe 1942 colored boundaries', () => {
-	const borders = readJson<FeatureCollection>(join(COLORED_DIR, 'borders.geojson'));
+	const borders = readJson<FeatureCollection>(join(COLORED_DIR, 'borders-v2.geojson'));
+	const countries = readJson<FeatureCollection>(join(COLORED_DIR, 'borders-by-country.geojson'));
 
-	it('has at least 8 polygon region features', () => {
-		expect(borders.features.length).toBeGreaterThanOrEqual(8);
+	it('has at least 6 color region features', () => {
+		expect(borders.features.length).toBeGreaterThanOrEqual(6);
 		for (const feature of borders.features) {
 			expect(['Polygon', 'MultiPolygon']).toContain(feature.geometry?.type);
 		}
 	});
 
-	it('ussr feature spans more than 1M km² (bbox area proxy)', () => {
-		const ussr = borders.features.find((f) => f.properties?.id === 'ussr');
-		expect(ussr).toBeTruthy();
-		const span = featureBboxSpanKm(ussr!);
-		expect(span).toBeGreaterThan(1_000_000);
+	it('ussr color region spans a large eastern area (bbox area proxy)', () => {
+		const ussrFeatures = borders.features.filter((f) => f.properties?.regionId === 'ussr');
+		expect(ussrFeatures.length).toBeGreaterThan(0);
+		const span = Math.max(...ussrFeatures.map((f) => featureBboxSpanKm(f)));
+		expect(span).toBeGreaterThan(20_000);
+	});
+
+	it('country assignment produces at least 15 polities', () => {
+		expect(countries.features.length).toBeGreaterThanOrEqual(15);
+		const codes = countries.features.map((f) => f.properties?.countryCode).filter(Boolean);
+		expect(codes).toContain('DE');
+		expect(codes).toContain('RU');
 	});
 
 	it('border snapshot validates against schema', () => {

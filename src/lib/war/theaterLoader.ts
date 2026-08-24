@@ -48,6 +48,11 @@ async function loadWarTheaterPaths(): Promise<Map<string, string>> {
 				);
 				registeredArtifactWarIds = new Set(manifestWarPaths.keys());
 				return manifestWarPaths;
+			})
+			.catch((error) => {
+				// Do not poison the session: allow a later retry after a transient failure.
+				manifestPromise = null;
+				throw error;
 			});
 	}
 	return manifestPromise;

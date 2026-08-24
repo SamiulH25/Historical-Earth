@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Extraction vs real Russia border</title>
+		<style>
+			html,
+			body {
+				margin: 0;
+				height: 100%;
+			}
+			#map {
+				position: absolute;
+				inset: 0;
+			}
+			#status {
+				position: fixed;
+				top: 8px;
+				left: 8px;
+				z-index: 10;
+				background: rgba(10, 12, 16, 0.85);
+				color: #e8eaed;
+				font: 12px/1.5 ui-monospace, monospace;
+				padding: 8px 12px;
+				border-radius: 8px;
+				max-width: 520px;
+				pointer-events: none;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="map"></div>
+		<div id="status">loading…</div>
+		<script type="module" src="./compare.ts"></script>
+	</body>
+</html>

@@ -1,35 +1,47 @@
 import type { Feature, MultiPolygon, Polygon } from 'geojson';
-import { extractComponentRings, findInteriorHoles, pointInRing } from '../contour.js';
-import { repairPolygon } from '../geometry-repair.js';
-import { pixelToLonLatProjected, type MapProjection } from '../projection.js';
+import { simplifyPixelRing, stripPixelSpikes } from '../contour.js';
 import { mergeGeometries } from '../../war/v2/overlap.js';
-import type { AffineTransform } from '../types.js';
 import type { PaletteRegion } from './types.js';
+import { traceMaskComponents } from './crackTrace.js';
 
-function ringToGeoPolygon(
-	ring: [number, number][],
-	transform: AffineTransform,
-	projection: MapProjection
-): Polygon {
-	const coords: [number, number][] = ring.map(([x, y]) =>
-		pixelToLonLatProjected(transform, projection, x, y)
-	);
-	if (coords.length > 0) {
-		const f = coords[0]!;
-		const l = coords[coords.length - 1]!;
-		if (f[0] !== l[0] || f[1] !== l[1]) coords.push(f);
-	}
+/** Projects crop-local pixel coordinates to lon/lat. */
+export type Projector = (x: number, y: number) => [number, number];
+
+export interface VectorizeOptions {
+	minRegionPixels: number;
+	mergeAdjacent: boolean;
+	/** Douglas-Peucker tolerance in pixels (default 1.5). */
+	simplifyPixelRadius?: number;
+	spikeWidthPx?: number;
+	keepHoles?: boolean;
+	/** Minimum hole area in pixels when keepHoles is on (default max(16, minRegionPixels/8)). */
+	minHolePixels?: number;
+}
+
+function closeRing(coords: [number, number][]): [number, number][] {
+	if (coords.length === 0) return coords;
+	const f = coords[0]!;
+	const l = coords[coords.length - 1]!;
+	if (f[0] !== l[0] || f[1] !== l[1]) coords.push(f);
+	return coords;
+}
+
+function ringToGeoPolygon(ring: [number, number][], projector: Projector): Polygon {
+	const coords = closeRing(ring.map(([x, y]) => projector(x, y)));
 	return { type: 'Polygon', coordinates: [coords] };
 }
 
 function ringToPixelPolygon(ring: [number, number][]): Polygon {
-	const coords: [number, number][] = ring.map(([x, y]) => [x, y]);
-	if (coords.length > 0) {
-		const f = coords[0]!;
-		const l = coords[coords.length - 1]!;
-		if (f[0] !== l[0] || f[1] !== l[1]) coords.push(f);
-	}
-	return { type: 'Polygon', coordinates: [coords] };
+	return { type: 'Polygon', coordinates: [closeRing(ring.map(([x, y]) => [x, y]))] };
+}
+
+/**
+ * RFC 7946 winding: crack rings are interior-on-left in screen coords (+y down);
+ * the y flip when projecting to lon/lat reverses orientation, so every ring is
+ * reversed exactly once on the way out — exteriors CCW, holes CW.
+ */
+function orientForGeo(ring: [number, number][]): [number, number][] {
+	return ring.slice().reverse();
 }
 
 function vectorizeInternal(
@@ -38,74 +50,73 @@ function vectorizeInternal(
 	height: number,
 	crop: { x: number; y: number },
 	regionByLabel: Map<number, PaletteRegion>,
-	opts: {
-		minRegionPixels: number;
-		simplifyToleranceDeg: number;
-		mergeAdjacent: boolean;
-		simplifyPixelRadius?: number;
-		spikeWidthPx?: number;
-		keepHoles?: boolean;
-	},
+	opts: VectorizeOptions,
 	toPolygon: (ring: [number, number][]) => Polygon | null,
 	source: string
 ): Feature[] {
 	const features: Feature[] = [];
+	const simplifyTolerance = opts.simplifyPixelRadius ?? 1.5;
+	const minHolePixels = opts.keepHoles
+		? Math.max(16, Math.floor(opts.minRegionPixels / 8))
+		: Infinity;
 
 	for (const [label, region] of regionByLabel) {
 		const mask = new Uint8Array(width * height);
+		let present = 0;
 		for (let i = 0; i < labels.length; i++) {
-			if (labels[i] === label) mask[i] = 1;
+			if (labels[i] === label) {
+				mask[i] = 1;
+				present++;
+			}
 		}
+		if (present < opts.minRegionPixels) continue;
 
-		const outers = extractComponentRings(
-			mask, width, height, opts.minRegionPixels, true,
-			opts.simplifyPixelRadius ?? 0, opts.spikeWidthPx ?? 0
-		);
-		const holes = opts.keepHoles
-			? findInteriorHoles(mask, width, height, Math.max(16, Math.floor(opts.minRegionPixels / 8)))
-			: [];
+		const components = traceMaskComponents(mask, width, height, {
+			minPixels: opts.minRegionPixels,
+			minHolePixels
+		});
 
 		const polygons: Polygon[] = [];
-		for (const ring of outers) {
-			if (ring.length < 4) continue;
-			const offsetOuter = ring.map(([x, y]) => [x + crop.x, y + crop.y] as [number, number]);
-			let poly: Polygon | null;
+		for (const component of components) {
+			const outer = simplifyPixelRing(
+				stripPixelSpikes(component.outer, opts.spikeWidthPx ?? 0),
+				simplifyTolerance
+			);
+			if (outer.length < 4) continue;
+			const offsetOuter = outer.map(
+				([x, y]) => [x + crop.x, y + crop.y] as [number, number]
+			);
+			// No repairPolygon here: crack rings are lattice-simple by construction,
+			// and turf unkink is quadratic — clipped fragments get repaired in the
+			// assignment stage, where self-intersections can actually arise.
+			let outerRing: [number, number][] | null = null;
 			try {
-				poly = toPolygon(offsetOuter);
+				const outerPoly = toPolygon(offsetOuter);
+				outerRing = outerPoly?.coordinates[0] ?? null;
 			} catch {
-				continue;
+				outerRing = null;
 			}
-			if (!poly) continue;
-			if (opts.keepHoles && poly.type === 'Polygon') {
-				const holeRings: [number, number][][] = [];
-				for (const hole of holes) {
-					const sample = hole[0]!;
-					if (!pointInRing(sample, ring)) continue;
-					const offsetHole = hole.map(([x, y]) => [x + crop.x, y + crop.y] as [number, number]);
-					const holePoly = toPolygon(offsetHole);
-					if (holePoly?.type === 'Polygon' && holePoly.coordinates[0]) {
-						holeRings.push(holePoly.coordinates[0] as [number, number][]);
-					}
-				}
-				if (holeRings.length > 0) {
-					poly = { type: 'Polygon', coordinates: [poly.coordinates[0]!, ...holeRings] };
-				}
-			}
+			if (!outerRing || outerRing.length < 4) continue;
 
-			if (source === 'mapimport-v2') {
-				const repaired = repairPolygon(poly, {
-					maxEdgeThresholdKm: 120,
-					simplifyToleranceDeg: opts.simplifyToleranceDeg
-				});
-				if (repaired?.type === 'Polygon') polygons.push(repaired);
-				else if (repaired?.type === 'MultiPolygon') {
-					for (const c of repaired.coordinates) {
-						polygons.push({ type: 'Polygon', coordinates: c });
-					}
+			const holeRings: [number, number][][] = [];
+			for (const hole of component.holes) {
+				const simplifiedHole = simplifyPixelRing(
+					stripPixelSpikes(hole, opts.spikeWidthPx ?? 0),
+					simplifyTolerance
+				);
+				if (simplifiedHole.length < 4) continue;
+				const offsetHole = simplifiedHole.map(
+					([x, y]) => [x + crop.x, y + crop.y] as [number, number]
+				);
+				try {
+					const holePoly = toPolygon(offsetHole);
+					const ring = holePoly?.coordinates[0];
+					if (ring && ring.length >= 4) holeRings.push(ring);
+				} catch {
+					/* skip bad hole */
 				}
-			} else {
-				polygons.push(poly);
 			}
+			polygons.push({ type: 'Polygon', coordinates: [outerRing, ...holeRings] });
 		}
 
 		if (polygons.length === 0) continue;
@@ -126,56 +137,27 @@ function vectorizeInternal(
 			});
 		};
 
+
 		if (opts.mergeAdjacent && polygons.length > 1) {
 			const merged = mergeGeometries(polygons);
 			if (merged) emit(merged);
 			continue;
 		}
-
-		for (const poly of polygons) {
-			emit(poly);
-		}
+		for (const poly of polygons) emit(poly);
 	}
 
 	return features;
 }
 
+/** Vectorize a label field into georeferenced features with topology-shared borders. */
 export function vectorizeLabels(
 	labels: Uint16Array,
 	width: number,
 	height: number,
 	crop: { x: number; y: number },
-	transform: AffineTransform,
-	projection: MapProjection,
+	projector: Projector,
 	regionByLabel: Map<number, PaletteRegion>,
-	opts: {
-		minRegionPixels: number;
-		simplifyToleranceDeg: number;
-		mergeAdjacent: boolean;
-		simplifyPixelRadius?: number;
-		spikeWidthPx?: number;
-		keepHoles?: boolean;
-	}
-): Feature[] {
-	return vectorizeInternal(labels, width, height, crop, regionByLabel, opts, (ring) => {
-		try {
-			return ringToGeoPolygon(ring, transform, projection);
-		} catch {
-			return null;
-		}
-	}, 'mapimport-v2');
-}
-
-export function vectorizeLabelsPixel(
-	labels: Uint16Array,
-	width: number,
-	height: number,
-	crop: { x: number; y: number },
-	regionByLabel: Map<number, PaletteRegion>,
-	opts: {
-		minRegionPixels: number;
-		mergeAdjacent: boolean;
-	}
+	opts: VectorizeOptions
 ): Feature[] {
 	return vectorizeInternal(
 		labels,
@@ -183,8 +165,29 @@ export function vectorizeLabelsPixel(
 		height,
 		crop,
 		regionByLabel,
-		{ ...opts, simplifyToleranceDeg: 0 },
-		(ring) => ringToPixelPolygon(ring),
+		opts,
+		(ring) => ringToGeoPolygon(orientForGeo(ring), projector),
+		'mapimport-v2'
+	);
+}
+
+/** Vectorize a label field into crop-pixel-space features (QA overlay). */
+export function vectorizeLabelsPixel(
+	labels: Uint16Array,
+	width: number,
+	height: number,
+	crop: { x: number; y: number },
+	regionByLabel: Map<number, PaletteRegion>,
+	opts: VectorizeOptions
+): Feature[] {
+	return vectorizeInternal(
+		labels,
+		width,
+		height,
+		crop,
+		regionByLabel,
+		opts,
+		(ring) => ringToPixelPolygon(orientForGeo(ring)),
 		'mapimport-v2-pixel'
 	);
 }

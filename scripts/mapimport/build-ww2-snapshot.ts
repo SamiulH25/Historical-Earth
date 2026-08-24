@@ -1,17 +1,22 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { area, featureCollection, intersect } from '@turf/turf';
-import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson';
+import type { Feature, FeatureCollection } from 'geojson';
 import { buildEuropeanScenarioPolities } from '../geo/scenarios/ww2.js';
-import { isEmptyGeometry, mergeGeometries } from '../war/v2/overlap.js';
+import { assignMapBordersToCountries } from './assign-countries.js';
 import { parseCliArgs } from './cli.js';
-import { maxGeometryEdgeKm, repairPolygon, sanitizeGeometry } from './geometry-repair.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const FIXTURE_DIR = join(__dirname, 'fixtures', 'ww2-europe-1942-colored');
-const DEFAULT_BORDERS_GEOJSON = join(FIXTURE_DIR, 'borders.geojson');
-const MAPIMPORT_SOURCE = 'mapimport:ww2-europe-1942-colored';
+const FIXTURES_DIR = join(__dirname, 'fixtures');
+
+export const WW2_1942_FIXTURES = [
+	'ww2-europe-1942-colored',
+	'ww2-eastern-1942',
+	'ww2-europe-1942-political'
+] as const;
+
+const DEFAULT_FIXTURE = WW2_1942_FIXTURES[0];
+const DEFAULT_EXTRACTED_GEOJSON = bordersPathForFixture(DEFAULT_FIXTURE);
 
 /** European polities expected in the 1942-06-01 snapshot. */
 export const WW2_1942_REQUIRED_CODES = [
@@ -34,121 +39,81 @@ export const WW2_1942_REQUIRED_CODES = [
 	'TR'
 ] as const;
 
-const RU_MIN_AREA_KM2 = 2_000_000;
-const RU_MAX_EDGE_KM = 400;
-
-function isPolyGeometry(geometry: unknown): geometry is Polygon | MultiPolygon {
-	if (!geometry || typeof geometry !== 'object') return false;
-	const type = (geometry as { type?: string }).type;
-	return type === 'Polygon' || type === 'MultiPolygon';
+export function bordersPathForFixture(fixture: string): string {
+	return join(FIXTURES_DIR, fixture, 'borders-v2.geojson');
 }
 
-function toPolygons(geometry: Polygon | MultiPolygon): Polygon[] {
-	if (geometry.type === 'Polygon') return [geometry];
-	return geometry.coordinates.map((coordinates) => ({ type: 'Polygon', coordinates }));
+export function bordersPathsForFixtures(fixtures: readonly string[]): string[] {
+	return fixtures.map(bordersPathForFixture);
 }
 
-function safeIntersectPair(
-	a: Polygon | MultiPolygon,
-	b: Polygon | MultiPolygon
-): Polygon | MultiPolygon | null {
-	const parts: (Polygon | MultiPolygon)[] = [];
-	for (const pa of toPolygons(a)) {
-		for (const pb of toPolygons(b)) {
-			try {
-				const result = intersect(
-					featureCollection([
-						{ type: 'Feature', properties: {}, geometry: pa },
-						{ type: 'Feature', properties: {}, geometry: pb }
-					])
-				);
-				if (result?.geometry && isPolyGeometry(result.geometry) && !isEmptyGeometry(result.geometry)) {
-					parts.push(result.geometry);
-				}
-			} catch {
-				/* skip bad pair */
-			}
-		}
-	}
-	return mergeGeometries(parts);
-}
-
-function loadRepairedRegionGeometries(bordersPath: string): Map<string, Polygon | MultiPolygon> {
+function loadExtractedFeatures(bordersPath: string): Feature[] {
+	const fixture = basename(dirname(bordersPath));
 	const collection = JSON.parse(readFileSync(bordersPath, 'utf8')) as FeatureCollection;
-	const map = new Map<string, Polygon | MultiPolygon>();
-	for (const feature of collection.features) {
-		const id = String(feature.properties?.regionId ?? feature.properties?.id ?? '');
-		if (!id || !isPolyGeometry(feature.geometry)) continue;
-		const repaired = repairPolygon(feature.geometry);
-		if (repaired) map.set(id, repaired);
-	}
-	return map;
-}
-
-function isValidRuOverride(geometry: Polygon | MultiPolygon): boolean {
-	const areaKm2 = area({ type: 'Feature', properties: {}, geometry }) / 1e6;
-	const maxEdge = maxGeometryEdgeKm(geometry);
-	return areaKm2 > RU_MIN_AREA_KM2 && maxEdge < RU_MAX_EDGE_KM;
+	return collection.features
+		.filter((f) => f.geometry)
+		.map((f) => ({
+			...f,
+			properties: { ...f.properties, mapFixture: fixture }
+		}));
 }
 
 /**
- * Build WW2 European border features using scenario geometry as the base,
- * with selective mapimport overrides for USSR and SOP clipping only.
+ * Build WW2 European border features from one or more map scans + scenario assignment.
  */
 export function buildMapimportWw2BorderFeatures(
 	date: string,
-	bordersPath = DEFAULT_BORDERS_GEOJSON
+	bordersPaths: string | string[] = DEFAULT_EXTRACTED_GEOJSON
 ): Feature[] {
-	const regionMap = loadRepairedRegionGeometries(bordersPath);
-	const ussrRegion = regionMap.get('ussr') ?? null;
-	const polities = buildEuropeanScenarioPolities(date);
-	const results: Feature[] = [];
-
-	for (const polity of polities) {
-		const code = String(polity.properties?.countryCode ?? '').toUpperCase();
-		if (!code || !isPolyGeometry(polity.geometry)) continue;
-
-		let geometry: Polygon | MultiPolygon = polity.geometry;
-
-		if (code === 'RU' && ussrRegion && isValidRuOverride(ussrRegion)) {
-			geometry = ussrRegion;
-		} else if (code === 'SOP' && ussrRegion) {
-			const clipped = safeIntersectPair(polity.geometry, ussrRegion);
-			if (clipped) geometry = clipped;
-		}
-
-		geometry = sanitizeGeometry(geometry, 500);
-
-		results.push({
-			...polity,
-			geometry,
-			properties: {
-				...polity.properties,
-				source: MAPIMPORT_SOURCE
-			}
-		});
-	}
-
-	return results;
+	const paths = Array.isArray(bordersPaths) ? bordersPaths : [bordersPaths];
+	const extracted = paths.flatMap(loadExtractedFeatures);
+	const scenarioPolities = buildEuropeanScenarioPolities(date);
+	const fixtures = paths.map((p) => basename(dirname(p)));
+	return assignMapBordersToCountries(extracted, scenarioPolities, {
+		mapSource: `mapimport:${fixtures.join('+')}`,
+		date
+	});
 }
 
 export function buildMapimportWw2BorderSnapshot(
 	date: string,
-	bordersPath = DEFAULT_BORDERS_GEOJSON
+	bordersPaths: string | string[] = DEFAULT_EXTRACTED_GEOJSON
 ): { date: string; geojson: FeatureCollection; source: string } {
-	const features = buildMapimportWw2BorderFeatures(date, bordersPath);
+	const paths = Array.isArray(bordersPaths) ? bordersPaths : [bordersPaths];
+	const fixtures = paths.map((p) => basename(dirname(p)));
+	const features = buildMapimportWw2BorderFeatures(date, paths);
 	return {
 		date,
 		geojson: { type: 'FeatureCollection', features },
-		source: MAPIMPORT_SOURCE
+		source: `mapimport:${fixtures.join('+')}`
 	};
+}
+
+export function summarizeMapimportCoverage(features: Feature[]): {
+	mapimport: string[];
+	scenario: string[];
+} {
+	const mapimport: string[] = [];
+	const scenario: string[] = [];
+	for (const f of features) {
+		const code = String(f.properties?.countryCode ?? '').toUpperCase();
+		if (!code) continue;
+		const src = String(f.properties?.source ?? '');
+		if (src.includes('mapimport')) mapimport.push(code);
+		else scenario.push(code);
+	}
+	return { mapimport, scenario };
 }
 
 function main(): void {
 	const args = parseCliArgs(process.argv.slice(2));
 	const date = typeof args.date === 'string' ? args.date : '1942-06-01';
 	const bordersPath =
-		typeof args.borders === 'string' ? resolve(args.borders) : DEFAULT_BORDERS_GEOJSON;
+		typeof args.borders === 'string'
+			? resolve(args.borders)
+			: typeof args.fixtures === 'string'
+				? bordersPathsForFixtures(args.fixtures.split(',').map((s) => s.trim()))
+				: DEFAULT_EXTRACTED_GEOJSON;
 	const snapshot = buildMapimportWw2BorderSnapshot(date, bordersPath);
 	const json = `${JSON.stringify(snapshot)}\n`;
 

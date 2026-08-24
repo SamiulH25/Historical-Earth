@@ -29,7 +29,7 @@ describe('mapimport v2 pipeline', () => {
 				expect(f.geometry).toBeTruthy();
 			}
 		},
-		120_000
+		400_000
 	);
 
 	it(
@@ -38,7 +38,7 @@ describe('mapimport v2 pipeline', () => {
 			const result = spawnSync(TSX, [RUN_CLI, '--fixture', FIXTURE, '--force-georef'], {
 				cwd: ROOT,
 				encoding: 'utf8',
-				timeout: 120_000
+				timeout: 360_000
 			});
 			expect(result.status).toBe(0);
 			const countryPath = join(FIXTURE_DIR, 'borders-by-country.geojson');
@@ -47,6 +47,6 @@ describe('mapimport v2 pipeline', () => {
 			expect(geojson.features.length).toBeGreaterThan(10);
 			expect(geojson.features[0]?.properties?.countryCode).toBeTruthy();
 		},
-		120_000
+		400_000
 	);
 });

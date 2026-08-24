@@ -50,12 +50,9 @@
 		max-width: min(28rem, calc(100vw - 2rem));
 		border-radius: 999px;
 		overflow: hidden;
-		background: linear-gradient(165deg, rgba(14, 18, 28, 0.92), rgba(8, 12, 20, 0.96));
-		border: 1px solid rgba(197, 160, 89, 0.32);
-		box-shadow:
-			0 8px 28px rgba(0, 0, 0, 0.45),
-			0 0 0 1px rgba(100, 140, 200, 0.08) inset;
-		backdrop-filter: blur(12px);
+		background: var(--glass);
+		border: 1px solid var(--brass-dim);
+		box-shadow: var(--shadow-panel);
 		pointer-events: auto;
 	}
 
@@ -81,7 +78,7 @@
 		flex-shrink: 0;
 		display: grid;
 		place-items: center;
-		color: rgba(197, 160, 89, 0.85);
+		color: var(--brass);
 	}
 
 	.war-prompt__name {
@@ -98,20 +95,20 @@
 		font-weight: 700;
 		letter-spacing: 0.05em;
 		text-transform: uppercase;
-		color: rgba(197, 160, 89, 0.95);
+		color: var(--brass-bright);
 		padding: 0.2rem 0.55rem;
 		border-radius: 999px;
-		background: rgba(197, 160, 89, 0.12);
-		border: 1px solid rgba(197, 160, 89, 0.28);
+		background: rgba(201, 163, 92, 0.1);
+		border: 1px solid var(--brass-dim);
 	}
 
 	.war-prompt__dismiss {
 		flex-shrink: 0;
 		width: 2rem;
 		border: none;
-		border-left: 1px solid rgba(100, 140, 200, 0.16);
-		background: rgba(10, 16, 28, 0.5);
-		color: rgba(158, 184, 216, 0.85);
+		border-left: 1px solid var(--line);
+		background: transparent;
+		color: var(--text-dim);
 		font-size: 1rem;
 		line-height: 1;
 		cursor: pointer;
@@ -121,8 +118,8 @@
 	}
 
 	.war-prompt__dismiss:hover {
-		background: rgba(22, 32, 50, 0.85);
-		color: #e8eaed;
+		background: rgba(255, 255, 255, 0.06);
+		color: var(--text-hi);
 	}
 
 	@media (max-width: 480px) {

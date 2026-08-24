@@ -3,9 +3,13 @@ import type { ExpressionSpecification } from 'maplibre-gl';
 export const BORDER_FILL_OPACITY = 0.5;
 export const BORDER_FILL_HOVER_OPACITY = 0.65;
 
-export const BORDER_LINE_CASING_COLOR = '#1a1410';
-export const BORDER_LINE_COLOR = 'rgba(198, 184, 158, 0.82)';
-export const BORDER_LINE_HOVER_COLOR = 'rgba(228, 214, 188, 0.92)';
+// Border strokes read as "engraved atlas": an ink-shadow casing sits under a
+// warm parchment core. Hovering a polity turns its casing into a brass ring
+// and widens the core, echoing the app accent color.
+export const BORDER_LINE_CASING_COLOR = '#120d08';
+export const BORDER_LINE_HOVER_CASING_COLOR = 'rgba(201, 163, 92, 0.45)';
+export const BORDER_LINE_COLOR = 'rgba(206, 192, 165, 0.85)';
+export const BORDER_LINE_HOVER_COLOR = 'rgba(240, 228, 204, 0.95)';
 
 export const LABEL_TEXT_COLOR = '#e4d8c4';
 export const LABEL_HALO_COLOR = 'rgba(18, 14, 10, 0.9)';
@@ -13,9 +17,9 @@ export const LABEL_HALO_WIDTH = 1.8;
 
 export const BORDER_TRANSITION_MS = 350;
 
-const hoverCase = (
-	hoverValue: string | number,
-	defaultValue: string | number
+const stateCase = (
+	hoverValue: string | number | ExpressionSpecification,
+	defaultValue: string | number | ExpressionSpecification
 ): ExpressionSpecification => [
 	'case',
 	['boolean', ['feature-state', 'hover'], false],
@@ -23,9 +27,16 @@ const hoverCase = (
 	defaultValue
 ];
 
-export const borderFillOpacityExpr: ExpressionSpecification = hoverCase(
+export const borderFillOpacityExpr: ExpressionSpecification = stateCase(
 	BORDER_FILL_HOVER_OPACITY,
 	BORDER_FILL_OPACITY
+);
+
+// Soft-edged ink shadow: wider than the core and blurred so it bleeds into
+// the satellite imagery instead of reading as a hard second stroke.
+export const borderLineCasingColorExpr: ExpressionSpecification = stateCase(
+	BORDER_LINE_HOVER_CASING_COLOR,
+	BORDER_LINE_CASING_COLOR
 );
 
 export const borderLineCasingWidthExpr: ExpressionSpecification = [
@@ -33,26 +44,40 @@ export const borderLineCasingWidthExpr: ExpressionSpecification = [
 	['linear'],
 	['zoom'],
 	1,
-	1.8,
+	2.2,
 	4,
-	2.4,
+	2.9,
 	8,
-	3
+	3.6
 ];
 
+export const borderLineCasingBlurExpr: ExpressionSpecification = [
+	'interpolate',
+	['linear'],
+	['zoom'],
+	1,
+	0.5,
+	4,
+	0.8,
+	8,
+	1.2
+];
+
+// MapLibre permits exactly one zoom-based interpolate per paint property and
+// only at the top level, so hover widening lives in the stop outputs.
 export const borderLineWidthExpr: ExpressionSpecification = [
 	'interpolate',
 	['linear'],
 	['zoom'],
 	1,
-	0.7,
+	stateCase(1.3, 0.9),
 	4,
-	1,
+	stateCase(1.8, 1.25),
 	8,
-	1.3
+	stateCase(2.3, 1.6)
 ];
 
-export const borderLineColorExpr: ExpressionSpecification = hoverCase(
+export const borderLineColorExpr: ExpressionSpecification = stateCase(
 	BORDER_LINE_HOVER_COLOR,
 	BORDER_LINE_COLOR
 );

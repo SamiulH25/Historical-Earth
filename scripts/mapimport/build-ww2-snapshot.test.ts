@@ -8,7 +8,7 @@ import {
 import { maxGeometryEdgeKm } from './geometry-repair.js';
 
 const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), 'fixtures');
-const BORDERS = join(FIXTURES, 'ww2-europe-1942-colored', 'borders.geojson');
+const BORDERS = join(FIXTURES, 'ww2-europe-1942-colored', 'borders-v2.geojson');
 
 describe('buildMapimportWw2BorderFeatures', () => {
 	const features = buildMapimportWw2BorderFeatures('1942-06-01', BORDERS);
@@ -41,13 +41,13 @@ describe('buildMapimportWw2BorderFeatures', () => {
 		}
 	});
 
-	it('all features have max edge under 500 km', () => {
+	it('all features have max edge under 200 km', () => {
 		for (const feature of features) {
 			const code = String(feature.properties?.countryCode ?? '');
 			const geom = feature.geometry;
 			if (!geom || (geom.type !== 'Polygon' && geom.type !== 'MultiPolygon')) continue;
 			const edge = maxGeometryEdgeKm(geom);
-			expect(edge, `${code} max edge ${edge.toFixed(0)} km`).toBeLessThan(500);
+			expect(edge, `${code} max edge ${edge.toFixed(0)} km`).toBeLessThan(200);
 		}
 	});
 

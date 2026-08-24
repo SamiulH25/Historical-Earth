@@ -1,0 +1,36 @@
+{
+  "fixture": "ww2-europe-1942-political",
+  "date": "1942-06-01",
+  "georefMaxKm": 0.34972047807338835,
+  "colorRegions": 8,
+  "countries": 19,
+  "mapimportCountries": [
+    "SK",
+    "VFR",
+    "DE",
+    "HR",
+    "RO",
+    "HU",
+    "BG",
+    "FI",
+    "ES",
+    "SE",
+    "IT",
+    "RU",
+    "TR"
+  ],
+  "scenarioCountries": [
+    "SOP",
+    "CZ",
+    "PT",
+    "CH",
+    "GB",
+    "IE"
+  ],
+  "maxEdgeKm": 147.44092077607294,
+  "warnings": [
+    "Max country edge 147 km — check for spike artifacts",
+    "6 countries from scenario fallback: SOP, CZ, PT, CH, GB, IE",
+    "Unlabeled 46% of crop — palette may miss major fills"
+  ]
+}

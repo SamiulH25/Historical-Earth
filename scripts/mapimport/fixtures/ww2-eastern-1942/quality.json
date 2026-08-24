@@ -1,0 +1,37 @@
+{
+  "fixture": "ww2-eastern-1942",
+  "date": "1942-06-01",
+  "georefMaxKm": 4.692841906734567,
+  "colorRegions": 4,
+  "countries": 19,
+  "mapimportCountries": [
+    "RU"
+  ],
+  "scenarioCountries": [
+    "SOP",
+    "SK",
+    "CZ",
+    "VFR",
+    "DE",
+    "HR",
+    "RO",
+    "HU",
+    "BG",
+    "FI",
+    "ES",
+    "PT",
+    "CH",
+    "SE",
+    "GB",
+    "IE",
+    "IT",
+    "TR"
+  ],
+  "maxEdgeKm": 276.5029941911515,
+  "warnings": [
+    "Max country edge 277 km — check for spike artifacts",
+    "18 countries from scenario fallback: SOP, SK, CZ, VFR, DE, HR, RO, HU, BG, FI, ES, PT, CH, SE, GB, IE, IT, TR",
+    "Unlabeled 95% of crop — palette may miss major fills",
+    "Unmapped fills — consider palette entries: #547df5(8289px)"
+  ]
+}

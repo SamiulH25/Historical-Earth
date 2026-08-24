@@ -12,24 +12,69 @@ const FIXTURE = join(
 );
 
 describe('segmentByPalette', () => {
-	it('labels pixels by nearest palette color', () => {
-		const palette = paletteFileSchema.parse(
-			JSON.parse(readFileSync(join(FIXTURE, 'palette.json'), 'utf8'))
-		);
-		const image = decodeImageFile(join(FIXTURE, 'map.png'));
-		const crop = { x: 0, y: 0, width: 200, height: 200 };
-		const result = segmentByPalette(image, crop, palette);
-
-		expect(result.width).toBe(200);
-		expect(result.height).toBe(200);
-		expect(result.labels.length).toBe(200 * 200);
-		expect(result.regionByLabel.size).toBe(palette.regions.length);
-
-		let labeled = 0;
-		for (let i = 0; i < result.labels.length; i++) {
-			if (result.labels[i]! > 0) labeled++;
+	it('labels exact palette fills and keeps a white separator unlabeled', () => {
+		const png = new PNG({ width: 12, height: 8 });
+		for (let y = 0; y < 8; y++) {
+			for (let x = 0; x < 12; x++) {
+				const o = (y * 12 + x) * 4;
+				let rgb: [number, number, number] = [255, 255, 255];
+				if (x < 5) rgb = [232, 72, 56];
+				else if (x >= 7) rgb = [64, 196, 56];
+				png.data[o] = rgb[0];
+				png.data[o + 1] = rgb[1];
+				png.data[o + 2] = rgb[2];
+				png.data[o + 3] = 255;
+			}
 		}
-		expect(labeled).toBeGreaterThan(100);
+		const image = { width: 12, height: 8, data: png.data };
+		const palette = paletteFileSchema.parse({
+			regions: [
+				{ id: 'ussr', rgb: [232, 72, 56], side: 'allies', countryCode: 'RU' },
+				{ id: 'uk', rgb: [64, 196, 56], side: 'allies', countryCode: 'GB' }
+			]
+		});
+		const result = segmentByPalette(image, { x: 0, y: 0, width: 12, height: 8 }, palette);
+
+		expect(result.regionByLabel.size).toBe(2);
+		const counts = new Map<number, number>();
+		for (let i = 0; i < result.labels.length; i++) {
+			const l = result.labels[i]!;
+			counts.set(l, (counts.get(l) ?? 0) + 1);
+		}
+		// Red fill: 5 columns × 8 rows; green: 5 columns × 8 rows; white seam: 16 px
+		expect(counts.get(1)).toBe(40);
+		expect(counts.get(2)).toBe(40);
+		expect(counts.get(0)).toBe(16);
+	});
+
+	it('same-color countries separated by a white border stay separate', () => {
+		const png = new PNG({ width: 14, height: 8 });
+		for (let y = 0; y < 8; y++) {
+			for (let x = 0; x < 14; x++) {
+				const o = (y * 14 + x) * 4;
+				// Two identical gray fills split by a 1px white border column
+				const gray = x === 7 ? 255 : 192;
+				png.data[o] = gray;
+				png.data[o + 1] = gray;
+				png.data[o + 2] = gray;
+				png.data[o + 3] = 255;
+			}
+		}
+		const image = { width: 14, height: 8, data: png.data };
+		const palette = paletteFileSchema.parse({
+			regions: [{ id: 'neutral', rgb: [192, 192, 192], side: 'neutral' }]
+		});
+		const result = segmentByPalette(image, { x: 0, y: 0, width: 14, height: 8 }, palette);
+		// Both halves label as neutral; the white line does not absorb or bridge.
+		let left = 0;
+		let right = 0;
+		for (let y = 0; y < 8; y++) {
+			if (result.labels[y * 14 + 3] === 1) left++;
+			if (result.labels[y * 14 + 11] === 1) right++;
+		}
+		expect(left).toBe(8);
+		expect(right).toBe(8);
+		expect(result.labels[3 * 14 + 7]).toBe(0);
 	});
 
 	it('ignores near-white pixels', () => {

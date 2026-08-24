@@ -1,0 +1,11 @@
+import { join } from 'node:path';
+import { decodeImageFile } from './image.js';
+import { resolveGeoref } from './v2/georef.js';
+import { loadPipelineConfig } from './v2/extract.js';
+const dir = join(import.meta.dirname, 'fixtures/ww2-europe-1942-colored');
+const pipeline = loadPipelineConfig(dir);
+console.log('transform setting:', pipeline.transform);
+const image = decodeImageFile(join(dir, pipeline.image));
+const ref = resolveGeoref(dir, join(dir, pipeline.image), image, pipeline);
+console.log('has projective:', Boolean((ref as any).projective));
+console.log('residuals maxKm', ref.residuals.maxKm.toFixed(1), 'meanKm', ref.residuals.meanKm.toFixed(1), 'points', ref.residuals.points.length);

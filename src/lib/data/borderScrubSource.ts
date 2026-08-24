@@ -36,6 +36,8 @@ let loadError: string | null = null;
 let loadPromise: Promise<void> | null = null;
 let scrubIndex: ScrubIndexFile | null = null;
 let attachedMap: MapLibreMap | null = null;
+/** Parsed era collections kept across map teardowns so remounts skip the network. */
+const eraDataCache = new Map<AtlasEra, FeatureCollection>();
 let scrubModeActive = false;
 let currentScrubIndex: number | null = null;
 
@@ -151,17 +153,7 @@ function setFullLayersVisibility(map: MapLibreMap, visible: boolean): void {
 	}
 }
 
-async function loadEraSource(map: MapLibreMap, era: AtlasEra): Promise<number> {
-	const url = `/data/borders-scrub/${era}.geojson`;
-	const response = await fetch(url);
-	if (!response.ok) throw new Error(`Failed to load scrub source ${era}: ${response.status}`);
-	const buffer = await response.arrayBuffer();
-	metrics.totalTransferBytes += buffer.byteLength;
-
-	const parseStart = performance.now();
-	const data = JSON.parse(new TextDecoder().decode(buffer)) as FeatureCollection;
-	metrics.parseMs += performance.now() - parseStart;
-
+function addEraSource(map: MapLibreMap, era: AtlasEra, data: FeatureCollection): number {
 	const sid = sourceId(era);
 	if (!map.getSource(sid)) {
 		map.addSource(sid, { type: 'geojson', data, generateId: false });
@@ -175,11 +167,22 @@ async function loadEraSource(map: MapLibreMap, era: AtlasEra): Promise<number> {
 	return data.features?.length ?? 0;
 }
 
-async function loadScrubSources(map: MapLibreMap): Promise<void> {
-	loadState = 'loading';
-	metrics.loadStartMs = performance.now();
-	notify();
+async function loadEraSource(map: MapLibreMap, era: AtlasEra): Promise<number> {
+	const url = `/data/borders-scrub/${era}.geojson`;
+	const response = await fetch(url);
+	if (!response.ok) throw new Error(`Failed to load scrub source ${era}: ${response.status}`);
+	const buffer = await response.arrayBuffer();
+	metrics.totalTransferBytes += buffer.byteLength;
 
+	const parseStart = performance.now();
+	const data = JSON.parse(new TextDecoder().decode(buffer)) as FeatureCollection;
+	metrics.parseMs += performance.now() - parseStart;
+
+	eraDataCache.set(era, data);
+	return addEraSource(map, era, data);
+}
+
+async function loadScrubSources(map: MapLibreMap): Promise<void> {
 	const indexResponse = await fetch('/data/borders-scrub/index.json');
 	if (!indexResponse.ok) throw new Error(`Failed to load scrub index: ${indexResponse.status}`);
 	metrics.totalTransferBytes += (await indexResponse.clone().arrayBuffer()).byteLength;
@@ -189,18 +192,10 @@ async function loadScrubSources(map: MapLibreMap): Promise<void> {
 	let featureCount = 0;
 	for (const era of ATLAS_ERAS) {
 		featureCount += await loadEraSource(map, era);
-		await new Promise<void>((resolve) => {
-			if (typeof requestIdleCallback === 'function') {
-				requestIdleCallback(() => resolve(), { timeout: 16 });
-			} else {
-				setTimeout(resolve, 0);
-			}
-		});
+		await idleSlice();
 	}
 
 	metrics.featureCount = featureCount;
-	loadState = 'ready';
-	metrics.readyAtMs = performance.now();
 
 	if (import.meta.env.DEV) {
 		(globalThis as typeof globalThis & { __HE_SCRUB__?: unknown }).__HE_SCRUB__ = {
@@ -210,26 +205,72 @@ async function loadScrubSources(map: MapLibreMap): Promise<void> {
 			applyScrubSnapshotIndex
 		};
 	}
-
-	notify();
 }
 
-/** Attach and background-load combined scrub sources (once per map). */
+/**
+ * Attach and background-load combined scrub sources (once per map).
+ *
+ * A fresh map instance (e.g. after client-side navigation teardown) is rebuilt
+ * from the in-memory era cache when available — without it, `ready` state would
+ * lie about a map that has no scrub sources and scrubbing would blank the globe.
+ */
 export function startBorderScrubSourceLoad(map: MapLibreMap): Promise<void> {
-	if (loadState === 'ready' && attachedMap === map) return Promise.resolve();
-	if (loadPromise && attachedMap === map) return loadPromise;
+	if (attachedMap === map) {
+		if (loadState === 'ready') return Promise.resolve();
+		if (loadState === 'loading' && loadPromise) return loadPromise;
+	}
 
 	attachedMap = map;
-	if (loadState === 'ready') return Promise.resolve();
 
-	loadPromise = loadScrubSources(map).catch((error) => {
-		loadState = 'error';
-		loadError = error instanceof Error ? error.message : String(error);
+	const beginLoad = (load: () => Promise<void>): Promise<void> => {
+		loadState = 'loading';
+		metrics.loadStartMs = performance.now();
 		notify();
-		console.error('Border scrub source load failed:', error);
-	});
+		loadPromise = load().then(() => {
+			loadState = 'ready';
+			metrics.readyAtMs = performance.now();
+			notify();
+		}).catch((error) => {
+			loadState = 'error';
+			loadError = error instanceof Error ? error.message : String(error);
+			notify();
+			console.error('Border scrub source load failed:', error);
+		});
+		return loadPromise;
+	};
 
-	return loadPromise;
+	if (scrubIndex && eraDataCache.size >= ATLAS_ERAS.length) {
+		return beginLoad(async () => {
+			let featureCount = 0;
+			for (const era of ATLAS_ERAS) {
+				const data = eraDataCache.get(era);
+				if (!data) throw new Error(`Missing cached scrub source ${era}`);
+				featureCount += addEraSource(map, era, data);
+				await idleSlice();
+			}
+			metrics.featureCount = featureCount;
+		});
+	}
+
+	return beginLoad(() => loadScrubSources(map));
+}
+
+function idleSlice(): Promise<void> {
+	return new Promise<void>((resolve) => {
+		if (typeof requestIdleCallback === 'function') {
+			requestIdleCallback(() => resolve(), { timeout: 16 });
+		} else {
+			setTimeout(resolve, 0);
+		}
+	});
+}
+
+export function getSnapshotIndexForDate(activeDate: string): number | null {
+	if (!scrubIndex) return null;
+	const snapshotDate = queryBorderSnapshotDateForDate(activeDate);
+	if (!snapshotDate) return null;
+	const idx = scrubIndex.dateToIndex[snapshotDate];
+	return typeof idx === 'number' ? idx : null;
 }
 
 export function isBorderScrubSourceReady(): boolean {
@@ -248,17 +289,6 @@ export function onBorderScrubSourceReady(listener: (m: ScrubSourceMetrics) => vo
 	readyListeners.add(listener);
 	if (loadState === 'ready') listener({ ...metrics });
 	return () => readyListeners.delete(listener);
-}
-
-export function getSnapshotIndexForDate(activeDate: string): number | null {
-	if (!scrubIndex) {
-		const snapshotDate = queryBorderSnapshotDateForDate(activeDate);
-		return snapshotDate ? null : null;
-	}
-	const snapshotDate = queryBorderSnapshotDateForDate(activeDate);
-	if (!snapshotDate) return null;
-	const idx = scrubIndex.dateToIndex[snapshotDate];
-	return typeof idx === 'number' ? idx : null;
 }
 
 export function getSnapshotDateForIndex(index: number): string | null {
@@ -319,6 +349,10 @@ export function destroyBorderScrubSource(map: MapLibreMap): void {
 	}
 	scrubModeActive = false;
 	currentScrubIndex = null;
+	if (attachedMap === map) {
+		attachedMap = null;
+		loadPromise = null;
+	}
 }
 
 /** Test helpers */
@@ -335,6 +369,7 @@ export function __resetScrubSourceForTest(): void {
 	loadError = null;
 	loadPromise = null;
 	attachedMap = null;
+	eraDataCache.clear();
 	scrubModeActive = false;
 	currentScrubIndex = null;
 	metrics.totalTransferBytes = 0;

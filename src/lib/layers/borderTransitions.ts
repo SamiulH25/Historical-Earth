@@ -4,9 +4,10 @@ import { requestMapRender } from '$lib/maplibre/map';
 import {
 	borderFillOpacityExpr,
 	borderLineCasingWidthExpr,
+	borderLineCasingColorExpr,
+	borderLineCasingBlurExpr,
 	borderLineColorExpr,
 	borderLineWidthExpr,
-	BORDER_LINE_CASING_COLOR,
 	BORDER_TRANSITION_MS,
 	scaledOpacity
 } from './borderStyle';
@@ -134,8 +135,9 @@ export function createBorderTransitionController(
 }
 
 export const borderLineCasingPaint = {
-	'line-color': BORDER_LINE_CASING_COLOR,
+	'line-color': borderLineCasingColorExpr,
 	'line-width': borderLineCasingWidthExpr,
+	'line-blur': borderLineCasingBlurExpr,
 	'line-opacity': 1
 };
 

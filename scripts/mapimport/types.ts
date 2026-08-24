@@ -50,6 +50,14 @@ export const georefRefSchema = z.object({
 	width: z.number().int().positive(),
 	height: z.number().int().positive(),
 	transform: affineTransformSchema,
+	/** Optional row-major 3×3 homography (pixel → lon/lat); used when fitted. */
+	projective: z
+		.tuple([
+			z.tuple([z.number(), z.number(), z.number()]),
+			z.tuple([z.number(), z.number(), z.number()]),
+			z.tuple([z.number(), z.number(), z.number()])
+		])
+		.optional(),
 	projection: mapProjectionSchema.default('equirectangular'),
 	contentBounds: cropRegionSchema.optional(),
 	residuals: z.object({
