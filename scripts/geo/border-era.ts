@@ -9,10 +9,10 @@ export const CSHAPES_TO = 2019;
 export const CLIOPATRIA_MAX = 1885;
 
 /**
- * Earliest year emitted in border snapshots. Matches `TIME_RANGE_START` in the app until
- * medieval timeline is enabled — lower this (e.g. to 1000) when extending the UI.
+ * Earliest year emitted in border snapshots. Matches `TIME_RANGE_START` in the app.
+ * Medieval era (1000–1599): Cliopatria + historical-basemaps + placeholder polities.
  */
-export const BORDER_SNAPSHOT_MIN_YEAR = 1600;
+export const BORDER_SNAPSHOT_MIN_YEAR = 1000;
 
 /** Placeholder anchor years for future medieval expansion (Cliopatria / OHM). */
 export const MEDIEVAL_ANCHOR_YEARS = [1000, 1200, 1300, 1400, 1500] as const;

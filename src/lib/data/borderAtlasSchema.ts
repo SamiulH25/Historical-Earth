@@ -15,7 +15,7 @@ export type BorderAtlasChunk = {
 	snapshots: Record<string, CompactPolity[]>;
 };
 
-export const ATLAS_ERAS = ['1600-1799', '1800-1899', '1900-1949', '1950+'] as const;
+export const ATLAS_ERAS = ['1000-1599', '1600-1799', '1800-1899', '1900-1949', '1950+'] as const;
 export type AtlasEra = (typeof ATLAS_ERAS)[number];
 
 export type ScrubIndexFile = {
@@ -27,6 +27,7 @@ export type ScrubIndexFile = {
 
 export function eraForSnapshotDate(date: string): AtlasEra {
 	const year = Number(date.slice(0, 4));
+	if (year < 1600) return '1000-1599';
 	if (year < 1800) return '1600-1799';
 	if (year < 1900) return '1800-1899';
 	if (year < 1950) return '1900-1949';

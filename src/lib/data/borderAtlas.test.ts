@@ -118,7 +118,7 @@ describe('atlas artifact completeness', () => {
 			expect(atlasDates.has(date), `missing atlas entry for ${date}`).toBe(true);
 		}
 
-		expect(totalBytes).toBeLessThan(20 * 1024 * 1024);
+		expect(totalBytes).toBeLessThan(25 * 1024 * 1024);
 
 		const fullPath = join(bordersDir, '1862-01-01.json');
 		const full = borderSnapshotSchema.parse(JSON.parse(readFileSync(fullPath, 'utf8')));

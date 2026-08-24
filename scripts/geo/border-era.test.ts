@@ -31,6 +31,6 @@ describe('border-era', () => {
 	});
 
 	it('defaults snapshot min year to app timeline start', () => {
-		expect(BORDER_SNAPSHOT_MIN_YEAR).toBe(1600);
+		expect(BORDER_SNAPSHOT_MIN_YEAR).toBe(1000);
 	});
 });

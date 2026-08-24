@@ -232,7 +232,7 @@ describe('granularity', () => {
 
 	describe('clampDate', () => {
 		it('clamps to TIME_RANGE_START and TIME_RANGE_END', () => {
-			expect(clampDate('1500-01-01')).toBe('1600-01-01');
+			expect(clampDate('0999-01-01')).toBe(TIME_RANGE_START);
 			expect(clampDate('2099-01-01')).toMatch(/^\d{4}-\d{2}-\d{2}$/);
 		});
 

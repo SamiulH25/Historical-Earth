@@ -27,12 +27,13 @@ import {
 	buildHistoricalBasemapBorderFeatures,
 	deriveHistoricalBasemapChangeYears
 } from './historical-basemaps-borders.js';
+import { buildMedievalPlaceholderFeatures } from './medieval-placeholders.js';
 import { filterDisplayedPolities } from './cliopatria-filters.js';
 import {
 	filterColonialEraAreaThreshold,
 	filterColonialEraRenderFeatures
 } from './era-rules/colonial-render.js';
-import { isColonialEraYear, isEarlyModernYear } from './era-rules/colonial.js';
+import { EARLY_MODERN_FROM, isColonialEraYear, isEarlyModernYear } from './era-rules/colonial.js';
 import { resolveOverlappingPolities } from './era-rules/overlaps.js';
 import {
 	buildScenarioBorderGeoJSON,
@@ -342,6 +343,12 @@ async function buildCliopatriaEraBorderFeatures(
 		features = resolveOverlappingPolities(features, year);
 		features = filterColonialEraRenderFeatures(features, year);
 		features = filterColonialEraAreaThreshold(features, year);
+	}
+
+	if (year < EARLY_MODERN_FROM) {
+		// Medieval era: fill Cliopatria's coverage gaps (pre-Columbian Americas,
+		// Aboriginal Australia, Zimbabwe-complex) with hand-authored placeholders.
+		features = [...features, ...buildMedievalPlaceholderFeatures(year)];
 	}
 
 	features = await applyNorthAmericaScenarios(features, date);

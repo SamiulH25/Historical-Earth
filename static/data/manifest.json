@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-08-21T22:57:43.612Z",
+  "generatedAt": "2026-08-24T01:47:49.802Z",
   "region": "world",
   "dateRange": {
-    "from": "1600-01-01",
-    "to": "2026-08-04"
+    "from": "1000-01-01",
+    "to": "2026-08-24"
   },
   "sources": [
     {
@@ -26,31 +26,49 @@
     },
     {
       "id": "natural-earth-50m",
-      "name": "Natural Earth — 50m Admin 0 Countries",
+      "name": "Natural Earth \u2014 50m Admin 0 Countries",
       "url": "https://www.naturalearthdata.com/",
       "license": "Public domain"
     },
     {
       "id": "cshapes-2.1",
-      "name": "CShapes 2.1 — global state borders 1886–2019",
+      "name": "CShapes 2.1 \u2014 global state borders 1886\u20132019",
       "url": "https://icr.ethz.ch/data/cshapes/beta.html",
       "license": "CC BY-NC-SA 4.0"
     },
     {
       "id": "cliopatria-v0.2.0",
-      "name": "Cliopatria — Seshat global polity boundaries",
+      "name": "Cliopatria \u2014 Seshat global polity boundaries",
       "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
       "license": "CC BY-SA 4.0"
     },
     {
       "id": "historical-basemaps",
-      "name": "historical-basemaps — georeferenced world cultural boundaries (legacy supplement)",
+      "name": "historical-basemaps \u2014 georeferenced world cultural boundaries (legacy supplement)",
       "url": "https://github.com/aourednik/historical-basemaps",
       "license": "CC BY 4.0"
     },
     {
-      "id": "waratlas-conflicts-v1",
-      "name": "WarAtlas — named conflicts catalog (conflicts.json)",
+      "id": "medieval-placeholders",
+      "name": "Historical Earth medieval placeholders \u2014 hand-authored with open source refinement",
+      "url": "https://github.com/SamiulH25/Historical-Earth/blob/main/scripts/geo/medieval-placeholders.ts",
+      "license": "MIT (in-repo; derives from CC0/CC BY-SA sources, see file header)"
+    },
+    {
+      "id": "native-land-digital",
+      "name": "Native Land Digital \u2014 Indigenous territories (CC0)",
+      "url": "https://native-land.ca/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": "nimuendaju-2017",
+      "name": "Nimuendaj\u00fa (2017) Mapa Etno-Hist\u00f3rico \u2014 via Barsanetti & Ferreira (2024) Zenodo 12772630",
+      "url": "https://zenodo.org/records/12772630",
+      "license": "Academic not-for-profit (reference only; polygon is hand-simplified)"
+    },
+    {
+      "id": "waratlas",
+      "name": "WarAtlas \u2014 named conflicts catalog (conflicts.json)",
       "url": "https://github.com/jtroll/waratlas",
       "license": "CC BY-SA 4.0 (data); MIT (code)"
     }
@@ -59,6 +77,358 @@
     "entities": "entities.json",
     "granularity": "granularity.json",
     "borders": [
+      {
+        "date": "1000-01-01",
+        "path": "borders/1000-01-01.json"
+      },
+      {
+        "date": "1003-01-01",
+        "path": "borders/1003-01-01.json"
+      },
+      {
+        "date": "1010-01-01",
+        "path": "borders/1010-01-01.json"
+      },
+      {
+        "date": "1015-01-01",
+        "path": "borders/1015-01-01.json"
+      },
+      {
+        "date": "1018-01-01",
+        "path": "borders/1018-01-01.json"
+      },
+      {
+        "date": "1028-01-01",
+        "path": "borders/1028-01-01.json"
+      },
+      {
+        "date": "1034-01-01",
+        "path": "borders/1034-01-01.json"
+      },
+      {
+        "date": "1040-01-01",
+        "path": "borders/1040-01-01.json"
+      },
+      {
+        "date": "1046-01-01",
+        "path": "borders/1046-01-01.json"
+      },
+      {
+        "date": "1056-01-01",
+        "path": "borders/1056-01-01.json"
+      },
+      {
+        "date": "1066-01-01",
+        "path": "borders/1066-01-01.json"
+      },
+      {
+        "date": "1072-01-01",
+        "path": "borders/1072-01-01.json"
+      },
+      {
+        "date": "1085-01-01",
+        "path": "borders/1085-01-01.json"
+      },
+      {
+        "date": "1094-01-01",
+        "path": "borders/1094-01-01.json"
+      },
+      {
+        "date": "1099-01-01",
+        "path": "borders/1099-01-01.json"
+      },
+      {
+        "date": "1111-01-01",
+        "path": "borders/1111-01-01.json"
+      },
+      {
+        "date": "1126-01-01",
+        "path": "borders/1126-01-01.json"
+      },
+      {
+        "date": "1139-01-01",
+        "path": "borders/1139-01-01.json"
+      },
+      {
+        "date": "1147-01-01",
+        "path": "borders/1147-01-01.json"
+      },
+      {
+        "date": "1152-01-01",
+        "path": "borders/1152-01-01.json"
+      },
+      {
+        "date": "1169-01-01",
+        "path": "borders/1169-01-01.json"
+      },
+      {
+        "date": "1177-01-01",
+        "path": "borders/1177-01-01.json"
+      },
+      {
+        "date": "1188-01-01",
+        "path": "borders/1188-01-01.json"
+      },
+      {
+        "date": "1192-01-01",
+        "path": "borders/1192-01-01.json"
+      },
+      {
+        "date": "1200-01-01",
+        "path": "borders/1200-01-01.json"
+      },
+      {
+        "date": "1202-01-01",
+        "path": "borders/1202-01-01.json"
+      },
+      {
+        "date": "1206-01-01",
+        "path": "borders/1206-01-01.json"
+      },
+      {
+        "date": "1210-01-01",
+        "path": "borders/1210-01-01.json"
+      },
+      {
+        "date": "1216-01-01",
+        "path": "borders/1216-01-01.json"
+      },
+      {
+        "date": "1220-01-01",
+        "path": "borders/1220-01-01.json"
+      },
+      {
+        "date": "1227-01-01",
+        "path": "borders/1227-01-01.json"
+      },
+      {
+        "date": "1236-01-01",
+        "path": "borders/1236-01-01.json"
+      },
+      {
+        "date": "1241-01-01",
+        "path": "borders/1241-01-01.json"
+      },
+      {
+        "date": "1250-01-01",
+        "path": "borders/1250-01-01.json"
+      },
+      {
+        "date": "1260-01-01",
+        "path": "borders/1260-01-01.json"
+      },
+      {
+        "date": "1272-01-01",
+        "path": "borders/1272-01-01.json"
+      },
+      {
+        "date": "1279-01-01",
+        "path": "borders/1279-01-01.json"
+      },
+      {
+        "date": "1285-01-01",
+        "path": "borders/1285-01-01.json"
+      },
+      {
+        "date": "1294-01-01",
+        "path": "borders/1294-01-01.json"
+      },
+      {
+        "date": "1300-01-01",
+        "path": "borders/1300-01-01.json"
+      },
+      {
+        "date": "1305-01-01",
+        "path": "borders/1305-01-01.json"
+      },
+      {
+        "date": "1314-01-01",
+        "path": "borders/1314-01-01.json"
+      },
+      {
+        "date": "1326-01-01",
+        "path": "borders/1326-01-01.json"
+      },
+      {
+        "date": "1333-01-01",
+        "path": "borders/1333-01-01.json"
+      },
+      {
+        "date": "1344-01-01",
+        "path": "borders/1344-01-01.json"
+      },
+      {
+        "date": "1352-01-01",
+        "path": "borders/1352-01-01.json"
+      },
+      {
+        "date": "1363-01-01",
+        "path": "borders/1363-01-01.json"
+      },
+      {
+        "date": "1375-01-01",
+        "path": "borders/1375-01-01.json"
+      },
+      {
+        "date": "1385-01-01",
+        "path": "borders/1385-01-01.json"
+      },
+      {
+        "date": "1395-01-01",
+        "path": "borders/1395-01-01.json"
+      },
+      {
+        "date": "1400-01-01",
+        "path": "borders/1400-01-01.json"
+      },
+      {
+        "date": "1402-01-01",
+        "path": "borders/1402-01-01.json"
+      },
+      {
+        "date": "1407-01-01",
+        "path": "borders/1407-01-01.json"
+      },
+      {
+        "date": "1415-01-01",
+        "path": "borders/1415-01-01.json"
+      },
+      {
+        "date": "1422-01-01",
+        "path": "borders/1422-01-01.json"
+      },
+      {
+        "date": "1429-01-01",
+        "path": "borders/1429-01-01.json"
+      },
+      {
+        "date": "1431-01-01",
+        "path": "borders/1431-01-01.json"
+      },
+      {
+        "date": "1440-01-01",
+        "path": "borders/1440-01-01.json"
+      },
+      {
+        "date": "1450-01-01",
+        "path": "borders/1450-01-01.json"
+      },
+      {
+        "date": "1453-01-01",
+        "path": "borders/1453-01-01.json"
+      },
+      {
+        "date": "1459-01-01",
+        "path": "borders/1459-01-01.json"
+      },
+      {
+        "date": "1463-01-01",
+        "path": "borders/1463-01-01.json"
+      },
+      {
+        "date": "1468-01-01",
+        "path": "borders/1468-01-01.json"
+      },
+      {
+        "date": "1475-01-01",
+        "path": "borders/1475-01-01.json"
+      },
+      {
+        "date": "1482-01-01",
+        "path": "borders/1482-01-01.json"
+      },
+      {
+        "date": "1487-01-01",
+        "path": "borders/1487-01-01.json"
+      },
+      {
+        "date": "1492-01-01",
+        "path": "borders/1492-01-01.json"
+      },
+      {
+        "date": "1497-01-01",
+        "path": "borders/1497-01-01.json"
+      },
+      {
+        "date": "1500-01-01",
+        "path": "borders/1500-01-01.json"
+      },
+      {
+        "date": "1502-01-01",
+        "path": "borders/1502-01-01.json"
+      },
+      {
+        "date": "1507-01-01",
+        "path": "borders/1507-01-01.json"
+      },
+      {
+        "date": "1512-01-01",
+        "path": "borders/1512-01-01.json"
+      },
+      {
+        "date": "1516-01-01",
+        "path": "borders/1516-01-01.json"
+      },
+      {
+        "date": "1519-01-01",
+        "path": "borders/1519-01-01.json"
+      },
+      {
+        "date": "1521-01-01",
+        "path": "borders/1521-01-01.json"
+      },
+      {
+        "date": "1526-01-01",
+        "path": "borders/1526-01-01.json"
+      },
+      {
+        "date": "1529-01-01",
+        "path": "borders/1529-01-01.json"
+      },
+      {
+        "date": "1534-01-01",
+        "path": "borders/1534-01-01.json"
+      },
+      {
+        "date": "1540-01-01",
+        "path": "borders/1540-01-01.json"
+      },
+      {
+        "date": "1547-01-01",
+        "path": "borders/1547-01-01.json"
+      },
+      {
+        "date": "1552-01-01",
+        "path": "borders/1552-01-01.json"
+      },
+      {
+        "date": "1556-01-01",
+        "path": "borders/1556-01-01.json"
+      },
+      {
+        "date": "1564-01-01",
+        "path": "borders/1564-01-01.json"
+      },
+      {
+        "date": "1572-01-01",
+        "path": "borders/1572-01-01.json"
+      },
+      {
+        "date": "1579-01-01",
+        "path": "borders/1579-01-01.json"
+      },
+      {
+        "date": "1582-01-01",
+        "path": "borders/1582-01-01.json"
+      },
+      {
+        "date": "1588-01-01",
+        "path": "borders/1588-01-01.json"
+      },
+      {
+        "date": "1595-01-01",
+        "path": "borders/1595-01-01.json"
+      },
       {
         "date": "1600-01-01",
         "path": "borders/1600-01-01.json"
@@ -720,11 +1090,5 @@
     "war": 19,
     "battle": 2040,
     "front": 33
-  },
-  "borders": [
-    {
-      "date": "1942-06-01",
-      "path": "borders/1942-06-01.json"
-    }
-  ]
+  }
 }

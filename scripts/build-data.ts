@@ -608,6 +608,24 @@ async function main(): Promise<void> {
 				license: 'CC BY 4.0'
 			},
 			{
+				id: 'medieval-placeholders',
+				name: 'Historical Earth medieval placeholders — hand-authored with open source refinement',
+				url: 'https://github.com/SamiulH25/Historical-Earth/blob/main/scripts/geo/medieval-placeholders.ts',
+				license: 'MIT (in-repo; derives from CC0/CC BY-SA sources, see file header)'
+			},
+			{
+				id: 'native-land-digital',
+				name: 'Native Land Digital — Indigenous territories (CC0)',
+				url: 'https://native-land.ca/',
+				license: 'CC0 1.0'
+			},
+			{
+				id: 'nimuendaju-2017',
+				name: 'Nimuendajú (2017) Mapa Etno-Histórico — via Barsanetti & Ferreira (2024) Zenodo 12772630',
+				url: 'https://zenodo.org/records/12772630',
+				license: 'Academic not-for-profit (reference only; polygon is hand-simplified)'
+			},
+			{
 				id: WARATLAS_SOURCE_ID,
 				name: 'WarAtlas — named conflicts catalog (conflicts.json)',
 				url: 'https://github.com/jtroll/waratlas',

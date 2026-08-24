@@ -6,13 +6,13 @@ Historical Earth combines **curated narratives** with **automated ingestion** fr
 
 | Layer | Source today | Snapshots | Notes |
 |-------|----------------|-----------|-------|
-| Borders | Era-stratified: Cliopatria (<1886), CShapes 2.1 (1886–2019), Natural Earth (≥2020) | 1600–2024 snapshots (medieval from 1000 when enabled) | NA scenarios (Civil War, Mexican–American War) overlay CShapes era |
+| Borders | Era-stratified: Cliopatria (<1886), CShapes 2.1 (1886–2019), Natural Earth (≥2020) | 1000–2026 snapshots (1000–1599: Cliopatria + historical-basemaps + medieval placeholder polities; 1600+ overview still applies) | NA scenarios (Civil War, Mexican–American War) overlay CShapes era |
 | Cities / events | Curated + Wikidata + Wikipedia lists | 68 entities | Americas focus |
 | Conflicts | Curated polygons + points | 1 zone + 3 points | Thin; not tied to academic war datasets yet |
 | Trade routes | Curated | 1 (NAFTA/USMCA) | Line geometry densified for globe rendering |
 | Leaders / government | Curated `leaders.ts` + era rules | Per ISO/year | Flags and government types vary by regime (`flag-eras.ts`, `government-eras.ts`) |
 
-The app timeline currently runs **1600 → today**. Border snapshots use the same floor (`BORDER_SNAPSHOT_MIN_YEAR` in `scripts/geo/border-era.ts`); lower it to **1000** when enabling medieval UI — anchor years are already defined in `MEDIEVAL_ANCHOR_YEARS`.
+The app timeline now runs **1000 → today**. Border snapshots match (`BORDER_SNAPSHOT_MIN_YEAR = 1000` in `scripts/geo/border-era.ts`); medieval era uses anchors 1000, 1200, 1300, 1400, 1500 (`MEDIEVAL_ANCHOR_YEARS`) and 13 hand-authored placeholder kingdoms/chiefdoms/tribal regions for pre-Columbian Americas, Aboriginal Australia, the Zimbabwe complex, and other Cliopatria gaps (`scripts/geo/medieval-placeholders.ts`).
 
 ## Border pipeline (implemented)
 
@@ -37,7 +37,21 @@ Era routing is defined in `scripts/geo/border-era.ts` (`getBorderEra`).
 5. **Geometry cleanup** — `prepareBorderFeatures` (`src/lib/geo/borderGeometry.ts`).
 6. **Era-varying flags & government** — `flag-eras.ts`, `government-eras.ts`.
 
-Medieval anchor years (1000, 1200, 1300, 1400, 1500) are reserved in `MEDIEVAL_ANCHOR_YEARS` for future Cliopatria/OHM expansion.
+Medieval anchor years (1000, 1200, 1300, 1400, 1500) are defined in `MEDIEVAL_ANCHOR_YEARS` and populated with Cliopatria, historical-basemaps (world_1000…world_1500), and medieval placeholder polities.
+
+### Medieval placeholders (1000–1599) — enriched
+
+Source: `scripts/geo/medieval-placeholders.ts` (17 polities, MIT; derives from open sources):
+
+| Placeholder | Real source(s) | License | Notes |
+|-------------|----------------|---------|-------|
+| Mississippian Culture, Plains Village, Pacific Northwest, Thule | **Native Land Digital** territories API + Wikimedia `File:Mississippian_sites_on_Lower_Ohio_Map_HRoe_2010.jpg` + Britannica | **CC0** (Native Land) / **CC BY-SA** (Wikimedia, Wikipedia) | Rings are hand-simplified cultural extents, not redistributed raw Native Land GeoJSON (which requires API key) |
+| 5 Hispaniola chiefdoms (Marién, Maguá, Maguana, Jaragua, Higüey) + Kalinago | **Wikipedia "Chiefdoms of Hispaniola"** (CC BY-SA 4.0) | **CC BY-SA 4.0** | Digitized from article geographic references (rivers/mountains → modern provinces) and capitals |
+| Marajoara Culture | **Nimuendajú (2017)** via Zenodo 12772630 (Barsanetti & Ferreira 2024) | Academic not-for-profit (reference) | Polygon is hand-simplified Amazon delta; raw dataset not redistributed |
+| Mapungubwe / Great Zimbabwe | **UNESCO World Heritage** centres Q1136251/Q209217 + Huffman archaeological maps | CC BY-SA (Wikidata) | Centres at (29.39,-22.21) and (30.93,-20.27) |
+| 4 Aboriginal Australia macro-regions | **AIATSIS Map** concept via **Native Land Digital CC0** Australian aggregate + researchdata.edu.au/2971927 | CC0 (Native Land) | Generic aggregates, not nation-level AIATSIS data (which requires permission) |
+
+All placeholders carry `sourceDetail` per feature for card provenance.
 
 Attribution: record all sources in `static/data/manifest.json` (`sources[]`).
 

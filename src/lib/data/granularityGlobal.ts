@@ -5,6 +5,13 @@ import { DEFAULT_GRANULARITY_RULES } from './granularityRules';
 export const GLOBAL_GRANULARITY_RULES: GranularityRule[] = [
 	{
 		regionId: 'world',
+		from: '1000-01-01',
+		to: '1599-12-31',
+		stepDays: 365,
+		reason: 'Medieval era — yearly stepping'
+	},
+	{
+		regionId: 'world',
 		from: '1600-01-01',
 		to: '1774-12-31',
 		stepDays: 365,

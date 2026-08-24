@@ -2,7 +2,7 @@ import { derived, get, writable } from 'svelte/store';
 import { differenceInCalendarDays, parseISO } from 'date-fns';
 import { clampDate } from '$lib/time/granularity';
 
-export const TIME_RANGE_START = '1600-01-01';
+export const TIME_RANGE_START = '1000-01-01';
 export const TIME_RANGE_END = new Date().toISOString().slice(0, 10);
 
 /** ISO date string committed to map layers, e.g. "2024-06-15" */

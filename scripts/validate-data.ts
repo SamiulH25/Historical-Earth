@@ -130,8 +130,8 @@ function validateBorderAtlas(borderDates: string[]): void {
 	}
 
 	const stats = computeAtlasStats(chunkBytes, snapshotBytes, fullTotalBytes);
-	if (stats.totalBytes > 20 * 1024 * 1024) {
-		throw new Error(`Atlas total size ${stats.totalBytes} exceeds 20MB budget`);
+	if (stats.totalBytes > 25 * 1024 * 1024) {
+		throw new Error(`Atlas total size ${stats.totalBytes} exceeds 25MB budget`);
 	}
 
 	console.log(
